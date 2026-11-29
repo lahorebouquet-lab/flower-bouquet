@@ -42,6 +42,7 @@ const NAV_ITEMS: NavItem[] = [
     href: "/birthday-surprises",
     children: [
       { name: "Birthday Surprises", href: "/birthday-surprises", desc: "Bouquets, cakes & midnight delivery", badge: "Midnight" },
+      { name: "Birthday Decoration at Home", href: "/birthday-decoration-lahore", desc: "Balloons, flowers & lights set up at home" },
       { name: "Wedding Anniversaries", href: "/occasions/anniversary", desc: "Romantic long-stem rose tributes" },
       { name: "Love & Romance", href: "/occasions/love-and-romance", desc: "Red roses, chocolates & greeting cards" },
       { name: "Barat & Walima Décor", href: "/occasions/barat-and-walima", desc: "Stage floral arches & car decor" },
@@ -60,6 +61,8 @@ const NAV_ITEMS: NavItem[] = [
       { name: "Fresh Bakery Cakes", href: "/gifts-and-cakes?filter=layers-cakes", desc: "Fudge, red velvet & lotus cakes" },
       { name: "Gourmet Chocolates & Mithai", href: "/gifts-and-cakes?filter=chocolates", desc: "Ferrero Rocher & artisan hampers" },
       { name: "Fresh Flower Gajray", href: "/gajray-lahore", desc: "Motia & rose wrist cuffs", badge: "Handmade" },
+      { name: "Fresh Garlands (Haar & Mala)", href: "/garlands-lahore", desc: "Rose & motia haar for weddings" },
+      { name: "Fresh Flower Jewellery", href: "/flower-jewellery-lahore", desc: "Mehndi & haldi floral sets" },
       { name: "Cash Money Bouquets", href: "/money-bouquets", desc: "Crisp State Bank currency bouquets" },
     ],
   },

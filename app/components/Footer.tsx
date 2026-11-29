@@ -96,6 +96,8 @@ export default function Footer() {
               <li><Link href="/roses" className="hover:text-[#C6A15B] transition-colors">Roses Collection</Link></li>
               <li><Link href="/sunflower-bouquet-lahore" className="hover:text-[#C6A15B] transition-colors">Sunflower Bouquets</Link></li>
               <li><Link href="/gajray-lahore" className="hover:text-[#C6A15B] transition-colors">Fresh Gajray</Link></li>
+              <li><Link href="/garlands-lahore" className="hover:text-[#C6A15B] transition-colors">Fresh Garlands</Link></li>
+              <li><Link href="/flower-jewellery-lahore" className="hover:text-[#C6A15B] transition-colors">Flower Jewellery</Link></li>
               <li><Link href="/bestsellers" className="hover:text-[#C6A15B] transition-colors">Bestsellers</Link></li>
             </ul>
           </div>
