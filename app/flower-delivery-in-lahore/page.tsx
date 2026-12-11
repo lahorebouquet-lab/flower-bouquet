@@ -18,7 +18,7 @@ export const metadata: Metadata = withSeo("/flower-delivery-in-lahore", {
   },
   openGraph: {
     title: "Flower Delivery in Lahore | Same-Day Bouquets, Order Online",
-    description: "Order flowers online for delivery anywhere in Lahore. Same-day bouquets, photo before dispatch, and card messages. Order before 4 PM for same-day delivery.",
+    description: "Order flowers online for delivery anywhere in Lahore. Same-day bouquets, photo before dispatch, and card messages. Order by 10 PM for same-day delivery.",
     url: `${SITE_URL}/flower-delivery-in-lahore`,
     siteName: "Lahore Bouquet",
     locale: "en_PK",
@@ -67,7 +67,7 @@ export default async function FlowerDeliveryLahorePage() {
         name: "Do you offer same-day flower delivery in Lahore?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Orders placed before 4:00 PM are delivered the same day within 90 minutes across all major Lahore localities."
+          text: "Yes. Orders placed by 10:00 PM are delivered the same day within 90 minutes across all major Lahore localities."
         }
       },
       {
@@ -165,7 +165,7 @@ export default async function FlowerDeliveryLahorePage() {
 
           {/* AEO / GEO Direct Answer Paragraph */}
           <p className="text-[#F8F3EA]/90 text-sm sm:text-base leading-relaxed font-light">
-            We deliver fresh flowers across Lahore, usually within <strong>90 minutes</strong> of confirming your order. If you order before <strong>4:00 PM</strong>, your flowers reach the destination on the same day. Every arrangement is hand-tied to order at our Gulberg atelier, and a live photo is sent on WhatsApp before dispatch. Order online or call <a href="tel:+923104225974" className="text-[#C6A15B] font-semibold hover:underline">0310-4225974</a>.
+            We deliver fresh flowers across Lahore, usually within <strong>90 minutes</strong> of confirming your order. If you order by <strong>10:00 PM</strong>, your flowers reach the destination on the same day. Every arrangement is hand-tied to order at our Gulberg atelier, and a live photo is sent on WhatsApp before dispatch. Order online or call <a href="tel:+923104225974" className="text-[#C6A15B] font-semibold hover:underline">0310-4225974</a>.
           </p>
 
           <div className="flex flex-wrap gap-4 pt-3 text-xs text-white/80">
@@ -332,7 +332,7 @@ export default async function FlowerDeliveryLahorePage() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs text-[#2A2A2A] leading-relaxed">
           <div className="space-y-1.5 p-4 rounded-xl bg-[#F8F3EA] border border-[#E5DED2]">
             <h3 className="font-semibold text-[#0B0B0B] text-sm">Do you offer same-day flower delivery in Lahore?</h3>
-            <p>Yes. Orders placed before 4:00 PM are delivered the same day within 90 minutes across all major Lahore localities.</p>
+            <p>Yes. Orders placed by 10:00 PM are delivered the same day within 90 minutes across all major Lahore localities.</p>
           </div>
           <div className="space-y-1.5 p-4 rounded-xl bg-[#F8F3EA] border border-[#E5DED2]">
             <h3 className="font-semibold text-[#0B0B0B] text-sm">Can I choose a specific delivery time?</h3>

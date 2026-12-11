@@ -84,7 +84,7 @@ export default async function ChocolateBouquetsLahorePage() {
         name: "Can I get a chocolate bouquet delivered today in Lahore?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Same-day delivery is available within 90 minutes for orders confirmed before 4:00 PM."
+          text: "Yes. Same-day delivery is available within 90 minutes for orders confirmed by 10:00 PM."
         }
       },
       {
@@ -301,7 +301,7 @@ export default async function ChocolateBouquetsLahorePage() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs text-[#2A2A2A] leading-relaxed">
           <div className="space-y-1.5 p-4 rounded-xl bg-[#F8F3EA] border border-[#E5DED2]">
             <h3 className="font-semibold text-[#0B0B0B] text-sm">Can I get a chocolate bouquet delivered today in Lahore?</h3>
-            <p>Yes. Same-day delivery is available within 90 minutes for orders confirmed before 4:00 PM.</p>
+            <p>Yes. Same-day delivery is available within 90 minutes for orders confirmed by 10:00 PM.</p>
           </div>
           <div className="space-y-1.5 p-4 rounded-xl bg-[#F8F3EA] border border-[#E5DED2]">
             <h3 className="font-semibold text-[#0B0B0B] text-sm">How long do the chocolates stay fresh?</h3>

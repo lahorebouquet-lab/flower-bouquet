@@ -35,7 +35,7 @@ const FAQS = [
   },
   {
     "q": "How long does flower delivery take in Lahore?",
-    "a": "Same-day delivery within 90 minutes for orders placed before 4:00 PM Pakistan time. Order earlier in the day for the fastest delivery."
+    "a": "Same-day delivery within 90 minutes for orders placed by 10:00 PM Pakistan time. Order earlier in the day for the fastest delivery."
   },
   {
     "q": "Can I see the bouquet before it is delivered?",
@@ -165,7 +165,7 @@ export default function SendFlowersToLahoreFromSaudiArabiaPage() {
             Send Flowers to Lahore from Saudi Arabia – Same-Day in 2-5 Hours
           </h1>
           <p className="text-sm sm:text-base text-[#2A2A2A] leading-relaxed">
-            <strong>Working in Saudi Arabia and want to send flowers to family in Lahore?</strong> Wherever you are in Saudi Arabia (Riyadh, Jeddah, Dammam, Makkah, Madinah or anywhere else in Saudi Arabia), Lahore Bouquet delivers fresh, hand-tied bouquets across Lahore — DHA, Gulberg, Bahria Town, Model Town, Johar Town and more. Order on WhatsApp at <strong>0310-4225974</strong>, pay by international debit or credit card, and see a real photo of the actual bouquet on WhatsApp before it is dispatched. <strong>Same-day delivery within 90 minutes</strong> for orders placed before 4 PM Pakistan time.
+            <strong>Working in Saudi Arabia and want to send flowers to family in Lahore?</strong> Wherever you are in Saudi Arabia (Riyadh, Jeddah, Dammam, Makkah, Madinah or anywhere else in Saudi Arabia), Lahore Bouquet delivers fresh, hand-tied bouquets across Lahore — DHA, Gulberg, Bahria Town, Model Town, Johar Town and more. Order on WhatsApp at <strong>0310-4225974</strong>, pay by international debit or credit card, and see a real photo of the actual bouquet on WhatsApp before it is dispatched. <strong>Same-day delivery within 90 minutes</strong> for orders placed by 10 PM Pakistan time.
           </p>
           <div className="flex flex-wrap justify-center gap-3 pt-2">
             <Link
@@ -279,7 +279,7 @@ export default function SendFlowersToLahoreFromSaudiArabiaPage() {
             Ordering Across the Time Difference
           </h2>
           <p className="text-sm text-[#2A2A2A] text-center max-w-2xl mx-auto leading-relaxed">
-            Lahore is 2 hours ahead of Saudi Arabia all year round, because neither Pakistan nor Saudi Arabia uses daylight saving time. Our 4 PM Pakistan-time cut-off for same-day delivery is 2:00 PM in Riyadh and Jeddah, so an order placed in your morning or at lunchtime still arrives in Lahore the same afternoon. We are open every day from 9:00 AM to 1:00 AM Pakistan time, which is 7:00 AM to 11:00 PM in Saudi Arabia.
+            Lahore is 2 hours ahead of Saudi Arabia all year round, because neither Pakistan nor Saudi Arabia uses daylight saving time. You can order for same-day delivery until 10 PM Pakistan time, which is 8:00 PM in Riyadh and Jeddah, so an order placed any time up to your evening still arrives in Lahore the same day. We are open every day from 9:00 AM to 1:00 AM Pakistan time, which is 7:00 AM to 11:00 PM in Saudi Arabia.
           </p>
           <div className="grid sm:grid-cols-2 gap-4">
             <div className="p-5 rounded-2xl bg-[#F8F3EA] border border-[#E5DED2]">
@@ -288,7 +288,7 @@ export default function SendFlowersToLahoreFromSaudiArabiaPage() {
             </div>
             <div className="p-5 rounded-2xl bg-[#F8F3EA] border border-[#E5DED2]">
               <h3 className="font-bold text-[#0B0B0B] text-sm">Same-day cut-off</h3>
-              <p className="text-xs text-[#2A2A2A] mt-2 leading-relaxed">Order before 4:00 PM Pakistan time, which is 2:00 PM in Riyadh and Jeddah, for delivery the same day within 90 minutes.</p>
+              <p className="text-xs text-[#2A2A2A] mt-2 leading-relaxed">Order by 10:00 PM Pakistan time, which is 8:00 PM in Riyadh and Jeddah, for delivery the same day within 90 minutes.</p>
             </div>
           </div>
         </div>
@@ -332,7 +332,7 @@ export default function SendFlowersToLahoreFromSaudiArabiaPage() {
             </div>
             <div className="p-5 rounded-2xl bg-[#F8F3EA] border border-[#E5DED2]">
               <h3 className="font-bold text-[#0B0B0B] text-sm flex items-center gap-2"><Clock size={16} className="text-[#8B1E2D]" /> Delivery Time</h3>
-              <p className="text-xs text-[#2A2A2A] mt-2 leading-relaxed"><strong>Same-day within 90 minutes</strong> for orders placed before 4:00 PM Pakistan time. Midnight slot: 11:30 PM–12:15 AM (book before 8:00 PM).</p>
+              <p className="text-xs text-[#2A2A2A] mt-2 leading-relaxed"><strong>Same-day within 90 minutes</strong> for orders placed by 10:00 PM Pakistan time. Midnight slot: 11:30 PM–12:15 AM (book before 8:00 PM).</p>
             </div>
             <div className="p-5 rounded-2xl bg-[#F8F3EA] border border-[#E5DED2]">
               <h3 className="font-bold text-[#0B0B0B] text-sm flex items-center gap-2"><MessageCircle size={16} className="text-[#8B1E2D]" /> Payment</h3>
@@ -351,7 +351,7 @@ export default function SendFlowersToLahoreFromSaudiArabiaPage() {
           <div className="grid sm:grid-cols-2 gap-4">
             <div className="flex items-start gap-3 bg-white rounded-xl p-4 border border-[#E5DED2]">
               <span className="text-[#8B1E2D] mt-0.5"><Clock size={20} /></span>
-              <p className="text-sm">Same-day delivery within 90 minutes across Lahore for orders placed before 4:00 PM Pakistan time</p>
+              <p className="text-sm">Same-day delivery within 90 minutes across Lahore for orders placed by 10:00 PM Pakistan time</p>
             </div>
             <div className="flex items-start gap-3 bg-white rounded-xl p-4 border border-[#E5DED2]">
               <span className="text-[#8B1E2D] mt-0.5"><Camera size={20} /></span>

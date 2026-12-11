@@ -20,7 +20,7 @@ export const metadata: Metadata = withSeo("/delivery-areas/shadman", {
 const FAQS = [
   {
     q: "How long does flower delivery to Shadman take, and what is the fee?",
-    a: "Delivery to Shadman takes up to 90 minutes after we confirm your order, and the fee is a flat Rs. 800. Orders placed before 4 PM arrive the same day.",
+    a: "Delivery to Shadman takes up to 90 minutes after we confirm your order, and the fee is a flat Rs. 800. Orders placed by 10 PM arrive the same day.",
   },
   {
     q: "Which parts of Shadman do you deliver to?",
@@ -124,7 +124,7 @@ export default function ShadmanDeliveryPage() {
         </div>
         <ul className="space-y-2 text-xs text-[#2A2A2A] list-disc list-inside leading-relaxed">
           <li><strong>Delivery fee: Rs. 800</strong> across Shadman, the same flat fee as every listed Lahore area.</li>
-          <li><strong>Delivery time: within 90 minutes</strong>, 7 days a week, 9 AM to 1 AM. Order before 4 PM for same-day delivery.</li>
+          <li><strong>Delivery time: within 90 minutes</strong>, 7 days a week, 9 AM to 1 AM. Order by 10 PM for same-day delivery.</li>
           <li><strong>Midnight slot:</strong> 11:30 PM to 12:15 AM. Book on WhatsApp by 8 PM.</li>
           <li><strong>Payment:</strong> bank transfer, JazzCash, EasyPaisa or an international card. No Cash on Delivery.</li>
           <li><strong>Bouquets start at Rs. 1,239.</strong> See the full <Link href="/prices" className="text-[#8B1E2D] underline">price list</Link>.</li>

@@ -55,7 +55,7 @@ const FAQS = [
   },
   {
     q: "How much will 12 roses cost?",
-    a: "At Lahore Bouquet, bouquets with exactly 12 roses include the Native Red bouquet (12 red roses with baby's breath) for Rs. 7,249, the Queen's Aura bouquet (12 imported roses with 10 Ferrero Rocher) for Rs. 10,599, and Blushing Midnight Roses (12 fresh pink and white-edged roses) for Rs. 17,499. All three include Rs. 800 delivery in Lahore, with same-day delivery within 90 minutes on orders placed before 4 PM."
+    a: "At Lahore Bouquet, bouquets with exactly 12 roses include the Native Red bouquet (12 red roses with baby's breath) for Rs. 7,249, the Queen's Aura bouquet (12 imported roses with 10 Ferrero Rocher) for Rs. 10,599, and Blushing Midnight Roses (12 fresh pink and white-edged roses) for Rs. 17,499. All three include Rs. 800 delivery in Lahore, with same-day delivery within 90 minutes on orders placed by 10 PM."
   },
   {
     q: "How much does a 500 roses bouquet cost in Pakistan?",

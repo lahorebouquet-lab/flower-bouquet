@@ -30,7 +30,7 @@ const GUIDE: [string, string][] = [
   ],
   [
     "Hours and timing",
-    "Open daily from 9 AM to 1 AM. Orders placed before 4 PM Pakistan time are delivered the same day, within 90 minutes."
+    "Open daily from 9 AM to 1 AM. Orders placed by 10 PM Pakistan time are delivered the same day, within 90 minutes."
   ],
   [
     "Cost",
@@ -44,7 +44,7 @@ const GUIDE: [string, string][] = [
 const FAQS: { q: string; a: string }[] = [
   {
     "q": "Do you deliver flowers on the same day in Lahore?",
-    "a": "Yes. Orders placed before 4 PM Pakistan time are delivered the same day, within 90 minutes."
+    "a": "Yes. Orders placed by 10 PM Pakistan time are delivered the same day, within 90 minutes."
   },
   {
     "q": "How much is delivery?",

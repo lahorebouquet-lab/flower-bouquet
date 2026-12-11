@@ -122,7 +122,7 @@ export default async function RosesPage() {
         name: "Can I get a rose bouquet in Lahore delivered today?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Of course! A rose bouquet in Lahore ordered before 4:00 PM reaches you within 90 minutes, anywhere in the city. And we always share a photo on WhatsApp before dispatch, so you approve the exact bouquet first."
+          text: "Of course! A rose bouquet in Lahore ordered by 10:00 PM reaches you within 90 minutes, anywhere in the city. And we always share a photo on WhatsApp before dispatch, so you approve the exact bouquet first."
         }
       },
       {
@@ -350,7 +350,7 @@ export default async function RosesPage() {
           </div>
           <div className="space-y-1.5 p-4 rounded-xl bg-[#F8F3EA] border border-[#E5DED2]">
             <h3 className="font-semibold text-[#0B0B0B] text-sm">Can I get a rose bouquet in Lahore delivered today?</h3>
-            <p>Of course! A rose bouquet in Lahore ordered before 4:00 PM reaches you within 90 minutes, anywhere in the city. And we always share a photo on WhatsApp before dispatch, so you approve the exact bouquet first.</p>
+            <p>Of course! A rose bouquet in Lahore ordered by 10:00 PM reaches you within 90 minutes, anywhere in the city. And we always share a photo on WhatsApp before dispatch, so you approve the exact bouquet first.</p>
           </div>
           <div className="space-y-1.5 p-4 rounded-xl bg-[#F8F3EA] border border-[#E5DED2]">
             <h3 className="font-semibold text-[#0B0B0B] text-sm">Can I get midnight rose delivery in Lahore?</h3>

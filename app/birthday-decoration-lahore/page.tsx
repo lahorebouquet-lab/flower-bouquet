@@ -48,7 +48,7 @@ const FAQS = [
   },
   {
     q: "How early should I book birthday decoration?",
-    a: "For weekends and peak dates, book 2–3 days in advance. For simple balloon setups on weekdays, same-day booking is usually possible if you message us before 4 PM.",
+    a: "For weekends and peak dates, book 2–3 days in advance. For simple balloon setups on weekdays, same-day booking is usually possible if you message us early in the day.",
   },
   {
     q: "Which areas of Lahore do you cover for decoration?",

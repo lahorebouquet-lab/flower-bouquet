@@ -180,7 +180,7 @@ export default async function BouquetsPage({
         name: "Can I get a flower bouquet in Lahore delivered today?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Absolutely — that's our speciality! Order a flower bouquet in Lahore before 4:00 PM and we'll deliver it within 90 minutes, anywhere in the city. Every bouquet goes out with a photo on WhatsApp first, so you can see exactly what your loved one will receive."
+          text: "Absolutely — that's our speciality! Order a flower bouquet in Lahore by 10:00 PM and we'll deliver it within 90 minutes, anywhere in the city. Every bouquet goes out with a photo on WhatsApp first, so you can see exactly what your loved one will receive."
         }
       },
       {
@@ -228,7 +228,7 @@ export default async function BouquetsPage({
         name: "Can I get a bouquet delivered today in Lahore?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Order before 4:00 PM and your bouquet arrives the same day within 90 minutes, with Rs. 800 delivery across Lahore. A midnight slot (11:30 PM–12:15 AM) is also available for birthdays."
+          text: "Yes. Order by 10:00 PM and your bouquet arrives the same day within 90 minutes, with Rs. 800 delivery across Lahore. A midnight slot (11:30 PM–12:15 AM) is also available for birthdays."
         }
       },
       {
@@ -544,7 +544,7 @@ export default async function BouquetsPage({
           Ordering is simple. Add your bouquet to the bag, choose your delivery area, date and time slot, and pay by bank transfer, JazzCash, EasyPaisa or card — or order directly on WhatsApp at 0310-4225974. Before your bouquet leaves, we send you a photo of the actual arrangement on WhatsApp for your approval.
         </p>
         <p className="text-xs sm:text-sm text-[#555555] leading-relaxed">
-          Delivery is Rs. 800 across Lahore — DHA, Gulberg, Johar Town, Bahria Town, Model Town, Cantt, Wapda Town and Township — and same-day orders placed before 4:00 PM arrive within 90 minutes. Need a birthday surprise at midnight? Our 11:30 PM to 12:15 AM midnight slot has you covered. We are open every day from 9:00 AM to 1:00 AM, so a fresh bouquet is never far away. Sending flowers to someone in Lahore from another city or from abroad? Read our guide on <Link href="/blog/how-to-order-flowers-online-lahore-2026" className="text-[#8B1E2D] underline font-semibold">how to send flowers to Lahore</Link>.
+          Delivery is Rs. 800 across Lahore — DHA, Gulberg, Johar Town, Bahria Town, Model Town, Cantt, Wapda Town and Township — and same-day orders placed by 10:00 PM arrive within 90 minutes. Need a birthday surprise at midnight? Our 11:30 PM to 12:15 AM midnight slot has you covered. We are open every day from 9:00 AM to 1:00 AM, so a fresh bouquet is never far away. Sending flowers to someone in Lahore from another city or from abroad? Read our guide on <Link href="/blog/how-to-order-flowers-online-lahore-2026" className="text-[#8B1E2D] underline font-semibold">how to send flowers to Lahore</Link>.
         </p>
       </section>
 
@@ -582,7 +582,7 @@ export default async function BouquetsPage({
           </div>
           <div className="space-y-1.5 p-4 rounded-xl bg-[#F8F3EA] border border-[#E5DED2]">
             <h3 className="font-semibold text-[#0B0B0B] text-sm">Can I get a flower bouquet in Lahore delivered today?</h3>
-            <p>Absolutely — that's our speciality! Order a flower bouquet in Lahore before 4:00 PM and we'll deliver it within 90 minutes, anywhere in the city. Every bouquet goes out with a photo on WhatsApp first, so you can see exactly what your loved one will receive.</p>
+            <p>Absolutely — that's our speciality! Order a flower bouquet in Lahore by 10:00 PM and we'll deliver it within 90 minutes, anywhere in the city. Every bouquet goes out with a photo on WhatsApp first, so you can see exactly what your loved one will receive.</p>
           </div>
           <div className="space-y-1.5 p-4 rounded-xl bg-[#F8F3EA] border border-[#E5DED2]">
             <h3 className="font-semibold text-[#0B0B0B] text-sm">What is the best flower bouquet for a birthday?</h3>
@@ -606,7 +606,7 @@ export default async function BouquetsPage({
           </div>
           <div className="space-y-1.5 p-4 rounded-xl bg-[#F8F3EA] border border-[#E5DED2]">
             <h3 className="font-semibold text-[#0B0B0B] text-sm">Can I get a bouquet delivered today in Lahore?</h3>
-            <p>Yes. Order before 4:00 PM and your bouquet arrives the same day within 90 minutes, with Rs. 800 delivery across Lahore. A midnight slot (11:30 PM–12:15 AM) is also available for birthdays.</p>
+            <p>Yes. Order by 10:00 PM and your bouquet arrives the same day within 90 minutes, with Rs. 800 delivery across Lahore. A midnight slot (11:30 PM–12:15 AM) is also available for birthdays.</p>
           </div>
           <div className="space-y-1.5 p-4 rounded-xl bg-[#F8F3EA] border border-[#E5DED2]">
             <h3 className="font-semibold text-[#0B0B0B] text-sm">Do you sell sunflower and chocolate bouquets?</h3>

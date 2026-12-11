@@ -47,7 +47,7 @@ const FAQS = [
   },
   {
     "q": "Can I get flowers delivered to my wife today?",
-    "a": "Yes. Orders placed before 4:00 PM Pakistan time are delivered the same day within 90 minutes across Lahore."
+    "a": "Yes. Orders placed by 10:00 PM Pakistan time are delivered the same day within 90 minutes across Lahore."
   },
   {
     "q": "Can I add a cake or a gift with the flowers?",
@@ -326,7 +326,7 @@ export default function FlowersForWifeInLahorePage() {
             </div>
             <div className="p-5 rounded-2xl bg-[#F8F3EA] border border-[#E5DED2]">
               <h3 className="font-bold text-[#0B0B0B] text-sm flex items-center gap-2"><Clock size={16} className="text-[#8B1E2D]" /> Delivery Time</h3>
-              <p className="text-xs text-[#2A2A2A] mt-2 leading-relaxed"><strong>Same-day within 90 minutes</strong> for orders placed before 4:00 PM Pakistan time. Midnight slot: 11:30 PM–12:15 AM (book before 8:00 PM).</p>
+              <p className="text-xs text-[#2A2A2A] mt-2 leading-relaxed"><strong>Same-day within 90 minutes</strong> for orders placed by 10:00 PM Pakistan time. Midnight slot: 11:30 PM–12:15 AM (book before 8:00 PM).</p>
             </div>
             <div className="p-5 rounded-2xl bg-[#F8F3EA] border border-[#E5DED2]">
               <h3 className="font-bold text-[#0B0B0B] text-sm flex items-center gap-2"><MessageCircle size={16} className="text-[#8B1E2D]" /> Payment</h3>
@@ -345,7 +345,7 @@ export default function FlowersForWifeInLahorePage() {
           <div className="grid sm:grid-cols-2 gap-4">
             <div className="flex items-start gap-3 bg-white rounded-xl p-4 border border-[#E5DED2]">
               <span className="text-[#8B1E2D] mt-0.5"><Clock size={20} /></span>
-              <p className="text-sm">Same-day delivery within 90 minutes across Lahore for orders placed before 4:00 PM</p>
+              <p className="text-sm">Same-day delivery within 90 minutes across Lahore for orders placed by 10:00 PM</p>
             </div>
             <div className="flex items-start gap-3 bg-white rounded-xl p-4 border border-[#E5DED2]">
               <span className="text-[#8B1E2D] mt-0.5"><Camera size={20} /></span>

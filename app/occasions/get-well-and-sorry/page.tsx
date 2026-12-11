@@ -35,7 +35,7 @@ const GUIDE_TITLE = "Choosing Get-Well and Sorry Flowers in Lahore";
 const GUIDE: [string, string][] = [
   ["Get-well flowers", "Pick light, cheerful flowers such as sunflowers or soft mixed bouquets. Keep fragrance light for hospital rooms, and check with the hospital about flower rules before you send. We deliver to hospitals including CMH and Shaukat Khanum in listed areas."],
   ["Saying sorry", "A hand-tied bouquet with a short, sincere note usually works better than a very large arrangement. Write the message the way you would say it, and we will include it on the card with your order."],
-  ["Timing and delivery", "Orders placed before 4 PM Pakistan time are delivered the same day, within 90 minutes, between 9 AM and 1 AM. Give the ward or room number and a phone number so the rider can reach the patient's family."],
+  ["Timing and delivery", "Orders placed by 10 PM Pakistan time are delivered the same day, within 90 minutes, between 9 AM and 1 AM. Give the ward or room number and a phone number so the rider can reach the patient's family."],
   ["Payment", "We accept bank transfer, JazzCash, EasyPaisa and international cards. Cash on Delivery is not available."],
 ];
 
@@ -154,7 +154,7 @@ export default async function GetWellAndSorryPage() {
           { q: "Can you deliver get well flowers to a hospital in Lahore?", a: "Yes, to hospitals in our listed areas, including CMH and Shaukat Khanum. Give the ward or room number and a family member's phone number, and check the hospital's rules on flowers before you order." },
           { q: "Which flowers are good for someone who is unwell?", a: "Light, cheerful flowers such as sunflowers or soft mixed bouquets, with little scent, work best in a hospital room." },
           { q: "What flowers should I send to say sorry?", a: "A modest hand-tied bouquet with a short, sincere note usually says more than a very large arrangement. White or soft pink roses are a common choice." },
-          { q: "How quickly can get well flowers arrive?", a: "Orders placed before 4 PM are delivered the same day, within 90 minutes. Delivery is a flat Rs. 800 in our listed Lahore areas." },
+          { q: "How quickly can get well flowers arrive?", a: "Orders placed by 10 PM are delivered the same day, within 90 minutes. Delivery is a flat Rs. 800 in our listed Lahore areas." },
           { q: "How can I pay?", a: "Bank transfer, JazzCash, EasyPaisa or an international debit or credit card. Cash on Delivery is not available, and the order is confirmed once payment is received." },
         ]}
       />

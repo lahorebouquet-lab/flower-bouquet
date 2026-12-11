@@ -43,7 +43,7 @@ const FAQS = [
   },
   {
     q: "Can I order gajray for the same day in Lahore?",
-    a: "Yes. Order before 4 PM for same-day delivery within 90 minutes. For 10+ pairs (family functions), order the evening before so we reserve enough fresh jasmine."
+    a: "Yes. Order by 10 PM for same-day delivery within 90 minutes. For 10+ pairs (family functions), order the evening before so we reserve enough fresh jasmine."
   },
   {
     q: "Do you make floral jewellery for mehndi?",

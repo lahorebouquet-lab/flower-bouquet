@@ -68,7 +68,7 @@ const FAQS = [
   },
   {
     q: "Can I get gajray delivered in Lahore on Gajra Day 2026?",
-    a: "Yes. Order on WhatsApp (0310-4225974) — for Gajra Day, booking a day ahead is best, and orders placed before 4:00 PM are still delivered the same day within 90 minutes with Rs. 800 delivery. We photograph your actual gajray for WhatsApp approval before dispatch, and you can pay by bank transfer, JazzCash, EasyPaisa or card."
+    a: "Yes. Order on WhatsApp (0310-4225974) — for Gajra Day, booking a day ahead is best, and orders placed by 10:00 PM are still delivered the same day within 90 minutes with Rs. 800 delivery. We photograph your actual gajray for WhatsApp approval before dispatch, and you can pay by bank transfer, JazzCash, EasyPaisa or card."
   }
 ];
 

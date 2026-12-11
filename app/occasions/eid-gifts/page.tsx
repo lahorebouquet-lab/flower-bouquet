@@ -34,7 +34,7 @@ export const metadata: Metadata = withSeo("/occasions/eid-gifts", {
 const GUIDE_TITLE = "Eid Gift Ideas and Ordering Tips in Lahore";
 const GUIDE: [string, string][] = [
   ["Gift ideas that travel well", "Hand-tied bouquets, chocolate bouquets, cakes and gift hampers are the most popular choices for family and friends. A bouquet from Rs. 1,239 works for a neighbour or colleague, while larger arrangements and combos suit parents and in-laws."],
-  ["Order ahead around Eid", "Eid dates depend on the moon sighting and delivery slots fill up in the last days. Order a few days early where you can, and message us on WhatsApp to reserve a time. Orders placed before 4 PM Pakistan time are delivered the same day on regular days."],
+  ["Order ahead around Eid", "Eid dates depend on the moon sighting and delivery slots fill up in the last days. Order a few days early where you can, and message us on WhatsApp to reserve a time. Orders placed by 10 PM Pakistan time are delivered the same day on regular days."],
   ["Gifts for people in another city", "If you are abroad or in another city and your family is in Lahore, give us the full address, a phone number for the recipient and your message. We send a photo before dispatch so you can see what will arrive."],
   ["Payment", "We accept bank transfer, JazzCash, EasyPaisa and international cards. Cash on Delivery is not available."],
 ];
@@ -144,7 +144,7 @@ export default async function EidGiftsPage() {
       <PageFaq
         faqs={[
           { q: "Do you deliver Eid flowers and gifts in Lahore?", a: "Yes. We deliver bouquets, chocolate bouquets, cakes and gift hampers in our listed Lahore areas, including on Chand Raat and the days of Eid, between 9 AM and 1 AM." },
-          { q: "When should I order for Eid?", a: "A few days early if you can. Eid depends on the moon sighting and slots fill up in the last days. On regular days, orders placed before 4 PM are delivered the same day." },
+          { q: "When should I order for Eid?", a: "A few days early if you can. Eid depends on the moon sighting and slots fill up in the last days. On regular days, orders placed by 10 PM are delivered the same day." },
           { q: "Can I send an Eid gift to my family in Lahore from abroad?", a: "Yes. Order online, pay by international card and give the recipient's address and phone number. We send you a photo of the gift on WhatsApp before dispatch." },
           { q: "What does Eid delivery cost?", a: "Delivery is a flat Rs. 800 in our listed Lahore areas. Hand-tied bouquets start from Rs. 1,239." },
           { q: "How can I pay?", a: "Bank transfer, JazzCash, EasyPaisa or an international debit or credit card. Cash on Delivery is not available, and the order is confirmed once payment is received." },

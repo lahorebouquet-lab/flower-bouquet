@@ -133,7 +133,7 @@ const FAQS = [
   },
   {
     q: "When should I order for same-day or midnight delivery in Lahore?",
-    a: "For same-day delivery, order before 4:00 PM and your bouquet arrives within 90 minutes. For a midnight birthday surprise, the slot is 11:30 PM–12:15 AM and must be booked before 8:00 PM. Delivery is Rs. 800 across listed Lahore areas, including DHA, Gulberg, Model Town, Johar Town and Bahria Town.",
+    a: "For same-day delivery, order by 10:00 PM and your bouquet arrives within 90 minutes. For a midnight birthday surprise, the slot is 11:30 PM–12:15 AM and must be booked before 8:00 PM. Delivery is Rs. 800 across listed Lahore areas, including DHA, Gulberg, Model Town, Johar Town and Bahria Town.",
   },
 ];
 
@@ -229,7 +229,7 @@ export default async function BestBouquetInLahorePage() {
                 {
                   icon: <Clock size={20} />,
                   title: "Short time between tying and doorstep",
-                  text: "Flowers fade by the hour once cut. Order before 4:00 PM and your bouquet is delivered the same day within 90 minutes — not carried over to tomorrow.",
+                  text: "Flowers fade by the hour once cut. Order by 10:00 PM and your bouquet is delivered the same day within 90 minutes — not carried over to tomorrow.",
                 },
                 {
                   icon: <Wallet size={20} />,
@@ -343,7 +343,7 @@ export default async function BestBouquetInLahorePage() {
                 },
                 {
                   q: "How fast will it reach them, and what is the cut-off?",
-                  a: "Order before 4:00 PM for same-day delivery within 90 minutes. Midnight surprises (11:30 PM–12:15 AM) are booked before 8:00 PM.",
+                  a: "Order by 10:00 PM for same-day delivery within 90 minutes. Midnight surprises (11:30 PM–12:15 AM) are booked before 8:00 PM.",
                 },
                 {
                   q: "Is delivery (Rs. 800) in my area?",
@@ -426,7 +426,7 @@ export default async function BestBouquetInLahorePage() {
               Still Deciding? Tell Us the Occasion
             </h2>
             <p className="text-white/90 max-w-xl mx-auto">
-              Message us the occasion and your budget on WhatsApp — we will suggest two or three real options with photos, and deliver today if you order before 4:00 PM.
+              Message us the occasion and your budget on WhatsApp — we will suggest two or three real options with photos, and deliver today if you order by 10:00 PM.
             </p>
             <div className="flex flex-wrap gap-3 justify-center">
               <a

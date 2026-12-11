@@ -391,7 +391,7 @@ export default function LandingPage() {
                 </button>
               </div>
               <p className="urgency">
-                <Clock3 size={15} /> Order before 4:00 PM for same-day
+                <Clock3 size={15} /> Order by 10:00 PM for same-day
                 delivery.
               </p>
               <div className="hero-trust">

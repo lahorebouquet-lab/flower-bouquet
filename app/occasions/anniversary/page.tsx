@@ -34,7 +34,7 @@ export const metadata: Metadata = withSeo("/occasions/anniversary", {
 const GUIDE_TITLE = "Choosing Anniversary Flowers in Lahore";
 const GUIDE: [string, string][] = [
   ["Match the flowers to the milestone", "For an early anniversary, a hand-tied red rose bouquet from around Rs. 1,499 says it simply. For a bigger year, a large arrangement (our signature bouquets go up to Rs. 7,499) or a 50-rose bouquet makes more of a statement. Many couples send one rose for every year they have been together."],
-  ["Plan the surprise timing", "Orders placed before 4 PM Pakistan time are delivered the same day, within 90 minutes. For a midnight surprise, message us on WhatsApp before 8 PM to reserve the slot and we will confirm the time with you."],
+  ["Plan the surprise timing", "Orders placed by 10 PM Pakistan time are delivered the same day, within 90 minutes. For a midnight surprise, message us on WhatsApp before 8 PM to reserve the slot and we will confirm the time with you."],
   ["Add a cake and a message", "Roses pair well with a cake from our gifts range. Send the card message with your order and we will include it with the bouquet. A photo of the finished arrangement is sent on WhatsApp before dispatch so you can approve it."],
   ["Delivery and payment", "We deliver across listed Lahore areas from 9 AM to 1 AM. We accept bank transfer, JazzCash, EasyPaisa and international cards. Cash on Delivery is not available."],
 ];

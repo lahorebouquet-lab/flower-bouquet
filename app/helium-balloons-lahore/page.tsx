@@ -47,7 +47,7 @@ const FAQS = [
   },
   {
     q: "Can I get balloons delivered the same day in Lahore?",
-    a: "Yes. Balloon bunches and loose helium balloons are delivered same-day (90 minutes) across DHA, Gulberg, Model Town, Johar Town, Bahria Town, Cantt, Wapda Town and Askari for orders placed before 4:00 PM."
+    a: "Yes. Balloon bunches and loose helium balloons are delivered same-day (90 minutes) across DHA, Gulberg, Model Town, Johar Town, Bahria Town, Cantt, Wapda Town and Askari for orders placed by 10:00 PM."
   },
   {
     q: "What payment methods do you accept?",
@@ -75,7 +75,7 @@ const FAQS = [
   },
   {
     q: "What does balloon delivery cost?",
-    a: "Yes — delivery is Rs. 800 across Lahore on helium balloons and balloon bunches. Order before 4:00 PM for same-day delivery within 90 minutes, and pay by bank transfer, JazzCash, EasyPaisa or card."
+    a: "Yes — delivery is Rs. 800 across Lahore on helium balloons and balloon bunches. Order by 10:00 PM for same-day delivery within 90 minutes, and pay by bank transfer, JazzCash, EasyPaisa or card."
   }
 ];
 

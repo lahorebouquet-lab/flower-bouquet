@@ -61,7 +61,7 @@ const FAQ_ITEMS = [
   },
   {
     q: "Can I get a bouquet under Rs. 2,000 delivered today?",
-    a: "Yes. Order before 4:00 PM and your bouquet arrives the same day within 90 minutes. A midnight slot (11:30 PM–12:15 AM) is also available — book before 8:00 PM.",
+    a: "Yes. Order by 10:00 PM and your bouquet arrives the same day within 90 minutes. A midnight slot (11:30 PM–12:15 AM) is also available — book before 8:00 PM.",
   },
   {
     q: "Can I see the bouquet before it is delivered?",
@@ -242,7 +242,7 @@ export default async function BouquetsUnder2000Page() {
           Pick a bouquet above, add it to the bag, choose your delivery area, date and time slot, and pay by bank transfer, JazzCash, EasyPaisa or card — or order directly on WhatsApp at 0310-4225974. Before your bouquet leaves, we send you a photo of the actual arrangement on WhatsApp for your approval.
         </p>
         <p className="text-xs sm:text-sm text-[#555555] leading-relaxed">
-          Delivery is Rs. 800 across Lahore — DHA, Gulberg, Johar Town, Bahria Town, Model Town, Cantt, Wapda Town and Township — and same-day orders placed before 4:00 PM arrive within 90 minutes. Need a birthday surprise at midnight? Our 11:30 PM to 12:15 AM midnight slot has you covered — book before 8:00 PM. We are open every day from 9:00 AM to 1:00 AM. Sending flowers to someone in Lahore from another city or from abroad? Read our guide on <Link href="/blog/how-to-order-flowers-online-lahore-2026" className="text-[#8B1E2D] underline font-semibold">how to send flowers to Lahore</Link>.
+          Delivery is Rs. 800 across Lahore — DHA, Gulberg, Johar Town, Bahria Town, Model Town, Cantt, Wapda Town and Township — and same-day orders placed by 10:00 PM arrive within 90 minutes. Need a birthday surprise at midnight? Our 11:30 PM to 12:15 AM midnight slot has you covered — book before 8:00 PM. We are open every day from 9:00 AM to 1:00 AM. Sending flowers to someone in Lahore from another city or from abroad? Read our guide on <Link href="/blog/how-to-order-flowers-online-lahore-2026" className="text-[#8B1E2D] underline font-semibold">how to send flowers to Lahore</Link>.
         </p>
       </section>
 
