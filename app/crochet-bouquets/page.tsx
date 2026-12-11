@@ -120,7 +120,7 @@ export default async function CrochetBouquetsPage() {
         name: "Do you deliver crochet bouquets across Lahore?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Popular in-stock styles are delivered same-day within 2 to 5 hours across Lahore with Rs. 800 delivery. Custom colour requests take 24 to 48 hours to handmake."
+          text: "Yes. Popular in-stock styles are delivered same-day within 90 minutes across Lahore with Rs. 800 delivery. Custom colour requests take 24 to 48 hours to handmake."
         }
       }
     ]
@@ -167,7 +167,7 @@ export default async function CrochetBouquetsPage() {
           </p>
 
           <div className="flex flex-wrap gap-4 pt-2 text-xs text-white/80">
-            <span className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-[#C6A15B]" /> Delivery in 2 to 5 hours</span>
+            <span className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-[#C6A15B]" /> Delivery within 90 minutes</span>
             <span className="flex items-center gap-1.5"><Camera className="w-4 h-4 text-[#C6A15B]" /> Photo on WhatsApp before it leaves</span>
             <a 
               href="https://wa.me/923104225974?text=Hello%20Lahore%20Bouquet!%20I%20would%20like%20to%20order%20a%20crochet%20bouquet."
@@ -192,7 +192,7 @@ export default async function CrochetBouquetsPage() {
             In Lahore, crochet bouquets have become a favourite for anniversaries, graduations and new homes — occasions where people want the gift to be remembered. They are also popular as bridal bouquets for nikkah ceremonies, since the bride can keep hers forever. Custom colours are possible: tell us your palette on WhatsApp and we will confirm what can be handmade, usually within 24 to 48 hours.
           </p>
           <p>
-            Popular ready-made styles are in stock for same-day delivery across Lahore, usually within 2 to 5 hours, with Rs. 800 delivery and a WhatsApp photo approval before dispatch. They need no water and no sunlight — just an occasional gentle dusting.
+            Popular ready-made styles are in stock for same-day delivery across Lahore, within 90 minutes, with Rs. 800 delivery and a WhatsApp photo approval before dispatch. They need no water and no sunlight — just an occasional gentle dusting.
           </p>
         </div>
       </section>
@@ -249,7 +249,7 @@ export default async function CrochetBouquetsPage() {
           </div>
           <div className="space-y-1.5 p-4 rounded-xl bg-[#F8F3EA] border border-[#E5DED2]">
             <h3 className="font-semibold text-[#0B0B0B] text-sm">Do you deliver crochet bouquets across Lahore?</h3>
-            <p>Yes. Popular in-stock styles are delivered same-day within 2 to 5 hours across Lahore with Rs. 800 delivery. Custom colour requests take 24 to 48 hours to handmake.</p>
+            <p>Yes. Popular in-stock styles are delivered same-day within 90 minutes across Lahore with Rs. 800 delivery. Custom colour requests take 24 to 48 hours to handmake.</p>
           </div>
         </div>
       </section>

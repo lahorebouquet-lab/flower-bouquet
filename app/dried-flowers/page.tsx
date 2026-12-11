@@ -114,7 +114,7 @@ export default async function DriedFlowersPage() {
         name: "Do you deliver dried flowers across Lahore?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. We deliver dried flower bouquets across Lahore the same day, usually within 2 to 5 hours, with Rs. 800 delivery."
+          text: "Yes. We deliver dried flower bouquets across Lahore the same day, within 90 minutes, with Rs. 800 delivery."
         }
       }
     ]
@@ -161,7 +161,7 @@ export default async function DriedFlowersPage() {
           </p>
 
           <div className="flex flex-wrap gap-4 pt-2 text-xs text-white/80">
-            <span className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-[#C6A15B]" /> Delivery in 2 to 5 hours</span>
+            <span className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-[#C6A15B]" /> Delivery within 90 minutes</span>
             <span className="flex items-center gap-1.5"><Camera className="w-4 h-4 text-[#C6A15B]" /> Photo on WhatsApp before it leaves</span>
             <a 
               href="https://wa.me/923104225974?text=Hello%20Lahore%20Bouquet!%20I%20would%20like%20to%20order%20dried%20flowers."
@@ -186,7 +186,7 @@ export default async function DriedFlowersPage() {
             In Lahore, dried flower bunches are a thoughtful choice for housewarmings, thank-you gifts and home décor, and they are increasingly popular for nikkah and wedding décor because they photograph beautifully and last well beyond the event. Our bamboo wildflower bunches and preserved mixes work in both modern apartments and traditional homes, pairing easily with ceramic vases, woven baskets or simple glass jars.
           </p>
           <p>
-            Every order is delivered across Lahore the same day — usually within 2 to 5 hours — with Rs. 800 delivery and a WhatsApp photo for your approval before the bouquet leaves our studio. Dried bunches start from Rs. 1,250, making them one of the most affordable long-lasting gifts we offer.
+            Every order is delivered across Lahore the same day — within 90 minutes of order confirmation — with Rs. 800 delivery and a WhatsApp photo for your approval before the bouquet leaves our studio. Dried bunches start from Rs. 1,250, making them one of the most affordable long-lasting gifts we offer.
           </p>
         </div>
       </section>
@@ -239,7 +239,7 @@ export default async function DriedFlowersPage() {
           </div>
           <div className="space-y-1.5 p-4 rounded-xl bg-[#F8F3EA] border border-[#E5DED2]">
             <h3 className="font-semibold text-[#0B0B0B] text-sm">Do you deliver dried flowers across Lahore?</h3>
-            <p>Yes. We deliver dried flower bouquets across Lahore the same day, usually within 2 to 5 hours, with Rs. 800 delivery.</p>
+            <p>Yes. We deliver dried flower bouquets across Lahore the same day, within 90 minutes, with Rs. 800 delivery.</p>
           </div>
         </div>
       </section>

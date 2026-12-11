@@ -18,7 +18,7 @@ export default async function NeighborhoodTemplate({ data }: Props) {
   const popularBouquets = allProducts.slice(0, 4);
 
   const fee = data.deliveryFee || "Rs. 800";
-  const time = data.deliveryTime || "2–3 hours";
+  const time = data.deliveryTime || "90 minutes";
 
   const breadcrumbSchema = {
     "@context": "https://schema.org",

@@ -132,7 +132,7 @@ export async function generateMetadata({ params }: ProductPageProps): Promise<Me
     perfume: "gift-wrapped perfume delivered in Lahore today. Add a bouquet or a cake to make it a surprise.",
     jewellery: "fresh floral jewellery for mehndi and nikkah, made on the day and delivered across Lahore.",
     decor: "set up by our team at your home, venue or car in Lahore. Free quote and design on WhatsApp.",
-    bouquet: "hand-tied fresh and delivered across Lahore in 2–5 hours, with a photo before dispatch.",
+    bouquet: "hand-tied fresh and delivered across Lahore within 90 minutes, with a photo before dispatch.",
   };
   const shortTail: Record<ProductKind, string> = {
     cake: "Baked to order, delivered today in Lahore.",
@@ -140,7 +140,7 @@ export async function generateMetadata({ params }: ProductPageProps): Promise<Me
     perfume: "Gift-wrapped, delivered today in Lahore.",
     jewellery: "Made fresh on the day in Lahore.",
     decor: "Set up at your venue in Lahore; free quote on WhatsApp.",
-    bouquet: "Hand-tied fresh, delivered in Lahore in 2–5 hours.",
+    bouquet: "Hand-tied fresh, delivered in Lahore within 90 minutes.",
   };
   let metaDesc = `${product.title}, ${priceStr}: ${tail[kind]}`;
   if (metaDesc.length > 155) metaDesc = `${product.title}, ${priceStr}. ${shortTail[kind]}`;
@@ -396,7 +396,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
             <div className="grid grid-cols-3 gap-3 text-center text-xs">
               <div className="p-3 rounded-2xl bg-white border border-[#E5DED2] space-y-1 shadow-xs">
                 <Clock className="w-4 h-4 text-[#8B1E2D] mx-auto" />
-                <span className="font-semibold text-[#0B0B0B] block text-[11px]">2–5h Delivery</span>
+                <span className="font-semibold text-[#0B0B0B] block text-[11px]">90 minutes Delivery</span>
                 <span className="text-[10px] text-[#777777] block">Express in Lahore</span>
               </div>
               <div className="p-3 rounded-2xl bg-white border border-[#E5DED2] space-y-1 shadow-xs">
@@ -477,7 +477,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
               </div>
               <div className="p-3.5 rounded-2xl bg-white border border-[#E5DED2] shadow-xs">
                 <span className="font-semibold text-[#0B0B0B] block">Delivery</span>
-                <span className="text-[#2A2A2A]">Same-day delivery (Rs. 800) in Lahore (2–5 hours) · Midnight slot 11:30 PM–12:15 AM</span>
+                <span className="text-[#2A2A2A]">Same-day delivery (Rs. 800) in Lahore (90 minutes) · Midnight slot 11:30 PM–12:15 AM</span>
               </div>
               <div className="p-3.5 rounded-2xl bg-white border border-[#E5DED2] shadow-xs">
                 <span className="font-semibold text-[#0B0B0B] block">Freshness &amp; Photo Proof</span>

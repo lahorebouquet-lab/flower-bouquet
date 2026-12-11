@@ -84,7 +84,7 @@ export default async function ChocolateBouquetsLahorePage() {
         name: "Can I get a chocolate bouquet delivered today in Lahore?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Same-day delivery is available within 2 to 5 hours for orders confirmed before 4:00 PM."
+          text: "Yes. Same-day delivery is available within 90 minutes for orders confirmed before 4:00 PM."
         }
       },
       {
@@ -176,11 +176,11 @@ export default async function ChocolateBouquetsLahorePage() {
 
           {/* AEO / GEO Direct Answer Paragraph */}
           <p className="text-[#F8F3EA]/90 text-sm sm:text-base leading-relaxed font-light">
-            A chocolate bouquet is a gift that looks like flowers and tastes like dessert. Lahore Bouquet arranges premium <strong>Ferrero Rocher, Cadbury Dairy Milk, and KitKat</strong> chocolates with luxury satin ribbons, imported wrapping paper, and optional fresh Dutch roses. Prices start from <strong>Rs. 3,800</strong>, with same-day delivery across Lahore within 2 to 5 hours. Order online or call <a href="tel:+923104225974" className="text-[#C6A15B] font-semibold hover:underline">0310-4225974</a>.
+            A chocolate bouquet is a gift that looks like flowers and tastes like dessert. Lahore Bouquet arranges premium <strong>Ferrero Rocher, Cadbury Dairy Milk, and KitKat</strong> chocolates with luxury satin ribbons, imported wrapping paper, and optional fresh Dutch roses. Prices start from <strong>Rs. 3,800</strong>, with same-day delivery across Lahore within 90 minutes. Order online or call <a href="tel:+923104225974" className="text-[#C6A15B] font-semibold hover:underline">0310-4225974</a>.
           </p>
 
           <div className="flex flex-wrap gap-4 pt-3 text-xs text-white/80">
-            <span className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-[#C6A15B]" /> Delivery in 2 to 5 hours</span>
+            <span className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-[#C6A15B]" /> Delivery within 90 minutes</span>
             <span className="flex items-center gap-1.5"><Camera className="w-4 h-4 text-[#C6A15B]" /> WhatsApp photo before dispatch</span>
             <span className="flex items-center gap-1.5"><ShieldCheck className="w-4 h-4 text-[#C6A15B]" /> Melt-free AC transport</span>
           </div>
@@ -300,7 +300,7 @@ export default async function ChocolateBouquetsLahorePage() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs text-[#2A2A2A] leading-relaxed">
           <div className="space-y-1.5 p-4 rounded-xl bg-[#F8F3EA] border border-[#E5DED2]">
             <h3 className="font-semibold text-[#0B0B0B] text-sm">Can I get a chocolate bouquet delivered today in Lahore?</h3>
-            <p>Yes. Same-day delivery is available within 2 to 5 hours for orders confirmed before 4:00 PM.</p>
+            <p>Yes. Same-day delivery is available within 90 minutes for orders confirmed before 4:00 PM.</p>
           </div>
           <div className="space-y-1.5 p-4 rounded-xl bg-[#F8F3EA] border border-[#E5DED2]">
             <h3 className="font-semibold text-[#0B0B0B] text-sm">How long do the chocolates stay fresh?</h3>

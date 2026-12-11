@@ -46,7 +46,7 @@ const benefits = [
   {
     icon: Truck,
     eyebrow: "Same-day service",
-    title: "At your door in 2–5 hours",
+    title: "At your door within 90 minutes",
     copy: "Fast delivery across listed Lahore areas, with Rs. 800 delivery where we serve.",
   },
   {
@@ -182,7 +182,7 @@ const faqs = [
   {
     question: "How quickly can you deliver flowers in Lahore?",
     answer:
-      "Same-day delivery is available, usually within 2–5 hours, depending on the area and order time.",
+      "Same-day delivery is available, within 90 minutes, depending on the area and order time.",
   },
   {
     question: "Do you offer Rs. 800 delivery?",
@@ -443,7 +443,7 @@ export default function LandingPage() {
             <div>
               <Truck size={22} />
               <span>
-                <b>2–5 hour delivery (Rs. 800)</b>
+                <b>90-minute delivery (Rs. 800)</b>
                 <small>across listed Lahore areas</small>
               </span>
             </div>

@@ -39,7 +39,7 @@ const FAQS = [
   },
   {
     q: "Do custom bouquets take longer to deliver?",
-    a: "No — most custom bouquets are ready in 2–5 hours for same-day delivery across Lahore. Only very elaborate wedding designs may need a day's notice."
+    a: "No — most custom bouquets are ready within 90 minutes for same-day delivery across Lahore. Only very elaborate wedding designs may need a day's notice."
   },
 ];
 
@@ -120,7 +120,7 @@ export default function CustomBouquetGuidePage() {
         <h2 className="font-playfair text-2xl font-bold text-[#0B0B0B]">Step 4: Approve the Photo, Get Same-Day Delivery</h2>
         <p>
           Once your bouquet is hand-tied, we send a <strong>live photo on WhatsApp</strong> for your
-          approval — nothing dispatches until you love it. Delivery takes 2–5 hours across Lahore,
+          approval — nothing dispatches until you love it. Delivery takes up to 90 minutes across Lahore,
           with a free handwritten card carrying your message.
         </p>
 

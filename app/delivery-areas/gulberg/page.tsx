@@ -68,7 +68,7 @@ export default async function GulbergDeliveryPage() {
         name: "How quickly can you deliver flowers to Gulberg Lahore?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Because our florists work from Lahore, orders to Gulberg I, II and III, Liberty, MM Alam Road and Main Boulevard are delivered within 30 to 90 minutes. For the fastest arrival, order on WhatsApp at 0310-4225974 and we will dispatch the next available rider.",
+          text: "Because our florists work from Lahore, orders to Gulberg I, II and III, Liberty, MM Alam Road and Main Boulevard are delivered within 90 minutes. For the fastest arrival, order on WhatsApp at 0310-4225974 and we will dispatch the next available rider.",
         },
       },
       {
@@ -154,11 +154,11 @@ export default async function GulbergDeliveryPage() {
         </h1>
 
         <p className="text-[#2A2A2A] text-xs sm:text-sm leading-relaxed max-w-3xl">
-          Gulberg is our home turf and our fastest delivery zone — bouquets from Rs. 1,239, delivered in 30–90 minutes. Our Lahore workshop ties every bouquet fresh and dispatches riders within minutes — and delivery anywhere inside Gulberg is a flat Rs. 800, with no minimum order. Whether you are sending roses to an office on Main Boulevard, surprising someone at a café on MM Alam Road, or ordering a midnight bouquet to Gulberg II, our florists send you a live photo on WhatsApp before the rider leaves, so what arrives is exactly what you approved. Ordering is simple: WhatsApp us at 0310-4225974 any time between 9 AM and 1 AM, approve the bouquet photo we send back, and pay by JazzCash, EasyPaisa, bank transfer or card — our riders handle the rest. See our <Link href="/prices" className="text-[#8B1E2D] font-semibold hover:underline">flower bouquet prices in Lahore</Link> or read our guide on <Link href="/blog/how-to-order-flowers-online-lahore-2026" className="text-[#8B1E2D] font-semibold hover:underline">how to send flowers to Lahore</Link>.
+          Gulberg is our home turf and our fastest delivery zone — bouquets from Rs. 1,239, delivered within 90 minutes. Our Lahore workshop ties every bouquet fresh and dispatches riders within minutes — and delivery anywhere inside Gulberg is a flat Rs. 800, with no minimum order. Whether you are sending roses to an office on Main Boulevard, surprising someone at a café on MM Alam Road, or ordering a midnight bouquet to Gulberg II, our florists send you a live photo on WhatsApp before the rider leaves, so what arrives is exactly what you approved. Ordering is simple: WhatsApp us at 0310-4225974 any time between 9 AM and 1 AM, approve the bouquet photo we send back, and pay by JazzCash, EasyPaisa, bank transfer or card — our riders handle the rest. See our <Link href="/prices" className="text-[#8B1E2D] font-semibold hover:underline">flower bouquet prices in Lahore</Link> or read our guide on <Link href="/blog/how-to-order-flowers-online-lahore-2026" className="text-[#8B1E2D] font-semibold hover:underline">how to send flowers to Lahore</Link>.
         </p>
 
         <div className="flex flex-wrap gap-4 pt-2 text-xs text-[#2A2A2A]">
-          <span className="flex items-center gap-1.5"><Clock className="w-4 h-4 text-[#8B1E2D]" /> 30 to 90 mins • Rs. 800 delivery in Gulberg</span>
+          <span className="flex items-center gap-1.5"><Clock className="w-4 h-4 text-[#8B1E2D]" /> 90 minutes • Rs. 800 delivery in Gulberg</span>
           <span className="flex items-center gap-1.5"><Camera className="w-4 h-4 text-[#C6A15B]" /> Photo on WhatsApp before dispatch</span>
           <a 
             href="https://wa.me/923104225974?text=Hello%20Lahore%20Bouquet!%20I%20would%20like%20to%20order%20flowers%20to%20Gulberg%20Lahore."
@@ -190,7 +190,7 @@ export default async function GulbergDeliveryPage() {
         </div>
         <ul className="space-y-2 text-xs text-[#2A2A2A] list-disc list-inside leading-relaxed">
           <li><strong>Delivery fee: Rs. 800</strong> — across Gulberg I, II & III, Liberty Market, MM Alam Road, Kasuri Road, Main Boulevard and the Jail Road corridor. No minimum order.</li>
-          <li><strong>Delivery time: 30 to 90 minutes</strong>, 7 days a week, from 9 AM to 1 AM.</li>
+          <li><strong>Delivery time: within 90 minutes</strong>, 7 days a week, from 9 AM to 1 AM.</li>
           <li><strong>Midnight slot:</strong> 11:30 PM–12:15 AM, 7 days a week — book before 8 PM on WhatsApp.</li>
           <li><strong>Payments:</strong> JazzCash, EasyPaisa, bank transfer and international cards.</li>
           <li><strong>Prices start at Rs. 1,239.</strong> Call or WhatsApp <strong>0310-4225974</strong> and our Lahore florists will confirm your slot instantly.</li>
@@ -233,7 +233,7 @@ export default async function GulbergDeliveryPage() {
         <div className="divide-y divide-[rgba(198,161,91,0.25)]">
           <div className="py-3 space-y-1">
             <h3 className="text-xs sm:text-sm font-bold text-[#0B0B0B]">How quickly can you deliver flowers to Gulberg Lahore?</h3>
-            <p className="text-xs text-[#2A2A2A] leading-relaxed">Because our florists work from Lahore, orders to Gulberg I, II and III, Liberty, MM Alam Road and Main Boulevard are delivered within 30 to 90 minutes. For the fastest arrival, order on WhatsApp at 0310-4225974 and we will dispatch the next available rider.</p>
+            <p className="text-xs text-[#2A2A2A] leading-relaxed">Because our florists work from Lahore, orders to Gulberg I, II and III, Liberty, MM Alam Road and Main Boulevard are delivered within 90 minutes. For the fastest arrival, order on WhatsApp at 0310-4225974 and we will dispatch the next available rider.</p>
           </div>
           <div className="py-3 space-y-1">
             <h3 className="text-xs sm:text-sm font-bold text-[#0B0B0B]">How much is flower delivery in Gulberg?</h3>
@@ -274,7 +274,7 @@ export default async function GulbergDeliveryPage() {
         <ol className="space-y-3 text-xs text-[#2A2A2A] leading-relaxed list-decimal list-inside">
           <li><strong>Tell us what you need.</strong> Browse the bouquets below or message <strong>0310-4225974</strong> on WhatsApp (open 9 AM–1 AM daily) with your Gulberg address, the occasion and your budget. Our florists will suggest fresh options starting at Rs. 1,239 — including which roses and seasonal flowers arrived today.</li>
           <li><strong>Approve the photo.</strong> We tie your bouquet fresh and send you a photo on WhatsApp before the rider leaves. Nothing ships until you reply that it looks perfect — ask for tweaks and we redo it.</li>
-          <li><strong>Pay your way and receive.</strong> Pay by JazzCash, EasyPaisa, bank transfer or an international card. The rider reaches your Gulberg doorstep within 30–90 minutes — or in the midnight slot for the evening surprise.</li>
+          <li><strong>Pay your way and receive.</strong> Pay by JazzCash, EasyPaisa, bank transfer or an international card. The rider reaches your Gulberg doorstep within 90 minutes — or in the midnight slot for the evening surprise.</li>
         </ol>
       </section>
 
@@ -303,19 +303,19 @@ export default async function GulbergDeliveryPage() {
         <div className="grid sm:grid-cols-3 gap-3">
           <Link href="/delivery-areas/model-town" className="p-4 rounded-xl border border-[rgba(198,161,91,0.25)] hover:border-[#8B1E2D] transition-colors space-y-1">
             <p className="text-xs sm:text-sm font-bold text-[#8B1E2D]">Model Town →</p>
-            <p className="text-xs text-[#2A2A2A]">Rs. 800 delivery • 1.5–2.5 hours. Blocks A–M, Link Road and Garden Town, minutes via Kalma Chowk.</p>
+            <p className="text-xs text-[#2A2A2A]">Rs. 800 delivery • 90 minutes. Blocks A–M, Link Road and Garden Town, minutes via Kalma Chowk.</p>
           </Link>
           <Link href="/delivery-areas/dha" className="p-4 rounded-xl border border-[rgba(198,161,91,0.25)] hover:border-[#8B1E2D] transition-colors space-y-1">
             <p className="text-xs sm:text-sm font-bold text-[#8B1E2D]">DHA Lahore →</p>
-            <p className="text-xs text-[#2A2A2A]">Rs. 800 • 2–3 hours. Phases 1–9, Defence Raya and Sector Y with gated-community protocol.</p>
+            <p className="text-xs text-[#2A2A2A]">Rs. 800 • 90 minutes. Phases 1–9, Defence Raya and Sector Y with gated-community protocol.</p>
           </Link>
           <Link href="/delivery-areas/cantt" className="p-4 rounded-xl border border-[rgba(198,161,91,0.25)] hover:border-[#8B1E2D] transition-colors space-y-1">
             <p className="text-xs sm:text-sm font-bold text-[#8B1E2D]">Lahore Cantt →</p>
-            <p className="text-xs text-[#2A2A2A]">Rs. 800 • 2–2.5 hours. Saddar, Cavalry Ground, PAF Colony and CMH with gate clearance.</p>
+            <p className="text-xs text-[#2A2A2A]">Rs. 800 • 90 minutes. Saddar, Cavalry Ground, PAF Colony and CMH with gate clearance.</p>
           </Link>
           <Link href="/delivery-areas/faisal-town" className="p-4 rounded-xl border border-[rgba(198,161,91,0.25)] hover:border-[#8B1E2D] transition-colors space-y-1">
             <p className="text-xs sm:text-sm font-bold text-[#8B1E2D]">Faisal Town →</p>
-            <p className="text-xs text-[#2A2A2A]">Rs. 800 • 2–3 hours. Faisal Town, next to Gulberg and Model Town — same-day delivery with WhatsApp photo proof.</p>
+            <p className="text-xs text-[#2A2A2A]">Rs. 800 • 90 minutes. Faisal Town, next to Gulberg and Model Town — same-day delivery with WhatsApp photo proof.</p>
           </Link>
         </div>
       </section>

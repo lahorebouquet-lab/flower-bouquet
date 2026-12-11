@@ -131,7 +131,7 @@ export default function PricesClient() {
           <div className="pt-2 flex flex-wrap items-center justify-center gap-3 sm:gap-6 text-xs text-white/80">
             <div className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/[0.06] border border-white/10">
               <Clock className="w-3.5 h-3.5 text-[#C6A15B]" />
-              <span>2–5h Express Same-Day Delivery</span>
+              <span>90 minutes Express Same-Day Delivery</span>
             </div>
             <div className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/[0.06] border border-white/10">
               <ShieldCheck className="w-3.5 h-3.5 text-[#C6A15B]" />
@@ -579,7 +579,7 @@ export default function PricesClient() {
             Delivery Areas in Lahore
           </h2>
           <p className="text-xs text-[#2A2A2A]">
-            Same-day 2–5 hours express dispatch across all major residential and commercial sectors in Lahore.
+            Same-day 90-minute express dispatch across all major residential and commercial sectors in Lahore.
           </p>
         </div>
 

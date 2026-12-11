@@ -12,13 +12,13 @@ export const metadata: Metadata = withSeo("/bouquets-under-2000", {
   title: {
     absolute: "Bouquets Under Rs. 2,000 in Lahore | Same-Day",
   },
-  description: "Bouquets under Rs. 2,000 in Lahore: roses, sunflowers and mixed bouquets from Rs. 1,239. Same-day delivery in 2–5 hours, photo before dispatch.",
+  description: "Bouquets under Rs. 2,000 in Lahore: roses, sunflowers and mixed bouquets from Rs. 1,239. Same-day delivery within 90 minutes, photo before dispatch.",
   alternates: {
     canonical: `${SITE_URL}/bouquets-under-2000`,
   },
   openGraph: {
     title: "Bouquets Under Rs. 2,000 in Lahore | Same-Day",
-    description: "Bouquets under Rs. 2,000 in Lahore: roses, sunflowers and mixed bouquets from Rs. 1,239. Same-day delivery in 2–5 hours, photo before dispatch.",
+    description: "Bouquets under Rs. 2,000 in Lahore: roses, sunflowers and mixed bouquets from Rs. 1,239. Same-day delivery within 90 minutes, photo before dispatch.",
     url: `${SITE_URL}/bouquets-under-2000`,
     siteName: "Lahore Bouquet",
     locale: "en_PK",
@@ -61,7 +61,7 @@ const FAQ_ITEMS = [
   },
   {
     q: "Can I get a bouquet under Rs. 2,000 delivered today?",
-    a: "Yes. Order before 4:00 PM and your bouquet arrives the same day within 2–5 hours. A midnight slot (11:30 PM–12:15 AM) is also available — book before 8:00 PM.",
+    a: "Yes. Order before 4:00 PM and your bouquet arrives the same day within 90 minutes. A midnight slot (11:30 PM–12:15 AM) is also available — book before 8:00 PM.",
   },
   {
     q: "Can I see the bouquet before it is delivered?",
@@ -149,11 +149,11 @@ export default async function BouquetsUnder2000Page() {
           </h1>
 
           <p className="text-[#F8F3EA]/90 text-sm sm:text-base leading-relaxed font-light">
-            A thoughtful bouquet does not need a big budget. Every bouquet on this page costs <strong>Rs. 2,000 or less</strong> — fresh roses, cheerful sunflowers, small mixed bouquets and handmade crochet keepsakes, all hand-tied to order and delivered in <strong>2 to 5 hours</strong> with a photo on WhatsApp before dispatch.
+            A thoughtful bouquet does not need a big budget. Every bouquet on this page costs <strong>Rs. 2,000 or less</strong> — fresh roses, cheerful sunflowers, small mixed bouquets and handmade crochet keepsakes, all hand-tied to order and delivered in <strong>90 minutes</strong> with a photo on WhatsApp before dispatch.
           </p>
 
           <div className="flex flex-wrap gap-4 pt-2 text-xs text-[#BDBDBD]">
-            <span className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-[#C6A15B]" /> Delivery in 2 to 5 hours</span>
+            <span className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-[#C6A15B]" /> Delivery within 90 minutes</span>
             <span className="flex items-center gap-1.5"><Camera className="w-4 h-4 text-[#25D366]" /> Photo on WhatsApp before dispatch</span>
             <a
               href="https://wa.me/923104225974?text=Hello%20Lahore%20Bouquet!%20I%20would%20like%20a%20bouquet%20under%20Rs.%202000."
@@ -241,7 +241,7 @@ export default async function BouquetsUnder2000Page() {
           Pick a bouquet above, add it to the bag, choose your delivery area, date and time slot, and pay by bank transfer, JazzCash, EasyPaisa or card — or order directly on WhatsApp at 0310-4225974. Before your bouquet leaves, we send you a photo of the actual arrangement on WhatsApp for your approval.
         </p>
         <p className="text-xs sm:text-sm text-[#555555] leading-relaxed">
-          Delivery is Rs. 800 across Lahore — DHA, Gulberg, Johar Town, Bahria Town, Model Town, Cantt, Wapda Town and Township — and same-day orders placed before 4:00 PM arrive within 2 to 5 hours. Need a birthday surprise at midnight? Our 11:30 PM to 12:15 AM midnight slot has you covered — book before 8:00 PM. We are open every day from 9:00 AM to 1:00 AM. Sending flowers to someone in Lahore from another city or from abroad? Read our guide on <Link href="/blog/how-to-order-flowers-online-lahore-2026" className="text-[#8B1E2D] underline font-semibold">how to send flowers to Lahore</Link>.
+          Delivery is Rs. 800 across Lahore — DHA, Gulberg, Johar Town, Bahria Town, Model Town, Cantt, Wapda Town and Township — and same-day orders placed before 4:00 PM arrive within 90 minutes. Need a birthday surprise at midnight? Our 11:30 PM to 12:15 AM midnight slot has you covered — book before 8:00 PM. We are open every day from 9:00 AM to 1:00 AM. Sending flowers to someone in Lahore from another city or from abroad? Read our guide on <Link href="/blog/how-to-order-flowers-online-lahore-2026" className="text-[#8B1E2D] underline font-semibold">how to send flowers to Lahore</Link>.
         </p>
       </section>
 

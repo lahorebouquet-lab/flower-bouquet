@@ -337,7 +337,7 @@ export const FAQ_DATA = [
   },
   {
     q: "Do you offer same-day express delivery in Lahore, and what are delivery charges?",
-    a: "Yes! We provide 2–5 hours same-day express delivery across DHA, Gulberg, Bahria Town, Model Town, Johar Town, Cantt, and all Lahore sectors. Standard delivery is Rs. 800 on qualifying orders, with nominal express slots (PKR 250–350) for midnight and guaranteed 2-hour rush slots.",
+    a: "Yes! We provide 90-minute same-day express delivery across DHA, Gulberg, Bahria Town, Model Town, Johar Town, Cantt, and all Lahore sectors. Standard delivery is Rs. 800 on qualifying orders, with nominal express slots (PKR 250–350) for midnight and guaranteed 2-hour rush slots.",
   },
   {
     q: "What is the flower bouquet price in Lahore?",
@@ -353,7 +353,7 @@ export const FAQ_DATA = [
   },
   {
     q: "How much does a bouquet cost in Lahore?",
-    a: "At Lahore Bouquet, a fresh bouquet in Lahore costs from Rs. 1,239 for a single-rose bouquet, with popular hand-tied rose bouquets from Rs. 1,499 and medium rose bouquets around Rs. 2,999–3,499. Sunflower bouquets start at Rs. 1,699, while grand statement pieces go up to the 100 Roses Bouquet at Rs. 12,999 and the 500 Roses Bouquet at Rs. 34,999. Every price includes Rs. 800 delivery anywhere in Lahore, with same-day delivery in 2–5 hours on orders placed before 4 PM.",
+    a: "At Lahore Bouquet, a fresh bouquet in Lahore costs from Rs. 1,239 for a single-rose bouquet, with popular hand-tied rose bouquets from Rs. 1,499 and medium rose bouquets around Rs. 2,999–3,499. Sunflower bouquets start at Rs. 1,699, while grand statement pieces go up to the 100 Roses Bouquet at Rs. 12,999 and the 500 Roses Bouquet at Rs. 34,999. Every price includes Rs. 800 delivery anywhere in Lahore, with same-day delivery within 90 minutes on orders placed before 4 PM.",
   },
   {
     q: "Where can I find the Lahore Bouquet price list?",
@@ -361,6 +361,6 @@ export const FAQ_DATA = [
   },
   {
     q: "Can I get a cheap flower bouquet in Lahore under Rs. 2,000?",
-    a: "Yes — several fresh bouquets at Lahore Bouquet cost under Rs. 2,000: the Heartfelt Single Rose Birthday Bouquet at Rs. 1,239, the Eternal Elegance seasonal bouquet at Rs. 1,399, the Romantic Rose Bouquet at Rs. 1,499 and the Sunflower Bouquet at Rs. 1,699. At these prices, delivery anywhere in listed Lahore areas is Rs. 800, with same-day delivery in 2–5 hours on orders placed before 4 PM.",
+    a: "Yes — several fresh bouquets at Lahore Bouquet cost under Rs. 2,000: the Heartfelt Single Rose Birthday Bouquet at Rs. 1,239, the Eternal Elegance seasonal bouquet at Rs. 1,399, the Romantic Rose Bouquet at Rs. 1,499 and the Sunflower Bouquet at Rs. 1,699. At these prices, delivery anywhere in listed Lahore areas is Rs. 800, with same-day delivery within 90 minutes on orders placed before 4 PM.",
   },
 ];

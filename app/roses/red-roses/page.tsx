@@ -12,13 +12,13 @@ export const metadata: Metadata = withSeo("/roses/red-roses", {
   title: {
     absolute: "Buy Red Rose Bouquet in Lahore | Imported Dutch Roses, Same-Day",
   },
-  description: "Order red rose bouquets online in Lahore — imported Dutch roses, 12/24/50 stems with handwritten card. Same-day delivery in 2-5 hrs. WhatsApp: 0310-4225974",
+  description: "Order red rose bouquets online in Lahore — imported Dutch roses, 12/24/50 stems with handwritten card. Same-day delivery within 90 minutes. WhatsApp: 0310-4225974",
   alternates: {
     canonical: `${SITE_URL}/roses/red-roses`,
   },
   openGraph: {
     title: "Red Rose Bouquet Lahore | Imported Dutch Red Roses",
-    description: "Send imported red roses in Lahore. 1, 12, 24 or 50 stems in black or cream wrap, with a handwritten card. Delivered in 2 to 5 hours.",
+    description: "Send imported red roses in Lahore. 1, 12, 24 or 50 stems in black or cream wrap, with a handwritten card. Delivered within 90 minutes.",
     url: `${SITE_URL}/roses/red-roses`,
     siteName: "Lahore Bouquet",
     locale: "en_PK",
@@ -137,7 +137,7 @@ export default async function RedRosesPage() {
           </p>
 
           <div className="flex flex-wrap gap-4 pt-2 text-xs text-white/80">
-            <span className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-[#C6A15B]" /> Delivery in 2 to 5 hours</span>
+            <span className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-[#C6A15B]" /> Delivery within 90 minutes</span>
             <span className="flex items-center gap-1.5"><Camera className="w-4 h-4 text-[#C6A15B]" /> Photo on WhatsApp before it leaves</span>
             <a 
               href="https://wa.me/923104225974?text=Hello%20Lahore%20Bouquet!%20I%20would%20like%20to%20order%20red%20roses."

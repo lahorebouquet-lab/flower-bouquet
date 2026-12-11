@@ -34,7 +34,7 @@ export const metadata: Metadata = withSeo("/occasions/love-and-romance", {
 const GUIDE_TITLE = "Romantic Flowers in Lahore: What to Send and When";
 const GUIDE: [string, string][] = [
   ["Red roses and beyond", "Red roses remain the classic choice for love. A single rose bouquet from around Rs. 1,499 is a quiet gesture, while 12 to 50 roses make a bigger statement. If your partner prefers something softer, ask about white or pink roses and mixed bouquets."],
-  ["Surprise at the right moment", "Message us on WhatsApp before 8 PM to reserve a midnight slot, or order before 4 PM Pakistan time for same-day delivery in 2 to 5 hours. Put the recipient's phone number in the order so the rider can coordinate the surprise."],
+  ["Surprise at the right moment", "Message us on WhatsApp before 8 PM to reserve a midnight slot, or order before 4 PM Pakistan time for same-day delivery within 90 minutes. Put the recipient's phone number in the order so the rider can coordinate the surprise."],
   ["Add something personal", "A handwritten-style card message, chocolates or a cake turn flowers into a full gift. A photo of the arrangement is sent on WhatsApp before dispatch."],
   ["Payment", "We accept bank transfer, JazzCash, EasyPaisa and international cards. Cash on Delivery is not available."],
 ];
@@ -101,7 +101,7 @@ export default async function LoveAndRomancePage() {
           </p>
 
           <div className="flex flex-wrap gap-4 pt-2 text-xs text-white/80">
-            <span className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-[#C6A15B]" /> Delivery in 2 to 5 hours</span>
+            <span className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-[#C6A15B]" /> Delivery within 90 minutes</span>
             <span className="flex items-center gap-1.5"><Camera className="w-4 h-4 text-[#C6A15B]" /> Photo on WhatsApp before it leaves</span>
             <a 
               href="https://wa.me/923104225974?text=Hello%20Lahore%20Bouquet!%20I%20would%20like%20to%20order%20romantic%20flowers."

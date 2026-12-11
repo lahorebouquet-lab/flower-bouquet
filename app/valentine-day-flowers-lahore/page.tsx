@@ -9,7 +9,7 @@ export const metadata: Metadata = withSeo("/valentine-day-flowers-lahore", {
   title: {
     absolute: "Valentine's Day Flowers in Lahore | Order Red Rose Bouquets",
   },
-  description: "Order Valentine's Day flowers in Lahore — gift boxes, balloon flower boxes, heart cakes and romantic bedroom decor. Valentine's gifts from Rs. 6,500 with 2–5h express and midnight delivery. WhatsApp 0310-4225974.",
+  description: "Order Valentine's Day flowers in Lahore — gift boxes, balloon flower boxes, heart cakes and romantic bedroom decor. Valentine's gifts from Rs. 6,500 with 90-minute express and midnight delivery. WhatsApp 0310-4225974.",
   alternates: {
     canonical: `${SITE_URL}/valentine-day-flowers-lahore`,
   },
@@ -82,7 +82,7 @@ const FAQS = [
   },
   {
     q: "Can I get same-day Valentine's delivery in Lahore?",
-    a: "Yes, we deliver Valentine's gifts the same day across Lahore in 2–5 hours — including DHA, Gulberg, Model Town, Johar Town and Bahria Town. For Feb 14 itself, book 2–3 days in advance as slots fill up fast.",
+    a: "Yes, we deliver Valentine's gifts the same day across Lahore within 90 minutes — including DHA, Gulberg, Model Town, Johar Town and Bahria Town. For Feb 14 itself, book 2–3 days in advance as slots fill up fast.",
   },
   {
     q: "Do you offer midnight Valentine's surprise delivery?",
@@ -106,7 +106,7 @@ const FAQS = [
   },
   {
     q: "Where can I order Valentine's Day flowers in Lahore?",
-    a: "Right here! Lahore Bouquet delivers Valentine's Day flowers in Lahore with same-day 2–5 hour delivery across DHA, Gulberg, Model Town and beyond. Gifts start from Rs. 6,500 — just pick one above or message us on WhatsApp at 0310-4225974.",
+    a: "Right here! Lahore Bouquet delivers Valentine's Day flowers in Lahore with same-day 90-minute delivery across DHA, Gulberg, Model Town and beyond. Gifts start from Rs. 6,500 — just pick one above or message us on WhatsApp at 0310-4225974.",
   },
   {
     q: "What are the best Valentine's Day flowers in Lahore for her?",
@@ -215,7 +215,7 @@ export default function ValentineDayFlowersLahorePage() {
         <p className="text-sm sm:text-base leading-relaxed max-w-3xl">
           Make this Valentine&apos;s Day unforgettable with <strong>Valentine&apos;s Day flowers in Lahore</strong> —
           romantic gift boxes, balloon flower boxes, a heart-shaped cake and even a full romantic bedroom
-          surprise setup. Every order is prepared fresh and delivered the <strong>same day in 2–5 hours</strong>
+          surprise setup. Every order is prepared fresh and delivered the <strong>same day, within 90 minutes</strong>
           across DHA, Gulberg, Model Town, Johar Town and Bahria Town — or right at <strong>midnight</strong>
           for the ultimate surprise. Gifts start from <strong>Rs. 6,500</strong>, and every order includes a
           FREE personalised card and a real photo of your gift on WhatsApp before dispatch. Book by Feb 10
@@ -243,7 +243,7 @@ export default function ValentineDayFlowersLahorePage() {
               <ul className="space-y-2 text-xs leading-relaxed text-[#555555]">
                 <li className="flex items-start gap-2">
                   <BadgeCheck className="w-4 h-4 shrink-0 mt-0.5 text-[#8B1E2D]" />
-                  <span>Same-day 2–5h express delivery</span>
+                  <span>Same-day 90-minute express delivery</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <BadgeCheck className="w-4 h-4 shrink-0 mt-0.5 text-[#8B1E2D]" />

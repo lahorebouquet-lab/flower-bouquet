@@ -43,7 +43,7 @@ const FAQS = [
   },
   {
     q: "Can I order gajray for the same day in Lahore?",
-    a: "Yes. Order before 4 PM for same-day delivery within 2–5 hours. For 10+ pairs (family functions), order the evening before so we reserve enough fresh jasmine."
+    a: "Yes. Order before 4 PM for same-day delivery within 90 minutes. For 10+ pairs (family functions), order the evening before so we reserve enough fresh jasmine."
   },
   {
     q: "Do you make floral jewellery for mehndi?",
@@ -90,7 +90,7 @@ export default function GajraPricesPage() {
         <span className="text-xs uppercase font-bold tracking-widest text-[#8B1E2D]">Price Guide • October 2026</span>
         <h1 className="font-playfair text-3xl sm:text-4xl font-bold text-[#0B0B0B] leading-tight">Gajra Prices in Lahore (2026): Fresh Gajray & Floral Jewellery Rates</h1>
         <p className="text-sm text-[#777777]">By Lahore Bouquet Florist Team • Updated 6 October 2026 • 4 min read</p>
-        <p className="text-sm sm:text-base leading-relaxed"><strong>Quick answer:</strong> Fresh jasmine gajra pairs cost <strong>Rs. 1,200–1,800</strong> in Lahore, bridal sets from <strong>Rs. 2,500</strong>, floral jewellery from <strong>Rs. 3,500</strong>. Order on WhatsApp <strong>{BUSINESS.phone.intl}</strong> — made fresh on your event morning, delivered in 2–5 hours.</p>
+        <p className="text-sm sm:text-base leading-relaxed"><strong>Quick answer:</strong> Fresh jasmine gajra pairs cost <strong>Rs. 1,200–1,800</strong> in Lahore, bridal sets from <strong>Rs. 2,500</strong>, floral jewellery from <strong>Rs. 3,500</strong>. Order on WhatsApp <strong>{BUSINESS.phone.intl}</strong> — made fresh on your event morning, delivered within 90 minutes.</p>
       </header>
 
       <section className="space-y-4">

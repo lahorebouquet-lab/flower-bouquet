@@ -42,7 +42,7 @@ const GUIDE: [string, string][] = [
   ],
   [
     "Timing and payment",
-    "Orders placed before 4 PM Pakistan time are delivered the same day, usually in 2 to 5 hours, between 9 AM and 1 AM. We accept bank transfer, JazzCash, EasyPaisa and international debit or credit cards. Cash on Delivery is not available."
+    "Orders placed before 4 PM Pakistan time are delivered the same day, within 90 minutes, between 9 AM and 1 AM. We accept bank transfer, JazzCash, EasyPaisa and international debit or credit cards. Cash on Delivery is not available."
   ]
 ];
 const FAQS: { q: string; a: string }[] = [

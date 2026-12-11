@@ -12,7 +12,7 @@ export const metadata: Metadata = withSeo("/flower-delivery-in-lahore", {
   title: {
     absolute: "Order Flowers Online in Lahore | Same-Day Delivery from Rs. 349",
   },
-  description: "Buy fresh flower bouquets online in Lahore from Rs. 349. Same-day delivery in 2-5 hours, WhatsApp photo approval, midnight delivery. Order now: 0310-4225974",
+  description: "Buy fresh flower bouquets online in Lahore from Rs. 349. Same-day delivery within 90 minutes, WhatsApp photo approval, midnight delivery. Order now: 0310-4225974",
   alternates: {
     canonical: `${SITE_URL}/flower-delivery-in-lahore`,
   },
@@ -67,7 +67,7 @@ export default async function FlowerDeliveryLahorePage() {
         name: "Do you offer same-day flower delivery in Lahore?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Orders placed before 4:00 PM are delivered the same day within 2 to 5 hours across all major Lahore localities."
+          text: "Yes. Orders placed before 4:00 PM are delivered the same day within 90 minutes across all major Lahore localities."
         }
       },
       {
@@ -122,11 +122,11 @@ export default async function FlowerDeliveryLahorePage() {
 
   const deliveryZones = [
     { zone: "Gulberg & Lahore Atelier", fee: "Rs. 800", time: "1 to 2 hours", areas: "Gulberg I, II, III, Main Boulevard, Jail Road" },
-    { zone: "DHA Phases 1 to 6 & Cantt", fee: "Rs. 800", time: "2 to 3 hours", areas: "DHA Phases 1-6, Cantt, Cavalry Ground, PAF Colony" },
-    { zone: "Johar Town & Model Town", fee: "Rs. 800", time: "2 to 3 hours", areas: "Johar Town (G1/G2/Emporium), Model Town, Garden Town, Faisal Town" },
-    { zone: "DHA Phases 7 to 9 & Raya", fee: "Rs. 800", time: "2.5 to 3.5 hours", areas: "DHA Phase 7, Phase 8 (Park View/Ex-Air Avenue), DHA Raya, Phase 9 Prism" },
-    { zone: "Bahria Town & Lake City", fee: "Rs. 800", time: "3 to 4 hours", areas: "Bahria Town (Sectors A-F), Lake City, Raiwind Road, Khayaban-e-Amin" },
-    { zone: "Askari, Wapda Town & Valencia", fee: "Rs. 800", time: "2–5 hours", areas: "Askari 1 to 11, Wapda Town, Valencia, Township, Allama Iqbal Town" },
+    { zone: "DHA Phases 1 to 6 & Cantt", fee: "Rs. 800", time: "90 minutes", areas: "DHA Phases 1-6, Cantt, Cavalry Ground, PAF Colony" },
+    { zone: "Johar Town & Model Town", fee: "Rs. 800", time: "90 minutes", areas: "Johar Town (G1/G2/Emporium), Model Town, Garden Town, Faisal Town" },
+    { zone: "DHA Phases 7 to 9 & Raya", fee: "Rs. 800", time: "90 minutes", areas: "DHA Phase 7, Phase 8 (Park View/Ex-Air Avenue), DHA Raya, Phase 9 Prism" },
+    { zone: "Bahria Town & Lake City", fee: "Rs. 800", time: "90 minutes", areas: "Bahria Town (Sectors A-F), Lake City, Raiwind Road, Khayaban-e-Amin" },
+    { zone: "Askari, Wapda Town & Valencia", fee: "Rs. 800", time: "90 minutes", areas: "Askari 1 to 11, Wapda Town, Valencia, Township, Allama Iqbal Town" },
   ];
 
   return (
@@ -165,11 +165,11 @@ export default async function FlowerDeliveryLahorePage() {
 
           {/* AEO / GEO Direct Answer Paragraph */}
           <p className="text-[#F8F3EA]/90 text-sm sm:text-base leading-relaxed font-light">
-            We deliver fresh flowers across Lahore, usually within <strong>2 to 5 hours</strong> of confirming your order. If you order before <strong>4:00 PM</strong>, your flowers reach the destination on the same day. Every arrangement is hand-tied to order at our Gulberg atelier, and a live photo is sent on WhatsApp before dispatch. Order online or call <a href="tel:+923104225974" className="text-[#C6A15B] font-semibold hover:underline">0310-4225974</a>.
+            We deliver fresh flowers across Lahore, usually within <strong>90 minutes</strong> of confirming your order. If you order before <strong>4:00 PM</strong>, your flowers reach the destination on the same day. Every arrangement is hand-tied to order at our Gulberg atelier, and a live photo is sent on WhatsApp before dispatch. Order online or call <a href="tel:+923104225974" className="text-[#C6A15B] font-semibold hover:underline">0310-4225974</a>.
           </p>
 
           <div className="flex flex-wrap gap-4 pt-3 text-xs text-white/80">
-            <span className="flex items-center gap-1.5"><Clock className="w-4 h-4 text-[#C6A15B]" /> Delivery in 2 to 5 hours</span>
+            <span className="flex items-center gap-1.5"><Clock className="w-4 h-4 text-[#C6A15B]" /> Delivery within 90 minutes</span>
             <span className="flex items-center gap-1.5"><Camera className="w-4 h-4 text-[#C6A15B]" /> Photo on WhatsApp before dispatch</span>
             <span className="flex items-center gap-1.5"><ShieldCheck className="w-4 h-4 text-[#C6A15B]" /> 100% Fresh stem guarantee</span>
           </div>
@@ -332,7 +332,7 @@ export default async function FlowerDeliveryLahorePage() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs text-[#2A2A2A] leading-relaxed">
           <div className="space-y-1.5 p-4 rounded-xl bg-[#F8F3EA] border border-[#E5DED2]">
             <h3 className="font-semibold text-[#0B0B0B] text-sm">Do you offer same-day flower delivery in Lahore?</h3>
-            <p>Yes. Orders placed before 4:00 PM are delivered the same day within 2 to 5 hours across all major Lahore localities.</p>
+            <p>Yes. Orders placed before 4:00 PM are delivered the same day within 90 minutes across all major Lahore localities.</p>
           </div>
           <div className="space-y-1.5 p-4 rounded-xl bg-[#F8F3EA] border border-[#E5DED2]">
             <h3 className="font-semibold text-[#0B0B0B] text-sm">Can I choose a specific delivery time?</h3>

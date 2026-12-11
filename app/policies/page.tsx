@@ -76,7 +76,7 @@ export default function PoliciesPage() {
             <h2 className="font-playfair text-xl font-bold">Delivery Policy</h2>
           </div>
           <p className="text-xs text-[#2A2A2A] leading-relaxed">
-            We deliver in Lahore between 9:00 AM and 1:00 AM daily. Most orders arrive within 2 to 5 hours. Delivery time depends on your area, the traffic, and how quickly you place the order. For a set time, order early. If nobody is available to receive the flowers, we'll call you before returning or leaving them.
+            We deliver in Lahore between 9:00 AM and 1:00 AM daily. Orders arrive within 90 minutes. Delivery time depends on your area, the traffic, and how quickly you place the order. For a set time, order early. If nobody is available to receive the flowers, we'll call you before returning or leaving them.
           </p>
         </div>
 

@@ -40,7 +40,7 @@ const FAQS = [
   },
   {
     q: "Do you provide helium balloons in Lahore?",
-    a: "Yes. We arrange helium balloon bunches in chrome, pastel and confetti styles, including number and letter foil balloons. Helium balloons can be added to any birthday decoration package or ordered on their own with 2–5 hour delivery across Lahore.",
+    a: "Yes. We arrange helium balloon bunches in chrome, pastel and confetti styles, including number and letter foil balloons. Helium balloons can be added to any birthday decoration package or ordered on their own with 90-minute delivery across Lahore.",
   },
   {
     q: "Can you decorate at home for a surprise birthday?",
@@ -225,7 +225,7 @@ export default function BirthdayDecorationLahorePage() {
           <ol className="text-xs sm:text-sm leading-relaxed space-y-2 list-decimal list-inside">
             <li>Message us on WhatsApp with your date, area and budget.</li>
             <li>We confirm your package and decoration theme.</li>
-            <li>Our team arrives 2–3 hours before party time and sets up everything.</li>
+            <li>Our team arrives 90 minutes before party time and sets up everything.</li>
             <li>You walk into a ready celebration — we handle the rest.</li>
           </ol>
         </div>

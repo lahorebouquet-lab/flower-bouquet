@@ -283,7 +283,7 @@ export default async function BlogPostPage({ params }: Props) {
             Order Fresh Flowers in Lahore Today
           </div>
           <p className="text-xs text-[#2A2A2A] leading-relaxed">
-            Need fresh imported Dutch roses, sunflowers, or custom money bouquets in Lahore? We hand-tie fresh bouquets daily in Lahore and dispatch across DHA, Bahria Town, and Model Town in 2 to 5 hours with WhatsApp photo and video proof.
+            Need fresh imported Dutch roses, sunflowers, or custom money bouquets in Lahore? We hand-tie fresh bouquets daily in Lahore and dispatch across DHA, Bahria Town, and Model Town within 90 minutes with WhatsApp photo and video proof.
           </p>
           <div className="pt-2 flex flex-wrap gap-3">
             <Link

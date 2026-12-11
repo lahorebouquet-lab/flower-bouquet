@@ -139,7 +139,7 @@ export default async function CustomCakesLahorePage() {
         {[
           { icon: MessageCircle, t: "1. Send your design", d: "WhatsApp us a photo, theme, flavour, size and the message for the cake." },
           { icon: Camera, t: "2. Approve the photo", d: "We bake it fresh and send you a photo. It only dispatches when you approve." },
-          { icon: Truck, t: "3. Delivered together", d: "Your cake arrives with fresh flowers in 2–5 hours, anywhere in Lahore." },
+          { icon: Truck, t: "3. Delivered together", d: "Your cake arrives with fresh flowers within 90 minutes, anywhere in Lahore." },
         ].map((s) => (
           <div key={s.t} className="bg-white p-6 rounded-2xl border border-[#E5DED2] text-center space-y-2">
             <s.icon className="w-8 h-8 text-[#8B1E2D] mx-auto" />

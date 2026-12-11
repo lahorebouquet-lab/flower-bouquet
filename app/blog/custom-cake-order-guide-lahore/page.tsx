@@ -118,7 +118,7 @@ export default function CustomCakeGuidePage() {
         <h2 className="font-playfair text-2xl font-bold text-[#0B0B0B]">Step 4: Approve & Receive Same-Day</h2>
         <p>
           We bake fresh, send you a <strong>photo for approval</strong>, then dispatch. Your cake arrives
-          with fresh flowers in 2–5 hours anywhere in Lahore. Pair it with a{" "}
+          with fresh flowers within 90 minutes anywhere in Lahore. Pair it with a{" "}
           <Link href="/custom-bouquets-lahore" className="text-[#8B1E2D] font-semibold underline">custom bouquet</Link>{" "}
           for the ultimate surprise package.
         </p>

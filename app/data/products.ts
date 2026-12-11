@@ -33,7 +33,7 @@ export const ALL_PRODUCTS: Product[] = [
     oldPrice: 8500,
     image: "/images/hero-luxury-bouquet.jpg",
     category: "Roses",
-    desc: "The pinnacle of Lahore luxury gifting. 36 premium imported Dutch velvet red roses nestled in fragrant baby's breath and silver dollar eucalyptus, wrapped in matte black and rich burgundy paper, tied with our signature champagne gold Lahore Bouquet satin ribbon. Hand-tied in Lahore and delivered anywhere in Lahore in 2–5 hours with a live photo sent on WhatsApp before dispatch.",
+    desc: "The pinnacle of Lahore luxury gifting. 36 premium imported Dutch velvet red roses nestled in fragrant baby's breath and silver dollar eucalyptus, wrapped in matte black and rich burgundy paper, tied with our signature champagne gold Lahore Bouquet satin ribbon. Hand-tied in Lahore and delivered anywhere in Lahore within 90 minutes with a live photo sent on WhatsApp before dispatch.",
     stems: "36 Imported Dutch Red Roses, Baby's Breath & Silver Dollar Eucalyptus",
     swatches: ["#8B1E2D", "#0B0B0B", "#C6A15B"],
     occasion: ["Anniversary", "Romance", "Birthday", "Congratulations", "Wedding"]
@@ -67,7 +67,7 @@ export const ALL_PRODUCTS: Product[] = [
     oldPrice: 2950,
     image: "/images/product_2_autumn_crimson.jpg",
     category: "Bouquets",
-    desc: "Rich seasonal harvest bundle featuring fiery crimson garden spray roses, burnt orange blooms, and golden accents. Hand-tied in Lahore and delivered in 2 to 5 hours.",
+    desc: "Rich seasonal harvest bundle featuring fiery crimson garden spray roses, burnt orange blooms, and golden accents. Hand-tied in Lahore and delivered within 90 minutes.",
     stems: "16 Mixed Seasonal Stems & Autumn Foliage",
     swatches: ["#A3281E", "#E26D3C", "#E8BE6B"],
     occasion: ["Congratulations", "Birthday", "Get Well Soon"]
@@ -528,7 +528,7 @@ export const ALL_PRODUCTS: Product[] = [
     "category": "Gifts & Cakes",
     "rating": 5,
     "reviewCount": 42,
-    "desc": "Original Layers Bakeshop Raffaello Cake in Lahore. Super-moist delicate vanilla sponge layered with velvety white chocolate mousse, roasted almond crumbles, and topped with iconic Raffaello truffles. Freshly picked up from Layers kitchen on Lahore and delivered across Lahore in 2 to 4 hours with live WhatsApp photo proof before dispatch.",
+    "desc": "Original Layers Bakeshop Raffaello Cake in Lahore. Super-moist delicate vanilla sponge layered with velvety white chocolate mousse, roasted almond crumbles, and topped with iconic Raffaello truffles. Freshly picked up from Layers kitchen on Lahore and delivered across Lahore within 90 minutes with live WhatsApp photo proof before dispatch.",
     "stems": "Original 2.5 Lbs Layers Cake, Candle & Free Greeting Card",
     "swatches": [
       "#FAF7F2",
@@ -609,7 +609,7 @@ export const ALL_PRODUCTS: Product[] = [
     "category": "Gifts & Cakes",
     "rating": 4.8,
     "reviewCount": 51,
-    "desc": "Wholesome imported malt blended with silky premium cocoa and fresh cream icing on tender chocolate sponge layers. One of the highest-rated everyday celebration cakes in Lahore, delivered same-day in 2 to 4 hours.",
+    "desc": "Wholesome imported malt blended with silky premium cocoa and fresh cream icing on tender chocolate sponge layers. One of the highest-rated everyday celebration cakes in Lahore, delivered same-day within 90 minutes.",
     "stems": "Original 2 Lbs Layers Cake, Candle & Free Greeting Card",
     "swatches": [
       "#4A2E18",

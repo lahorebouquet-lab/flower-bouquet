@@ -75,7 +75,7 @@ export default async function BestsellersPage() {
           </h1>
           <p className="text-sm sm:text-base text-[#2A2A2A] max-w-2xl mx-auto leading-relaxed">
             Our most-ordered fresh flower arrangements — hand-tied fresh in Lahore every morning
-            and delivered across the city in 2–5 hours with a photo
+            and delivered across the city within 90 minutes with a photo
             on WhatsApp before dispatch.
           </p>
         </div>
@@ -86,7 +86,7 @@ export default async function BestsellersPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-4 grid grid-cols-1 sm:grid-cols-3 gap-3 text-center">
           <div className="flex items-center justify-center gap-2 text-xs sm:text-sm text-[#2A2A2A]">
             <Truck className="w-4 h-4 text-[#8B1E2D]" />
-            <span><strong>2–5 hour</strong> express delivery in Lahore</span>
+            <span><strong>90 minutes</strong> express delivery in Lahore</span>
           </div>
           <div className="flex items-center justify-center gap-2 text-xs sm:text-sm text-[#2A2A2A]">
             <Camera className="w-4 h-4 text-[#8B1E2D]" />

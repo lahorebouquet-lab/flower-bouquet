@@ -57,9 +57,9 @@ export const BUSINESS = {
   },
 
   delivery: {
-    time: "2–5 hours",
+    time: "90 minutes",
     expressAreas: ["DHA", "Gulberg", "Model Town"],
-    display: "Same-day delivery across Lahore in 2–5 hours",
+    display: "Same-day delivery across Lahore within 90 minutes",
   },
 
   social: {
@@ -114,7 +114,7 @@ export function floristSchema(url: string = SITE_URL) {
     image: `${url}/og-image.jpg`,
     logo: `${url}/icon.png`,
     description:
-      "Same-day flower delivery in Lahore. Fresh hand-tied bouquets from Rs. 1,239, delivered in 2-5 hours, with a WhatsApp photo before dispatch.",
+      "Same-day flower delivery in Lahore. Fresh hand-tied bouquets from Rs. 1,239, delivered within 90 minutes, with a WhatsApp photo before dispatch.",
     telephone: BUSINESS.phone.e164,
     email: BUSINESS.email,
     priceRange: BUSINESS.priceRange.display,

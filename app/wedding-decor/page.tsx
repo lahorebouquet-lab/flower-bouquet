@@ -215,7 +215,7 @@ export default async function WeddingDecorPage() {
         <p className="text-xs sm:text-sm text-[#2A2A2A] leading-relaxed max-w-3xl">
           Our <strong>bridal room decoration in Lahore</strong> turns the couple&apos;s first night into something
           unforgettable. We create romantic canopy drapes over the bed, fresh rose petal trails, scented
-          candle arrangements and floral headboard styling — completed discreetly in 2–3 hours while the
+          candle arrangements and floral headboard styling — completed discreetly within 90 minutes while the
           wedding events are underway. Packages start from <strong>Rs. 14,500</strong>, and every setup is
           customised to your room size, colour theme and budget. Share a photo of your room on WhatsApp
           at +92 310 4225974 for an exact quote the same day.

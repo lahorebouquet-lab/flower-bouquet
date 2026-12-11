@@ -38,7 +38,7 @@ const GUIDE: [string, string][] = [
   ],
   [
     "Plan the day",
-    "Orders placed before 4 PM Pakistan time are delivered the same day, usually in 2 to 5 hours. A midnight slot from 11:30 PM to 12:15 AM can be reserved on WhatsApp before 8 PM."
+    "Orders placed before 4 PM Pakistan time are delivered the same day, within 90 minutes. A midnight slot from 11:30 PM to 12:15 AM can be reserved on WhatsApp before 8 PM."
   ],
   [
     "Payment",

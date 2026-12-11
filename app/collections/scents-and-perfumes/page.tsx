@@ -151,7 +151,7 @@ export default async function ScentsAndPerfumesPage() {
         </p>
 
         <div className="flex flex-wrap gap-4 pt-2 text-xs text-[#2A2A2A]">
-          <span className="flex items-center gap-1.5"><Clock className="w-4 h-4 text-[#8B1E2D]" /> Same-Day 2–5h & Midnight Delivery</span>
+          <span className="flex items-center gap-1.5"><Clock className="w-4 h-4 text-[#8B1E2D]" /> Same-Day 90 minutes & Midnight Delivery</span>
           <span className="flex items-center gap-1.5"><ShieldCheck className="w-4 h-4 text-[#C6A15B]" /> 100% Authentic Fragrance Guarantee</span>
           <a 
             href="https://wa.me/923104225974?text=Hello%20Lahore%20Bouquet!%20I%20would%20like%20to%20order%20a%20perfume%20and%20flower%20gift%20combo%20in%20Lahore."

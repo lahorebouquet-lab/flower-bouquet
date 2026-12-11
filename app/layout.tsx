@@ -27,7 +27,7 @@ export async function generateMetadata(): Promise<Metadata> {
       template: "%s | Lahore Bouquet",
       default: "Lahore Bouquet - Fresh Handcrafted Bouquets & Flower Delivery in Lahore",
     },
-    description: "Send fresh handcrafted flower bouquets, imported roses, sunflowers, money bouquets, wedding decor & gift combos across Lahore. Express 2–5 hours and midnight delivery across all Lahore areas.",
+    description: "Send fresh handcrafted flower bouquets, imported roses, sunflowers, money bouquets, wedding decor & gift combos across Lahore. Express 90 minutes and midnight delivery across all Lahore areas.",
     metadataBase: new URL(SITE_URL),
     manifest: "/manifest.webmanifest",
     themeColor: "#8B1E2D",
@@ -38,7 +38,7 @@ export async function generateMetadata(): Promise<Metadata> {
     },
     openGraph: {
       title: "Lahore Bouquet - Fresh Floristry & Handcrafted Bouquets in Lahore",
-      description: "Same-Day 2–5h Express Flower Delivery across Lahore. Fresh imported roses, sunflowers, money bouquets & wedding decor.",
+      description: "Same-Day 90 minutes Express Flower Delivery across Lahore. Fresh imported roses, sunflowers, money bouquets & wedding decor.",
       url: SITE_URL,
       siteName: "Lahore Bouquet",
       locale: "en_PK",
@@ -55,7 +55,7 @@ export async function generateMetadata(): Promise<Metadata> {
     twitter: {
       card: "summary_large_image",
       title: "Lahore Bouquet - Fresh Flowers Delivered in Lahore",
-      description: "Same-day 2–5 hour flower delivery across Lahore, with fresh bouquets, roses, gifts and wedding décor.",
+      description: "Same-day 90 minutes flower delivery across Lahore, with fresh bouquets, roses, gifts and wedding décor.",
       images: [`${SITE_URL}/og-image.jpg`],
     },
     icons: {

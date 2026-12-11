@@ -131,7 +131,7 @@ const JSON_LD = `{
         {
           "@type": "Question",
           "name": "How quickly can you deliver flowers in Lahore?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Same-day delivery is available, usually within 2–5 hours, depending on the area and order time." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Same-day delivery is available, within 90 minutes, depending on the area and order time." }
         },
         {
           "@type": "Question",

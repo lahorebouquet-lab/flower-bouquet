@@ -20,7 +20,7 @@ export const metadata: Metadata = withSeo("/delivery-areas/shadman", {
 const FAQS = [
   {
     q: "How long does flower delivery to Shadman take, and what is the fee?",
-    a: "Delivery to Shadman usually takes 2 to 5 hours after we confirm your order, and the fee is a flat Rs. 800. Orders placed before 4 PM arrive the same day.",
+    a: "Delivery to Shadman takes up to 90 minutes after we confirm your order, and the fee is a flat Rs. 800. Orders placed before 4 PM arrive the same day.",
   },
   {
     q: "Which parts of Shadman do you deliver to?",
@@ -90,10 +90,10 @@ export default function ShadmanDeliveryPage() {
         </span>
         <h1 className="font-playfair text-3xl sm:text-4xl lg:text-5xl font-bold text-[#0B0B0B] leading-tight">Flower Delivery in Shadman Lahore</h1>
         <p className="text-[#2A2A2A] text-xs sm:text-sm leading-relaxed max-w-3xl">
-          <strong>Yes, Lahore Bouquet delivers fresh flowers across Shadman, the same day.</strong> Delivery is a flat Rs. 800 and usually takes 2 to 5 hours after we confirm your order. We cover the homes of Shadman 1 and 2, the shops around Shadman Market, the offices on Jail Road and patients at Services Hospital. Our florist sends you a photo on WhatsApp before the bouquet leaves. Order on the website or WhatsApp 0310-4225974 between 9 AM and 1 AM.
+          <strong>Yes, Lahore Bouquet delivers fresh flowers across Shadman, the same day.</strong> Delivery is a flat Rs. 800 and arrives within 90 minutes after we confirm your order. We cover the homes of Shadman 1 and 2, the shops around Shadman Market, the offices on Jail Road and patients at Services Hospital. Our florist sends you a photo on WhatsApp before the bouquet leaves. Order on the website or WhatsApp 0310-4225974 between 9 AM and 1 AM.
         </p>
         <div className="flex flex-wrap gap-4 pt-2 text-xs text-[#2A2A2A]">
-          <span className="flex items-center gap-1.5"><Clock className="w-4 h-4 text-[#8B1E2D]" /> 2 to 5 hours • Rs. 800 delivery</span>
+          <span className="flex items-center gap-1.5"><Clock className="w-4 h-4 text-[#8B1E2D]" /> 90 minutes • Rs. 800 delivery</span>
           <span className="flex items-center gap-1.5"><Camera className="w-4 h-4 text-[#C6A15B]" /> Photo on WhatsApp before it leaves</span>
           <a
             href="https://wa.me/923104225974?text=Hello%20Lahore%20Bouquet!%20I%20would%20like%20to%20order%20flowers%20to%20Shadman%20Lahore."
@@ -124,7 +124,7 @@ export default function ShadmanDeliveryPage() {
         </div>
         <ul className="space-y-2 text-xs text-[#2A2A2A] list-disc list-inside leading-relaxed">
           <li><strong>Delivery fee: Rs. 800</strong> across Shadman, the same flat fee as every listed Lahore area.</li>
-          <li><strong>Delivery time: usually 2 to 5 hours</strong>, 7 days a week, 9 AM to 1 AM. Order before 4 PM for same-day delivery.</li>
+          <li><strong>Delivery time: within 90 minutes</strong>, 7 days a week, 9 AM to 1 AM. Order before 4 PM for same-day delivery.</li>
           <li><strong>Midnight slot:</strong> 11:30 PM to 12:15 AM. Book on WhatsApp by 8 PM.</li>
           <li><strong>Payment:</strong> bank transfer, JazzCash, EasyPaisa or an international card. No Cash on Delivery.</li>
           <li><strong>Bouquets start at Rs. 1,239.</strong> See the full <Link href="/prices" className="text-[#8B1E2D] underline">price list</Link>.</li>

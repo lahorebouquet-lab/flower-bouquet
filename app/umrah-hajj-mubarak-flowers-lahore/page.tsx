@@ -44,7 +44,7 @@ const FAQS = [
   },
   {
     q: "How fast can you deliver Umrah Mubarak flowers?",
-    a: "Standard delivery takes 2 to 5 hours anywhere in Lahore after your order is confirmed. If you know the arrival date in advance, you can also schedule delivery for that exact day.",
+    a: "Standard delivery takes up to 90 minutes anywhere in Lahore after your order is confirmed. If you know the arrival date in advance, you can also schedule delivery for that exact day.",
   },
   {
     q: "Can I include a personalized Umrah Mubarak message?",
