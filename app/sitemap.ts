@@ -87,9 +87,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/blog/flower-prices-lahore-2026", file: "app/blog/flower-prices-lahore-2026/page.tsx" },
     { path: "/blog/midnight-flower-cake-delivery-lahore", file: "app/blog/midnight-flower-cake-delivery-lahore/page.tsx" },
     { path: "/blog/best-flowers-birthday-anniversary-get-well-pakistan", file: "app/blog/best-flowers-birthday-anniversary-get-well-pakistan/page.tsx" },
-    { path: "/blog/send-flowers-to-lahore-from-uk", file: "app/blog/send-flowers-to-lahore-from-uk/page.tsx" },
-    { path: "/blog/send-flowers-to-lahore-from-usa", file: "app/blog/send-flowers-to-lahore-from-usa/page.tsx" },
-    { path: "/blog/send-flowers-to-lahore-from-uae", file: "app/blog/send-flowers-to-lahore-from-uae/page.tsx" },
     { path: "/blog/nikkah-flowers-guide-lahore", file: "app/blog/nikkah-flowers-guide-lahore/page.tsx" },
     { path: "/blog/rose-color-meanings-pakistan", file: "app/blog/rose-color-meanings-pakistan/page.tsx" },
     { path: "/blog/gajra-prices-lahore-2026", file: "app/blog/gajra-prices-lahore-2026/page.tsx" },
@@ -202,6 +199,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   );
   // Redirected to /send-flowers-to-lahore-from-abroad (see next.config.ts)
   seenBlogSlugs.add("send-flowers-to-lahore-from-abroad");
+  seenBlogSlugs.add("send-flowers-to-lahore-from-uk");
+  seenBlogSlugs.add("send-flowers-to-lahore-from-usa");
+  seenBlogSlugs.add("send-flowers-to-lahore-from-uae");
   const sanityBlogs = await getSanityBlogPosts();
   for (const post of sanityBlogs) {
     if (seenBlogSlugs.has(post.slug)) continue;

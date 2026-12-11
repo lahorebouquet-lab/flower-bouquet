@@ -322,6 +322,24 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        // Merged into the country landing page (same topic, same keyword)
+        source: "/blog/send-flowers-to-lahore-from-uk",
+        destination: "/send-flowers-to-lahore-from-uk",
+        permanent: true,
+      },
+      {
+        // Merged into the country landing page (same topic, same keyword)
+        source: "/blog/send-flowers-to-lahore-from-usa",
+        destination: "/send-flowers-to-lahore-from-usa",
+        permanent: true,
+      },
+      {
+        // Merged into the country landing page (same topic, same keyword)
+        source: "/blog/send-flowers-to-lahore-from-uae",
+        destination: "/send-flowers-to-lahore-from-uae",
+        permanent: true,
+      },
+      {
         source: "/valentines-day-2027",
         destination: "/valentine-day-flowers-lahore",
         permanent: true,
