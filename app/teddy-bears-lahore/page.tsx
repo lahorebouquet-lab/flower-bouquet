@@ -126,6 +126,7 @@ export default function TeddyBearsLahorePage() {
         </h1>
 
         <p className="text-[#2A2A2A] text-xs sm:text-sm leading-relaxed max-w-3xl">
+          <strong>Yes, we deliver teddy bears in Lahore, from small cuddle bears to 6-foot giants, on their own or with flowers, within 90 minutes.</strong> 
           Looking for a <strong>teddy bear in Lahore</strong>? Lahore Bouquet delivers soft, premium-quality teddy bears — from cute 1.5-feet cuddle bears to jaw-dropping <strong>6-feet giant teddy bears</strong> — across DHA, Gulberg, Model Town, Johar Town, Bahria Town, Cantt, Wapda Town and Askari. Pair them with fresh roses, chocolates or a birthday cake, and make it a midnight surprise they'll never forget. Every teddy is quality-checked, fluffed and photographed for your WhatsApp approval before dispatch.
         </p>
 

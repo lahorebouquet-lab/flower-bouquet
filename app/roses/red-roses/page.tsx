@@ -133,6 +133,7 @@ export default async function RedRosesPage() {
           </h1>
 
           <p className="text-[#F8F3EA]/85 text-xs sm:text-sm leading-relaxed font-light">
+          <strong>Yes, we deliver red rose bouquets across Lahore within 90 minutes, from a small hand-tied bunch to large boxes of 100 roses.</strong> 
             A red rose bouquet is still the most requested gift we make, and there is a reason. It works for an anniversary, a first date, an apology and a "just because". Our red roses are imported Dutch stems, packed in matte black or cream paper, with baby's breath or eucalyptus if you want it.
           </p>
 

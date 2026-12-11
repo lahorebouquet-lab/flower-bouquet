@@ -213,6 +213,7 @@ export default function ValentineDayFlowersLahorePage() {
           Valentine&apos;s Day Flowers in Lahore
         </h1>
         <p className="text-sm sm:text-base leading-relaxed max-w-3xl">
+          <strong>Yes, we deliver Valentine&apos;s Day flowers in Lahore, with gift boxes from Rs. 6,500. Book early, because 14 February slots fill fast.</strong> 
           Make this Valentine&apos;s Day unforgettable with <strong>Valentine&apos;s Day flowers in Lahore</strong> —
           romantic gift boxes, balloon flower boxes, a heart-shaped cake and even a full romantic bedroom
           surprise setup. Every order is prepared fresh and delivered the <strong>same day, within 90 minutes</strong>

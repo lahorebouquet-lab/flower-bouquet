@@ -106,6 +106,7 @@ export default function DeliveryAreasPage() {
         </h1>
 
         <p className="text-[#2A2A2A] text-xs sm:text-sm leading-relaxed max-w-3xl">
+          <strong>We deliver flowers to every listed area of Lahore within 90 minutes, for a flat Rs. 800.</strong> 
           We deliver across Lahore from our local base. Areas closer to our dispatch points are usually quicker. Tell us the full address and we'll confirm the time.
         </p>
       </section>

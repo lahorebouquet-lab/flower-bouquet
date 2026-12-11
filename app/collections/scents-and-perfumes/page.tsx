@@ -147,6 +147,7 @@ export default async function ScentsAndPerfumesPage() {
         </h1>
 
         <p className="text-[#2A2A2A] text-xs sm:text-sm leading-relaxed max-w-3xl">
+          <strong>Yes, you can add a perfume or attar to your flower order in Lahore, and both arrive together for one Rs. 800 delivery fee.</strong> 
           Create an unforgettable sensory experience by pairing the visual majesty of fresh imported flowers with luxurious fragrances. From pure distilled Rooh-e-Gulab attars and rich Arabian Oud to designer Eau De Parfums and hand-poured botanical scented candles, our florists in Gulberg hand-assemble bespoke gift hampers with same-day and midnight delivery across Lahore.
         </p>
 

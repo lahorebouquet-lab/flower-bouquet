@@ -357,9 +357,12 @@ export default function LandingPage() {
               </p>
               <h1>Order Flowers Online in Lahore</h1>
               <p className="hero-lede">
-                Order beautiful flower bouquets in Lahore for birthdays,
-                anniversaries and romantic surprises. Choose from our real
-                bouquet photos, then confirm your order on WhatsApp.
+                <strong>
+                  Order flowers online in Lahore from Rs. 1,239 and get them
+                  delivered the same day within 90 minutes.
+                </strong>{" "}
+                Pick a bouquet from our real photos for a birthday,
+                anniversary or surprise, then confirm your order on WhatsApp.
               </p>
               <div className="hero-actions">
                 <WhatsAppButton

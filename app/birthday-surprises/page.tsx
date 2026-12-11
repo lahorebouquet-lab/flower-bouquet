@@ -89,6 +89,7 @@ export default async function BirthdaySurprisesPage() {
           </h1>
 
           <p className="text-[#F8F3EA]/85 text-xs sm:text-sm leading-relaxed font-light">
+          <strong>For a birthday surprise in Lahore, pick flowers, a cake or balloons and choose the time: morning, lunch at the office or midnight. Day orders arrive within 90 minutes, and the midnight slot is 11:30 PM to 12:15 AM.</strong> 
             Birthdays are about the moment the door opens. We can time delivery for the morning, for lunch at the office, or for midnight when the date changes. Pick a bouquet, add a cake or balloons, write your message, and we handle the rest.
           </p>
 

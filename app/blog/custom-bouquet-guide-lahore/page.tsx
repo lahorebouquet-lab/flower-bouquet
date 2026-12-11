@@ -87,6 +87,7 @@ export default function CustomBouquetGuidePage() {
 
       <div className="space-y-6 text-[15px] leading-relaxed">
         <p>
+          <strong>Quick answer: message us on WhatsApp with the flowers, colours, wrapping, budget and delivery time, approve the photo our florist sends, and the bouquet reaches you in Lahore within 90 minutes.</strong> 
           Ready-made bouquets are lovely — but nothing beats a bouquet designed <em>exactly</em> for
           your person. At <Link href="/custom-bouquets-lahore" className="text-[#8B1E2D] font-semibold underline">Lahore Bouquet</Link>,
           you choose the flowers, colours, wrapping and message, and our florist hand-ties it fresh

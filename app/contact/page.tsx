@@ -95,6 +95,7 @@ export default function ContactPage() {
           </h1>
 
           <p className="text-[#2A2A2A] max-w-2xl mx-auto text-sm sm:text-base leading-relaxed">
+          <strong>You can reach Lahore Bouquet on WhatsApp or by phone at 0310-4225974, every day from 9 AM to 1 AM.</strong> 
             Send us a WhatsApp message or call our helpline. A real florist will answer your questions and take custom bouquet orders.
           </p>
 

@@ -90,6 +90,7 @@ export default async function BaratAndWalimaPage() {
           </h1>
 
           <p className="text-[#F8F3EA]/85 text-xs sm:text-sm leading-relaxed font-light">
+          <strong>Yes, we make flowers for barat and walima in Lahore: the bride&apos;s bouquet, garlands, gajray and car flowers. Book on WhatsApp with your date and venue.</strong> 
             From the bride's bouquet to the car that takes her home, we make the flowers for each function. Tell us your colours, the day and the venue, and we'll quote you.
           </p>
 

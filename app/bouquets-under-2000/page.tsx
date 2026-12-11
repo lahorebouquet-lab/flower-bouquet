@@ -149,6 +149,7 @@ export default async function BouquetsUnder2000Page() {
           </h1>
 
           <p className="text-[#F8F3EA]/90 text-sm sm:text-base leading-relaxed font-light">
+          <strong>Yes, you can get a fresh bouquet in Lahore for under Rs. 2,000. Ours start at Rs. 1,239 and are delivered within 90 minutes for a flat Rs. 800.</strong> 
             A thoughtful bouquet does not need a big budget. Every bouquet on this page costs <strong>Rs. 2,000 or less</strong> — fresh roses, cheerful sunflowers, small mixed bouquets and handmade crochet keepsakes, all hand-tied to order and delivered in <strong>90 minutes</strong> with a photo on WhatsApp before dispatch.
           </p>
 

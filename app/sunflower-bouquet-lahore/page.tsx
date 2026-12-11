@@ -157,6 +157,7 @@ export default async function SunflowerBouquetLahorePage() {
 
           {/* AEO / GEO Direct Answer Paragraph */}
           <p className="text-[#F8F3EA]/90 text-sm sm:text-base leading-relaxed font-light">
+          <strong>Yes, we deliver sunflower bouquets in Lahore from Rs. 1,590, within 90 minutes for a flat Rs. 800.</strong> 
             A sunflower bouquet is the happiest gift you can send. Big, vibrant yellow, and impossible to ignore, it works wonderfully for birthdays, graduations, thank-yous, and cheering someone up. Lahore Bouquet offers fresh sunflower bouquets starting from <strong>Rs. 1,590</strong>, hand-tied on the morning of dispatch and delivered anywhere in Lahore in <strong>90 minutes</strong>. A photo of the actual bouquet is sent on WhatsApp before our rider departs. Order online or call <a href="tel:+923104225974" className="text-[#C6A15B] font-semibold hover:underline">0310-4225974</a>.
           </p>
 

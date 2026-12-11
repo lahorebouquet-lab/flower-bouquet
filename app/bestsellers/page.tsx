@@ -74,6 +74,7 @@ export default async function BestsellersPage() {
             Bestselling Bouquets in Lahore
           </h1>
           <p className="text-sm sm:text-base text-[#2A2A2A] max-w-2xl mx-auto leading-relaxed">
+          <strong>These are the flowers and gifts people in Lahore order most from us, led by red rose bouquets.</strong> 
             Our most-ordered fresh flower arrangements — hand-tied fresh in Lahore every morning
             and delivered across the city within 90 minutes with a photo
             on WhatsApp before dispatch.

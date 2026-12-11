@@ -157,6 +157,7 @@ export default function FlowersForMotherInLahorePage() {
             Flowers for Mother in Lahore – Same-Day Delivery
           </h1>
           <p className="text-sm sm:text-base text-[#2A2A2A] leading-relaxed">
+          <strong>To send flowers to your mother in Lahore, pick a bouquet from Rs. 1,239 and we deliver it within 90 minutes, with a photo on WhatsApp first.</strong> 
             <strong>Flowers are the simplest way to tell your mother she is loved.</strong> Lahore Bouquet delivers fresh, hand-tied bouquets to mothers across Lahore — DHA, Gulberg, Bahria Town, Model Town, Johar Town and more. Soft pink roses, lilies and gentle mixed bouquets from <strong>Rs. 1,239</strong>, delivered <strong>same-day within 90 minutes</strong>. Order on WhatsApp at <strong>0310-4225974</strong> and see a real photo of the actual bouquet before it is dispatched.
           </p>
           <div className="flex flex-wrap justify-center gap-3 pt-2">

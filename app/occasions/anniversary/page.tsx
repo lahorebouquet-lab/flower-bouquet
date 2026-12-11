@@ -89,6 +89,7 @@ export default async function AnniversaryOccasionPage() {
           </h1>
 
           <p className="text-[#F8F3EA]/85 text-xs sm:text-sm leading-relaxed font-light">
+          <strong>For an anniversary in Lahore, red roses are the classic choice. We deliver within 90 minutes, or at midnight between 11:30 PM and 12:15 AM.</strong> 
             Remembering the date is half of it. The other half is making it feel like a moment. Send red roses to the office at lunch, arrange a midnight delivery when the date changes, or surprise your spouse with rose petals and a cake at home.
           </p>
 

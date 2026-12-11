@@ -132,7 +132,8 @@ export default async function Page() {
       <section className="bg-[#0B0B0B] p-8 sm:p-12 rounded-2xl border border-[rgba(198,161,91,0.25)] shadow-xl relative overflow-hidden">
         <div className="max-w-3xl relative z-10 space-y-4">
           <h1 className="font-playfair text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight">{H1}</h1>
-          <p className="text-[#F8F3EA]/85 text-xs sm:text-sm leading-relaxed font-light">{INTRO}</p>
+          <p className="text-[#F8F3EA]/85 text-xs sm:text-sm leading-relaxed font-light">
+          <strong>Quick answers: we deliver across Lahore within 90 minutes for a flat Rs. 800, bouquets start at Rs. 1,239, we send a photo before dispatch, and there is no Cash on Delivery.</strong> {INTRO}</p>
           <div className="flex flex-wrap gap-4 pt-2 text-xs text-white/80">
             <span className="flex items-center gap-1.5"><Camera className="w-4 h-4 text-[#C6A15B]" /> Photo on WhatsApp before dispatch</span>
             <a

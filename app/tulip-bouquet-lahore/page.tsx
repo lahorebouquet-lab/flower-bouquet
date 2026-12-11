@@ -157,6 +157,7 @@ export default async function TulipBouquetLahorePage() {
 
           {/* AEO / GEO Direct Answer Paragraph */}
           <p className="text-[#F8F3EA]/90 text-sm sm:text-base leading-relaxed font-light">
+          <strong>Yes, we deliver tulip bouquets in Lahore when tulips are in season. Message us on WhatsApp to check today&apos;s colours before you order.</strong> 
             Tulips are Lahore&apos;s most asked-for seasonal flower — soft, modern and loved in pink, red, white and yellow. Tulips only reach Lahore in limited quantities during the cool season, so we prepare tulip bouquets to order: message us on WhatsApp at <a href="tel:+923104225974" className="text-[#C6A15B] font-semibold hover:underline">0310-4225974</a>, we confirm what colours and stems are available that week, and hand-tie your bouquet fresh with a photo on WhatsApp before dispatch. Outside tulip season, our rose and sunflower bouquets deliver the same bright, cheerful look — available every day.
           </p>
 

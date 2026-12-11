@@ -80,6 +80,7 @@ export default function PriceGuidePage() {
         </h1>
 
         <p className="text-[#2A2A2A] text-xs sm:text-sm leading-relaxed max-w-3xl">
+          <strong>Flower bouquets in Lahore at Lahore Bouquet start at Rs. 1,239, and delivery is a flat Rs. 800 within 90 minutes.</strong> 
           We'd rather show you our prices than make you ask. Here's what you'll pay at Lahore Bouquet. Prices can change with the season and around big days like Valentine's Day, so we update this page whenever they do. <strong className="text-[#0B0B0B]">Last updated: September 2026</strong>
         </p>
       </section>

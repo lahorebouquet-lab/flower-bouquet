@@ -125,6 +125,7 @@ export default async function CustomBouquetsLahorePage() {
           Custom Bouquets in Lahore — Designed Your Way
         </h1>
         <p className="text-sm max-w-2xl mx-auto leading-relaxed">
+          <strong>Yes, we make custom bouquets in Lahore to your flowers, colours and budget, starting at Rs. 1,900. Send your idea on WhatsApp and approve a photo before it leaves.</strong> 
           Don&apos;t settle for ready-made. Tell us your flowers, colours, wrapping and budget —
           our florist hand-ties a one-of-a-kind bouquet, shares a live photo for your approval,
           and delivers it across Lahore the same day.

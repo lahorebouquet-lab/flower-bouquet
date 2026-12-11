@@ -157,6 +157,7 @@ export default async function DriedFlowersPage() {
           </h1>
 
           <p className="text-[#F8F3EA]/85 text-xs sm:text-sm leading-relaxed font-light">
+          <strong>Yes, we sell dried flower bouquets in Lahore from Rs. 1,250. They last for months and are delivered within 90 minutes.</strong> 
             Dried flowers suit people who want a gift that lasts months instead of days. They look good on a shelf, a dining table or a desk, and they need no water. Great for a housewarming or as a thank-you.
           </p>
 

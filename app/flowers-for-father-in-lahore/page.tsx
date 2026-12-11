@@ -157,6 +157,7 @@ export default function FlowersForFatherInLahorePage() {
             Flowers for Father in Lahore – Respectful, Same-Day
           </h1>
           <p className="text-sm sm:text-base text-[#2A2A2A] leading-relaxed">
+          <strong>To send flowers to your father in Lahore, pick a bouquet from Rs. 1,239 and we deliver it within 90 minutes, with a photo on WhatsApp first.</strong> 
             <strong>A bouquet is a dignified way to honour your father.</strong> Lahore Bouquet delivers fresh, hand-tied bouquets to fathers across Lahore — DHA, Gulberg, Bahria Town, Model Town, Johar Town and more. White roses, lilies, sunflowers and single roses from <strong>Rs. 1,239</strong>, delivered <strong>same-day within 90 minutes</strong>. Order on WhatsApp at <strong>0310-4225974</strong> and see a real photo of the actual bouquet before it is dispatched.
           </p>
           <div className="flex flex-wrap justify-center gap-3 pt-2">

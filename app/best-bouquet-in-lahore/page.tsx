@@ -183,6 +183,7 @@ export default async function BestBouquetInLahorePage() {
               Best Bouquet in Lahore: How to Choose One They&apos;ll Actually Love
             </h1>
             <p className="text-sm sm:text-base text-[#2A2A2A] leading-relaxed max-w-2xl mx-auto">
+          <strong>The best bouquet in Lahore is a fresh one that suits the occasion and arrives on time. Ours are hand-tied on the day from Rs. 1,239 and delivered within 90 minutes, with a photo on WhatsApp before they leave.</strong> 
               &ldquo;Best&rdquo; is not the biggest bunch or the highest price. In Lahore, the best bouquet is the one that arrives fresh, suits the occasion, and looks like the photo you were promised. This guide explains how to judge a bouquet before you pay — what to check, what each budget honestly buys, and our real picks for the occasions that matter.
             </p>
             <div className="flex flex-wrap gap-3 justify-center pt-2">

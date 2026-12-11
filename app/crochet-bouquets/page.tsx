@@ -163,6 +163,7 @@ export default async function CrochetBouquetsPage() {
           </h1>
 
           <p className="text-[#F8F3EA]/85 text-xs sm:text-sm leading-relaxed font-light">
+          <strong>Yes, we sell handmade crochet bouquets in Lahore from Rs. 999. In-stock styles arrive within 90 minutes, and custom colours take 24 to 48 hours.</strong> 
             A crochet bouquet is the flower gift that never wilts. Every design at Lahore Bouquet is handmade stitch by stitch — crochet roses, sunflowers, lavender and peonies in soft yarn that keeps its colour and shape for years. Prices start at just Rs. 999, making crochet bouquets a thoughtful, lasting gift for birthdays, anniversaries, graduations and farewell presents. Choose from ready designs below, or ask on WhatsApp for custom colours — delivery is same-day across Lahore, with a photo of your bouquet before dispatch.
           </p>
 

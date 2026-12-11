@@ -124,6 +124,7 @@ export default async function CustomCakesLahorePage() {
           Custom Cakes in Lahore — Your Design, Our Ovens
         </h1>
         <p className="text-sm max-w-2xl mx-auto leading-relaxed">
+          <strong>Yes, we take custom cake orders in Lahore for photo, theme and anniversary cakes. Simple designs ordered before 2 PM can go out the same day; tiered cakes need a day&apos;s notice.</strong> 
           Photo cakes, themed birthday cakes, anniversary designs — send us your idea or a reference
           photo on WhatsApp. We bake it fresh, share a photo for your approval, and deliver it with
           fresh flowers across Lahore the same day.

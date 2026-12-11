@@ -160,6 +160,7 @@ export default async function WhiteRosesPage() {
           </h1>
 
           <p className="text-[#F8F3EA]/85 text-xs sm:text-sm leading-relaxed font-light">
+          <strong>Yes, we deliver white rose bouquets across Lahore within 90 minutes, for apologies, new babies, weddings and sympathy.</strong> 
             White roses are calm. People send them when they want to say sorry, congratulate a new mother, welcome someone home, or decorate a wedding. Ours come with soft green fillers or baby's breath, wrapped in pink, cream or black paper.
           </p>
 

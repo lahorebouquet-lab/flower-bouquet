@@ -126,6 +126,7 @@ export default function FlowerJewelleryLahorePage() {
         </h1>
 
         <p className="text-[#2A2A2A] text-xs sm:text-sm leading-relaxed max-w-3xl">
+          <strong>Yes, we make fresh flower jewellery in Lahore for mehndi and nikkah, from Rs. 2,499. Order on WhatsApp with your event date.</strong> 
           Looking for <strong>fresh flower jewellery in Lahore</strong>? Lahore Bouquet handcrafts real-flower <strong>bridal chokers, gajra sets and mehndi jewellery</strong> — fragrant motia, red roses and baby's breath, made fresh on your event morning. From a Rs. 2,499 gajra set to a Rs. 4,499 bridal choker, delivered across DHA, Gulberg, Model Town, Johar Town, Bahria Town, Cantt and Wapda Town. Send your outfit photo on WhatsApp and we'll match the flowers to it — free.
         </p>
 

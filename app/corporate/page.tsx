@@ -129,6 +129,7 @@ export default async function CorporatePage() {
         </h1>
 
         <p className="text-[#2A2A2A] text-xs sm:text-sm leading-relaxed max-w-3xl">
+          <strong>Yes, we supply offices, hotels and venues in Lahore with weekly fresh flowers and event arrangements, from Rs. 4,500. Message us on WhatsApp for a free quote.</strong> 
           First impressions start at your reception desk. Lahore Bouquet keeps offices, hotels, restaurants and event venues across Lahore looking exceptional with weekly fresh-flower subscriptions, executive gifting, conference stage décor and bulk festive gifting — managed by a dedicated account manager, billed monthly, and refreshed like clockwork every Monday morning.
         </p>
 

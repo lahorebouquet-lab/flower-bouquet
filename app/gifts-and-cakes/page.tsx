@@ -172,6 +172,7 @@ export default async function GiftsAndCakesPage({
           </h1>
 
           <p className="text-[#F8F3EA]/85 text-xs sm:text-sm leading-relaxed font-light">
+          <strong>Yes, you can send a cake, chocolates or a gift with flowers in Lahore, from Rs. 349, and everything arrives together within 90 minutes.</strong> 
             Celebrate birthdays, anniversaries, and milestones with authentic bakery cakes from Layers Bakeshop and imported chocolates — from Rs. 349, delivered within 90 minutes across DHA, Gulberg, Bahria Town, Johar Town, Model Town and every listed Lahore area. Pair your favourite Lotus Three Milk, Raffaello, Ferrero Classic, or Belgian Malt with hand-tied Dutch roses. We pick up fresh, package securely, and send you a live WhatsApp photograph before dispatch.
           </p>
 

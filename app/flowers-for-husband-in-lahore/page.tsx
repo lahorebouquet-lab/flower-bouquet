@@ -157,6 +157,7 @@ export default function FlowersForHusbandInLahorePage() {
             Flowers for Husband in Lahore – Thoughtful, Same-Day
           </h1>
           <p className="text-sm sm:text-base text-[#2A2A2A] leading-relaxed">
+          <strong>To send flowers to your husband in Lahore, pick a bouquet from Rs. 1,239 and we deliver it to his home or office within 90 minutes.</strong> 
             <strong>Flowers are for him too.</strong> Lahore Bouquet delivers bold, cheerful bouquets to husbands across Lahore — DHA, Gulberg, Bahria Town, Model Town, Johar Town and more. Bright sunflowers, fresh mixed bouquets and single imported roses from <strong>Rs. 1,239</strong>, delivered <strong>same-day within 90 minutes</strong>. Order on WhatsApp at <strong>0310-4225974</strong> and see a real photo of the actual bouquet before it is dispatched.
           </p>
           <div className="flex flex-wrap justify-center gap-3 pt-2">

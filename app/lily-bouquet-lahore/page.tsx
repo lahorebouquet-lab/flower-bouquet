@@ -125,6 +125,7 @@ export default async function LilyBouquetLahorePage() {
             Lily Bouquet in Lahore — Elegant &amp; Made to Order
           </h1>
           <p className="text-[#F8F3EA]/90 text-sm sm:text-base leading-relaxed font-light">
+          <strong>Yes, we deliver lily bouquets in Lahore when lilies are in stock. Message us on WhatsApp to check today&apos;s lilies before you order.</strong> 
             Lilies are the flower of quiet elegance — chosen for <strong>sympathy, get-well wishes</strong>, and refined celebrations.
             Because lilies are a premium, short-season stem in Lahore, we prepare lily bouquets <strong>to order</strong> rather than
             holding old stock: message us on WhatsApp, we confirm today&apos;s availability and price, hand-tie your bouquet fresh,

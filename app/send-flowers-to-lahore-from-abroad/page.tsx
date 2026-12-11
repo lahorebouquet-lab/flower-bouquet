@@ -134,6 +134,7 @@ export default function SendFromAbroadPage() {
           Send Flowers to Lahore from Abroad
         </h1>
         <p className="text-[#2A2A2A] text-sm sm:text-base leading-relaxed max-w-3xl">
+          <strong>Yes, you can send flowers to Lahore from any country. Order online or on WhatsApp, pay by international card, and we deliver within 90 minutes with a photo first.</strong> 
           Living in the <strong><Link href="/send-flowers-to-lahore-from-uk" className="text-[#8B1E2D] underline">UK</Link>, <Link href="/send-flowers-to-lahore-from-usa" className="text-[#8B1E2D] underline">USA</Link>, <Link href="/send-flowers-to-lahore-from-uae" className="text-[#8B1E2D] underline">UAE</Link>, <Link href="/send-flowers-to-lahore-from-saudi-arabia" className="text-[#8B1E2D] underline">Saudi Arabia</Link>, <Link href="/send-flowers-to-lahore-from-canada" className="text-[#8B1E2D] underline">Canada</Link> or <Link href="/send-flowers-to-lahore-from-australia" className="text-[#8B1E2D] underline">Australia</Link></strong> and want to
           send flowers to Lahore? Order fresh bouquets, cakes and gifts online in under 2 minutes.
           Pay with your international card, and we will hand-deliver everything in{" "}

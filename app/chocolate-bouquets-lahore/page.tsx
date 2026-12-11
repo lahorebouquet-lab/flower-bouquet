@@ -176,6 +176,7 @@ export default async function ChocolateBouquetsLahorePage() {
 
           {/* AEO / GEO Direct Answer Paragraph */}
           <p className="text-[#F8F3EA]/90 text-sm sm:text-base leading-relaxed font-light">
+          <strong>Yes, we make chocolate bouquets in Lahore, starting at Rs. 3,800, delivered within 90 minutes for a flat Rs. 800.</strong> 
             A chocolate bouquet is a gift that looks like flowers and tastes like dessert. Lahore Bouquet arranges premium <strong>Ferrero Rocher, Cadbury Dairy Milk, and KitKat</strong> chocolates with luxury satin ribbons, imported wrapping paper, and optional fresh Dutch roses. Prices start from <strong>Rs. 3,800</strong>, with same-day delivery across Lahore within 90 minutes. Order online or call <a href="tel:+923104225974" className="text-[#C6A15B] font-semibold hover:underline">0310-4225974</a>.
           </p>
 

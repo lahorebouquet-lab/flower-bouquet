@@ -92,6 +92,7 @@ export default async function CongratulationsPage() {
           </h1>
 
           <p className="text-[#F8F3EA]/85 text-xs sm:text-sm leading-relaxed font-light">
+          <strong>To congratulate someone in Lahore, sunflowers or mixed roses from Rs. 1,239 are a happy choice, delivered within 90 minutes.</strong> 
             New job? Exam results? First salary? Say well done with flowers. Sunflowers are the happy choice, mixed roses look festive, and a money bouquet is a favourite for graduates.
           </p>
 

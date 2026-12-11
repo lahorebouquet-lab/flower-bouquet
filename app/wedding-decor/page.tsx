@@ -144,6 +144,7 @@ export default async function WeddingDecorPage() {
           </h1>
 
           <p className="text-[#F8F3EA]/90 text-xs sm:text-sm leading-relaxed font-light">
+          <strong>Yes, we do wedding room and car decoration in Lahore, from Rs. 6,500. Book a few days ahead in wedding season.</strong> 
             Make your wedding unforgettable with fresh bridal room decoration, traditional masehri designs, and elegant wedding car decoration. Lahore Bouquet provides complete on-site floral styling across Lahore—including DHA, Gulberg, Bahria Town, and Model Town—using fragrant red roses, motia, and imported orchids. Prices start from <strong>Rs. 6,500</strong> for car decoration and <strong>Rs. 12,000</strong> for bridal room canopies.
           </p>
 

@@ -97,6 +97,7 @@ export default async function LoveAndRomancePage() {
           </h1>
 
           <p className="text-[#F8F3EA]/85 text-xs sm:text-sm leading-relaxed font-light">
+          <strong>For romantic flowers in Lahore, red roses say it best. We deliver within 90 minutes, or at midnight between 11:30 PM and 12:15 AM.</strong> 
             Whether it's a first "I like you" or a proposal, we help you get the tone right. A single rose is sweet and low pressure. A 50-rose bouquet is a bold move. We'll help you pick.
           </p>
 

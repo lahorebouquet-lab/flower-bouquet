@@ -149,6 +149,7 @@ export default function BirthdayDecorationLahorePage() {
           Birthday Decoration in Lahore
         </h1>
         <p className="text-sm sm:text-base leading-relaxed max-w-3xl">
+          <strong>Yes, we decorate homes, offices and venues for birthdays anywhere in Lahore, with packages from Rs. 4,999. Book on WhatsApp 1 to 2 weeks ahead for weekends.</strong> 
           Turn any home into a celebration with our <strong>birthday decoration service in Lahore</strong>.
           From <strong>helium balloon bunches</strong> and balloon garland backdrops to fresh-flower
           styling and LED-lit surprise setups, our team decorates your space in 1–2 hours while you

@@ -85,6 +85,7 @@ export default function AboutPage() {
         </h1>
 
         <p className="text-[#2A2A2A] text-xs sm:text-sm lg:text-base leading-relaxed max-w-3xl">
+          <strong>Lahore Bouquet is a delivery-only florist in Lahore, founded by Nadeem Pasha, delivering within 90 minutes from 9 AM to 1 AM.</strong> 
           As a florist in Lahore, we serve the whole city from our workshop. Our florists tie every
           bouquet by hand, send you a photo before it leaves, and deliver it across Lahore so it
           arrives looking pristine.

@@ -96,6 +96,7 @@ export default async function GetWellAndSorryPage() {
           </h1>
 
           <p className="text-[#F8F3EA]/85 text-xs sm:text-sm leading-relaxed font-light">
+          <strong>For get-well or sorry flowers in Lahore, a small white or yellow bouquet is a gentle choice. We deliver to homes and hospitals within 90 minutes.</strong> 
             Some messages are hard to say out loud. Flowers help. For a hospital visit, we suggest a small, light-scented bouquet in white or yellow. For an apology, white roses with a handwritten note usually say it best.
           </p>
 

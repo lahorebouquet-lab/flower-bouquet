@@ -157,6 +157,7 @@ export default function FlowersForWifeInLahorePage() {
             Flowers for Wife in Lahore – Romantic Roses, Same-Day
           </h1>
           <p className="text-sm sm:text-base text-[#2A2A2A] leading-relaxed">
+          <strong>To send flowers to your wife in Lahore, pick a bouquet from Rs. 1,239 and we deliver it within 90 minutes, or at midnight between 11:30 PM and 12:15 AM.</strong> 
             <strong>Nothing says it quite like red roses.</strong> Lahore Bouquet delivers romantic, hand-tied bouquets to wives across Lahore — DHA, Gulberg, Bahria Town, Model Town, Johar Town and more. Classic red roses, soft pink roses and chocolate bouquets from <strong>Rs. 1,239</strong>, delivered <strong>same-day within 90 minutes</strong>. Order on WhatsApp at <strong>0310-4225974</strong> and see a real photo of the actual bouquet before it is dispatched.
           </p>
           <div className="flex flex-wrap justify-center gap-3 pt-2">

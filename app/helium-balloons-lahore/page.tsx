@@ -155,6 +155,7 @@ export default async function HeliumBalloonsLahorePage() {
         </h1>
 
         <p className="text-[#2A2A2A] text-xs sm:text-sm leading-relaxed max-w-3xl">
+          <strong>Yes, we deliver helium balloons in Lahore, from Rs. 199 a balloon, inflated fresh and delivered within 90 minutes or at the time you choose.</strong> 
           Searching for a <strong>balloon shop near you in Lahore</strong>? Lahore Bouquet delivers fresh-inflated <strong>helium balloons</strong> — latex, metallic numbers & letters, confetti and chrome balloons — to your doorstep across DHA, Gulberg, Model Town, Johar Town, Bahria Town, Cantt, Wapda Town and Askari. We inflate just before dispatch so your balloons arrive floating high, and our decoration team also creates full birthday setups: garlands, arches, backdrops and themed décor at homes and venues.
         </p>
 

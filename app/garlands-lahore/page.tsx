@@ -124,6 +124,7 @@ export default function GarlandsLahorePage() {
         </h1>
 
         <p className="text-[#2A2A2A] text-xs sm:text-sm leading-relaxed max-w-3xl">
+          <strong>Yes, we make fresh flower garlands (haar) in Lahore every morning, from Rs. 799. For weddings, order a day ahead so we can string enough.</strong> 
           No Pakistani wedding is complete without fresh <strong>phoolon ke haar</strong>. Lahore Bouquet hand-strings <strong>flower garlands in Lahore</strong> every morning — marigold (genda), red rose and fragrant jasmine (motia) haar for baraat welcomes, nikkah couple exchange, mehndi stages and VIP receptions. We deliver single garlands and bulk wedding orders across DHA, Gulberg, Model Town, Johar Town, Bahria Town, Cantt, Wapda Town and Askari, misted and packed so they arrive fresh for your ceremony and photos.
         </p>
 

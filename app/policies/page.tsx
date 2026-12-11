@@ -63,6 +63,7 @@ export default function PoliciesPage() {
         </h1>
 
         <p className="text-[#2A2A2A] text-xs sm:text-sm leading-relaxed max-w-2xl">
+          <strong>In short: delivery is a flat Rs. 800 within 90 minutes, we send a photo before dispatch, and we replace or refund if an order arrives damaged.</strong> 
           We believe in honest, straightforward terms. Here is exactly how we handle deliveries, substitutions, refunds, and cancellations at Lahore Bouquet.
         </p>
       </section>

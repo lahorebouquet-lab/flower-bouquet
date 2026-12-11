@@ -96,6 +96,7 @@ export default async function EidGiftsPage() {
         </h1>
 
         <p className="text-[#2A2A2A] text-xs sm:text-sm leading-relaxed max-w-3xl">
+          <strong>Yes, we deliver Eid flowers and gifts across Lahore from Rs. 1,239, and you can order from abroad. Book a few days early for Chand Raat and Eid day.</strong> 
           Celebrate Eid ul Fitr and Eid ul Adha with loved ones across Lahore, even if you are ordering from the UK, USA, Canada, or UAE. We deliver fresh premium rose bouquets, festive money bouquets with crisp Eidi banknotes, premium mithai, and luxury chocolates across all Lahore areas on Chaand Raat and Eid morning.
         </p>
 
