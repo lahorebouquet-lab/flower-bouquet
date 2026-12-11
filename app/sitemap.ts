@@ -83,6 +83,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/delivery-areas/thokar-niaz-baig", file: "app/delivery-areas/thokar-niaz-baig/page.tsx" },
     { path: "/delivery-areas/iqbal-town", file: "app/delivery-areas/iqbal-town/page.tsx" },
     { path: "/delivery-areas/faisal-town", file: "app/delivery-areas/faisal-town/page.tsx" },
+    { path: "/delivery-areas/shadman", file: "app/delivery-areas/shadman/page.tsx" },
     { path: "/blog", file: "app/blog/page.tsx" },
     { path: "/blog/flower-prices-lahore-2026", file: "app/blog/flower-prices-lahore-2026/page.tsx" },
     { path: "/blog/midnight-flower-cake-delivery-lahore", file: "app/blog/midnight-flower-cake-delivery-lahore/page.tsx" },

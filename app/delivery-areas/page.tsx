@@ -51,6 +51,7 @@ export const LAHORE_ZONES = [
   { name: "Thokar Niaz Baig", time: "2 to 3 hours", slug: "/delivery-areas/thokar-niaz-baig", highlight: "Interchange, M-2 Motorway Link" },
   { name: "Iqbal Town", time: "2 to 3 hours", slug: "/delivery-areas/iqbal-town", highlight: "Moon Market, Allama Iqbal Town Blocks" },
   { name: "Faisal Town", time: "2 to 3 hours", slug: "/delivery-areas/faisal-town", highlight: "Residential Blocks, near Johar Town" },
+  { name: "Shadman", time: "2 to 5 hours", slug: "/delivery-areas/shadman", highlight: "Shadman Market, Jail Road, Services Hospital" },
 ];
 
 export default function DeliveryAreasPage() {
