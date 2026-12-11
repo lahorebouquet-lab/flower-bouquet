@@ -63,7 +63,7 @@ export default async function HomePage() {
     estimatedCost: {
       "@type": "MonetaryAmount",
       currency: "PKR",
-      value: "349",
+      value: "1239",
     },
     step: [
       {

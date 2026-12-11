@@ -94,7 +94,7 @@ export default async function WapdaTownDeliveryPage() {
           "@type": "Answer",
           text: "Yes — in Wapda Town we often send a rose bouquet with a cake as one complete birthday surprise, delivered by a single rider. When you order on WhatsApp, tell us the cake flavour and the flower colours and we will send a photo to confirm.",
         },
-      },,
+      },
       {
         "@type": "Question",
         name: "How much does a flower bouquet cost in Wapda Town?",

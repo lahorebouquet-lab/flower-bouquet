@@ -99,7 +99,7 @@ const thokarNiazBaigFaqSchema = {
         "@type": "Answer",
         text: "0310-4225974 par likhein — masalan 'Thokar Niaz Baig ke paas anniversary ke liye 50 surkh gulab ka guldasta chahiye, raat 8 baje tak.' Hum apko WhatsApp par phoolon ki photo bhej kar confirm karenge, phir rider rawana hoga. JazzCash, EasyPaisa, bank transfer aur international cards sab chalte hain.",
       },
-    },,
+    },
     {
       "@type": "Question",
       name: "How much does a flower bouquet cost in Thokar Niaz Baig?",

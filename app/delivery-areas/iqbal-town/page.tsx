@@ -99,7 +99,7 @@ const iqbalTownFaqSchema = {
         "@type": "Answer",
         text: "0310-4225974 par likhein — masalan 'Iqbal Town Karim Block me birthday ke liye imported gulab ka guldasta aur cake chahiye, shaam 5 baje tak.' Hum apko WhatsApp par phoolon ki photo bhej kar confirm karenge, phir rider rawana hoga. JazzCash, EasyPaisa, bank transfer aur international cards sab chalte hain.",
       },
-    },,
+    },
     {
       "@type": "Question",
       name: "How much does a flower bouquet cost in Iqbal Town?",

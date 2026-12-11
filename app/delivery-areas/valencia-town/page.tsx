@@ -99,7 +99,7 @@ const valenciaTownFaqSchema = {
         "@type": "Answer",
         text: "0310-4225974 par likhein — masalan 'Valencia Town block C me birthday ke liye gulabi gulab ka guldasta aur teddy bear chahiye, shaam 6 baje tak.' Hum apko WhatsApp par phoolon ki photo bhej kar confirm karenge, phir rider rawana hoga. JazzCash, EasyPaisa, bank transfer aur international cards sab chalte hain.",
       },
-    },,
+    },
     {
       "@type": "Question",
       name: "How much does a flower bouquet cost in Valencia Town?",

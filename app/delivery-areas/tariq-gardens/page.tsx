@@ -99,7 +99,7 @@ const tariqGardensFaqSchema = {
         "@type": "Answer",
         text: "0310-4225974 par likhein — masalan 'Tariq Gardens me birthday ke liye lal gulab ka bouquet chahiye, shaam 6 baje tak.' Hum WhatsApp par phoolon ki photo bhej kar confirm karenge, phir rider rawana hoga. JazzCash, EasyPaisa, bank transfer aur international cards sab chalte hain.",
       },
-    },,
+    },
     {
       "@type": "Question",
       name: "How much does a flower bouquet cost in Tariq Gardens?",

@@ -99,7 +99,7 @@ const alKabirTownFaqSchema = {
         "@type": "Answer",
         text: "0310-4225974 par likhein — masalan 'Al Kabir Town Phase 2 me birthday ke liye lal gulab ka bouquet chahiye, shaam 6 baje tak.' Hum WhatsApp par phoolon ki photo bhej kar confirm karenge, phir rider rawana hoga. JazzCash, EasyPaisa, bank transfer aur international cards sab chalte hain.",
       },
-    },,
+    },
     {
       "@type": "Question",
       name: "How much does a flower bouquet cost in Al Kabir Town?",

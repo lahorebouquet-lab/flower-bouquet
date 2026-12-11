@@ -102,7 +102,7 @@ export default async function AskariDeliveryPage() {
           "@type": "Answer",
           text: "Yes. We accept international cards and bank transfer, so family in the UK, USA, UAE or anywhere else can pay directly for a delivery to Askari. We also accept JazzCash and EasyPaisa locally. Every order gets a WhatsApp photo approval before dispatch.",
         },
-      },,
+      },
       {
         "@type": "Question",
         name: "How much does a flower bouquet cost in Askari?",
@@ -110,7 +110,7 @@ export default async function AskariDeliveryPage() {
           "@type": "Answer",
           text: "Hand-tied bouquets start at Rs. 1,239–1,900, medium rose bouquets at Rs. 2,600–3,800, and large signature roses at Rs. 7,499+. All prices are confirmed on WhatsApp before dispatch.",
         },
-      },,
+      },
       {
         "@type": "Question",
         name: "How do I pay for flower delivery in Askari?",

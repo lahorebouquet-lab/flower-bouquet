@@ -102,7 +102,7 @@ export default async function ModelTownDeliveryPage() {
           "@type": "Answer",
           text: "Yes. Hameed Latif Hospital in Garden Town is on our daily route. Share the patient's name and ward or room number and our rider will deliver to the reception or visitor desk the same day.",
         },
-      },,
+      },
       {
         "@type": "Question",
         name: "How much does a flower bouquet cost in Model Town?",

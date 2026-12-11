@@ -98,7 +98,7 @@ const dhaFaqSchema = {
         "@type": "Answer",
         text: "Message 0310-4225974 on WhatsApp — for example, 'I need a 50 red rose bouquet with a cake for an anniversary in DHA Phase 6, by 7 PM.' We will send you a photo of the flowers on WhatsApp to confirm, then the rider leaves. JazzCash, EasyPaisa, bank transfer and international cards are all accepted.",
       },
-    },,
+    },
     {
       "@type": "Question",
       name: "How much does a flower bouquet cost in DHA?",
