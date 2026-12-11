@@ -349,7 +349,7 @@ export default async function DHADeliveryPage() {
           <h2 className="font-playfair text-xl font-bold">Birthday decoration near DHA</h2>
         </div>
         <p className="text-xs text-[#2A2A2A] leading-relaxed">
-          Planning a birthday at home near DHA? We set up balloon arches and fresh flower centerpieces for birthday parties — see <Link href="/birthday-decoration-dha-lahore" className="text-[#8B1E2D] underline font-semibold">birthday decoration in DHA</Link> or the main <Link href="/birthday-decoration-lahore" className="text-[#8B1E2D] underline font-semibold">birthday decoration in Lahore</Link> page.
+          Planning a birthday at home near DHA? We set up balloon arches and fresh flower centerpieces for birthday parties — see <Link href="/birthday-decoration-dha-lahore" className="text-[#8B1E2D] underline font-semibold">birthday decoration in DHA</Link> or the main <Link href="/birthday-decoration-lahore" className="text-[#8B1E2D] underline font-semibold">birthday decoration in Lahore</Link> page. For a mehndi, nikkah or walima at home, see <Link href="/wedding-decoration-dha-lahore" className="text-[#8B1E2D] underline font-semibold">wedding decoration in DHA</Link>.
         </p>
       </section>
     </main>

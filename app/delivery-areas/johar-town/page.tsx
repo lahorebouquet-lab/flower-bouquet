@@ -314,6 +314,9 @@ export default async function JoharTownDeliveryPage() {
             <p className="text-xs text-[#2A2A2A]">Rs. 800 • 90 minutes. Phases 1–9, Defence Raya and Sector Y.</p>
           </Link>
         </div>
+        <p className="text-xs text-[#2A2A2A] leading-relaxed">
+          Planning an event at home in Johar Town? See <Link href="/birthday-decoration-johar-town-lahore" className="text-[#8B1E2D] underline font-semibold">birthday decoration in Johar Town</Link> for balloons and flower centerpieces, or <Link href="/wedding-decoration-johar-town-lahore" className="text-[#8B1E2D] underline font-semibold">wedding decoration in Johar Town</Link> for a mehndi, nikkah or walima.
+        </p>
       </section>
     </main>
   );

@@ -285,6 +285,10 @@ export default async function WeddingDecorPage() {
           { href: "/blog/wedding-decoration-cost-lahore-2026", label: "Wedding decoration cost" },
           { href: "/flower-jewellery-lahore", label: "Floral jewellery" },
           { href: "/garlands-lahore", label: "Garlands" },
+          { href: "/wedding-decoration-dha-lahore", label: "Wedding decoration in DHA" },
+          { href: "/wedding-decoration-gulberg-lahore", label: "Wedding decoration in Gulberg" },
+          { href: "/wedding-decoration-bahria-town-lahore", label: "Wedding decoration in Bahria Town" },
+          { href: "/wedding-decoration-johar-town-lahore", label: "Wedding decoration in Johar Town" },
         ]}
       />
     </main>
