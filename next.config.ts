@@ -254,7 +254,7 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/islamabad/birthday-flowers",
-        destination: "/occasions/birthday",
+        destination: "/birthday-surprises",
         permanent: true,
       },
       {
@@ -310,6 +310,30 @@ const nextConfig: NextConfig = {
       {
         source: "/blog/send-flowers-to-lahore-from-abroad",
         destination: "/send-flowers-to-lahore-from-abroad",
+        permanent: true,
+      },
+      {
+        // Merged into /prices (same 2026 price-list keyword)
+        source: "/blog/flower-prices-lahore-2026",
+        destination: "/prices",
+        permanent: true,
+      },
+      {
+        // Merged into the midnight delivery page (same keyword)
+        source: "/blog/midnight-flower-cake-delivery-lahore",
+        destination: "/midnight-flower-delivery-lahore",
+        permanent: true,
+      },
+      {
+        // Same topic as the CMS post /blog/birthday-flower-delivery-lahore
+        source: "/blog/birthday-flower-delivery-lahore-2026",
+        destination: "/blog/birthday-flower-delivery-lahore",
+        permanent: true,
+      },
+      {
+        // Old Shopify collection URL; the page only duplicated /gifts-and-cakes
+        source: "/collections/cakes-chocolates-in-lahore",
+        destination: "/gifts-and-cakes",
         permanent: true,
       },
       {

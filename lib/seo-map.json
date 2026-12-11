@@ -56,8 +56,8 @@
     "description": "Flowers for your mother in Lahore: pink roses, lilies and mixed bouquets from Rs. 1,239. Same-day delivery in 2–5 hours, photo before dispatch."
   },
   "/flowers-for-wife-in-lahore": {
-    "title": "Flowers for Wife in Lahore | Romantic Roses, Same-Day",
-    "description": "Romantic flowers for your wife in Lahore: red roses and chocolate bouquets from Rs. 1,239. Same-day delivery, midnight slot, photo before dispatch."
+    "title": "Flowers for Wife in Lahore | Same-Day Delivery",
+    "description": "Flowers for your wife in Lahore for her birthday, your anniversary or just because, from Rs. 1,239. Same-day or midnight delivery, photo before dispatch."
   },
   "/flowers-for-husband-in-lahore": {
     "title": "Flowers for Husband in Lahore | Same-Day Delivery",
@@ -72,7 +72,7 @@
     "description": "Bouquets under Rs. 2,000 in Lahore: roses, sunflowers and mixed bouquets from Rs. 1,239. Same-day delivery in 2–5 hours, photo before dispatch."
   },
   "/bestsellers": {
-    "title": "Best-Selling Flowers in Lahore | Most Ordered Bouquets",
+    "title": "Bestsellers | Most Ordered Flowers & Gifts in Lahore",
     "description": "The bouquets, cakes and gift boxes Lahore orders most this month. Customer favourites in every budget, delivered the same day across Lahore."
   },
   "/roses": {
@@ -129,7 +129,7 @@
   },
   "/prices": {
     "title": "Flower Bouquet Price in Lahore | 2026 Price List",
-    "description": "Flower bouquet prices in Lahore for 2026: hand-tied from Rs. 1,239, medium rose Rs. 2,600 to 3,800, large Rs. 7,499. See every size and what changes the price."
+    "description": "Flower bouquet prices in Lahore for 2026: hand-tied from Rs. 1,239, medium rose Rs. 2,600 to 3,800, large Rs. 7,499, and what changes the price."
   },
   "/birthday-surprises": {
     "title": "Birthday Surprise Delivery in Lahore | Flowers & Cakes",
@@ -140,7 +140,7 @@
     "description": "Anniversary flowers, cakes and gift boxes delivered in Lahore, including midnight delivery. Red roses for any year together, from Rs. 1,239."
   },
   "/occasions/love-and-romance": {
-    "title": "Romantic Flowers in Lahore | Red Roses & Love Gifts",
+    "title": "Romantic Flowers in Lahore | Love Gifts for Him & Her",
     "description": "Romantic bouquets, heart-shaped arrangements and love gift boxes in Lahore. Surprise someone today or at midnight, with a photo before delivery."
   },
   "/occasions/barat-and-walima": {
@@ -251,14 +251,6 @@
     "title": "Flower & Gifting Guides for Lahore | Lahore Bouquet Blog",
     "description": "Guides on flower prices, rose meanings, nikkah flowers, gajray and sending gifts to Lahore from abroad, written by our Lahore florists."
   },
-  "/blog/flower-prices-lahore-2026": {
-    "title": "Flower Prices in Lahore 2026: What Bouquets Cost",
-    "description": "What flowers cost in Lahore in 2026: roses, mixed bouquets, money bouquets and wedding décor, with a price table and what changes the price."
-  },
-  "/blog/midnight-flower-cake-delivery-lahore": {
-    "title": "Midnight Flower & Cake Delivery in Lahore: How It Works",
-    "description": "How midnight flower and cake delivery works in Lahore: booking time, which areas, cost and tips for a perfect 12 AM birthday surprise."
-  },
   "/blog/best-flowers-birthday-anniversary-get-well-pakistan": {
     "title": "Best Flowers for Birthday, Anniversary & Get Well",
     "description": "Which flowers to send for a birthday, anniversary or get well wish in Pakistan, what each one means and the colours to avoid."
@@ -296,7 +288,7 @@
     "description": "Fresh flower garlands in Lahore: rose and motia haar for grooms, guests and welcome. Made on the day and delivered to home or venue."
   },
   "/gajray-lahore": {
-    "title": "Fresh Gajray in Lahore | Prices & Same-Day Delivery",
+    "title": "Fresh Gajray in Lahore | Motia & Rose Gajra Delivery",
     "description": "Fresh motia and red rose gajray in Lahore for mehndi, nikkah and Eid, from Rs. 370. Bridal wrist cuffs and gajra sets, same-day delivery."
   },
   "/flower-jewellery-lahore": {
@@ -397,7 +389,7 @@
   },
   "/midnight-flower-delivery-lahore": {
     "title": "Midnight Flower Delivery in Lahore | 12 AM Surprise",
-    "description": "Midnight flower and cake delivery in Lahore for birthdays and anniversaries. Book by evening, we deliver at 12 AM sharp, with a photo after."
+    "description": "Midnight flower and cake delivery in Lahore for birthdays and anniversaries. Book by 8 PM and our rider arrives between 11:30 PM and 12:15 AM."
   },
   "/umrah-hajj-mubarak-flowers-lahore": {
     "title": "Hajj & Umrah Mubarak Flowers in Lahore",
@@ -1055,12 +1047,32 @@
     "title": "Chocolate Love Cake | Birthday Cake, Lahore | Lahore Bouquet",
     "description": "Chocolate Love Cake for a birthday in Lahore, baked to order with your message and delivered the same day. Add a bouquet or balloons."
   },
-  "/blog/birthday-flower-delivery-lahore-2026": {
-    "title": "Birthday Flowers in Lahore 2026: Prices & Ideas",
-    "description": "What birthday flowers, cakes and balloons cost in Lahore in 2026, which to choose for her, him or a parent, and how midnight delivery works."
-  },
   "/flower-questions": {
     "title": "Flower Questions Answered | Care, Meanings & Gifting",
     "description": "Answers to common flower questions: how long roses last, how to keep a bouquet fresh, what each flower means and what to send for every occasion in Lahore."
+  },
+  "/order-flowers-lahore": {
+    "title": "Order Flowers Online in Lahore | Lahore Bouquet",
+    "description": "Order flowers online in Lahore in a few minutes: pick a bouquet, choose a delivery slot and pay by bank transfer, JazzCash, EasyPaisa or card."
+  },
+  "/bouquets-under-3000": {
+    "title": "Bouquets Under Rs. 3,000 in Lahore | Same-Day",
+    "description": "Bouquets between Rs. 2,000 and Rs. 3,000 in Lahore: larger rose, sunflower and mixed bouquets, delivered the same day with a photo before dispatch."
+  },
+  "/faq": {
+    "title": "Flower Delivery FAQ | Ordering Flowers in Lahore",
+    "description": "Answers about ordering flowers in Lahore from Lahore Bouquet: delivery times and charges, payment, midnight slots, photos and orders from abroad."
+  },
+  "/occasions/new-baby": {
+    "title": "New Baby Flowers in Lahore | Welcome the Newborn",
+    "description": "Send flowers for a new baby in Lahore: soft-coloured bouquets and gifts for the parents, delivered to home or hospital with a photo before dispatch."
+  },
+  "/occasions/thank-you": {
+    "title": "Thank You Flowers in Lahore | Bouquets & Gifts",
+    "description": "Say thank you with flowers in Lahore: hand-tied bouquets for a teacher, colleague, host or friend, delivered with your message and a photo before dispatch."
+  },
+  "/payment-methods": {
+    "title": "Payment Methods | Bank Transfer, JazzCash, EasyPaisa",
+    "description": "How to pay Lahore Bouquet: bank transfer, JazzCash, EasyPaisa and international cards. Cash on Delivery is not available. Order confirmed once paid."
   }
 }

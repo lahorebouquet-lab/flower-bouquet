@@ -9,9 +9,9 @@ export const viewport: Viewport = {
   themeColor: "#8E2438",
 };
 
-const PAGE_TITLE = "Flower Delivery in Lahore | Lahore Bouquet";
+const PAGE_TITLE = "Order Flowers Online in Lahore | Lahore Bouquet";
 const PAGE_DESCRIPTION =
-  "Order flower bouquets in Lahore from Lahore Bouquet. Shop roses, birthday and anniversary flowers with same-day delivery in listed Lahore areas.";
+  "Order flowers online in Lahore in a few minutes: pick a bouquet, choose a delivery slot and pay by bank transfer, JazzCash, EasyPaisa or card.";
 const PAGE_URL = `${SITE_URL}/order-flowers-lahore`;
 const HERO_IMAGE_URL =
   "https://cdn.sanity.io/images/hgqfqfmw/production/3adcea6f2309a235f104143cd6f5b5eafbc17658-4030x4076.webp?w=1200&q=80&auto=format";
