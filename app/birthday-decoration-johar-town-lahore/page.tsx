@@ -20,7 +20,7 @@ export const metadata: Metadata = withSeo("/birthday-decoration-johar-town-lahor
 
 const FAQS = [
   { q: "What is the price of birthday decoration in Johar Town Lahore?", a: "Prices depend on the venue size and flower selection. Message us on WhatsApp (0310-4225974) with your event date and venue in Johar Town Lahore for a free instant quote." },
-  { q: "How early should I book birthday decoration in Johar Town Lahore?", a: "We recommend booking 1–2 weeks in advance for Johar Town Lahore, especially during wedding season (Nov–Feb). Last-minute bookings are sometimes possible — ask on WhatsApp." },
+  { q: "How far ahead should I book?", a: "Book 1 to 2 weeks ahead, especially during wedding season (Nov–Feb). Last-minute bookings are sometimes possible — ask on WhatsApp." },
   { q: "Do you provide fresh flowers for the decoration?", a: "Yes — 100% fresh flowers, arranged on the day of your event. We send setup photos on WhatsApp for your approval." },
   { q: "Which venues in Johar Town Lahore have you decorated?", a: "We decorate homes, farmhouses, marquees, hotels and event halls across Johar Town Lahore. Share your venue name on WhatsApp and we'll plan the setup." },
   { q: "Can I customize the colour theme?", a: "Absolutely. Share your outfit or theme colours on WhatsApp (0310-4225974) and our team matches the flowers and drapes to your theme." }
@@ -46,10 +46,10 @@ export default function Page() {
         </span>
         <h1 className="font-playfair text-3xl sm:text-4xl lg:text-5xl font-bold text-[#0B0B0B] leading-tight">Birthday Decoration in Johar Town Lahore</h1>
         <p className="text-[#2A2A2A] text-xs sm:text-sm leading-relaxed max-w-3xl">
-          Planning birthday decoration in <strong>Johar Town Lahore</strong>? Lahore Bouquet creates elegant stage backdrops, fresh floral arches and entrance florals for Johar Town wedding venues, farmhouses and marquees. Every setup uses <strong>100% fresh flowers</strong>, arranged on the day of your event — and we send you setup photos on WhatsApp for approval.
+          Yes, we do birthday decoration at homes and venues in <strong>Johar Town Lahore</strong>. Our team creates elegant stage backdrops, fresh floral arches and entrance florals for Johar Town wedding venues, farmhouses and marquees. Every setup uses <strong>100% fresh flowers</strong>, arranged on the day of your event — and we send you setup photos on WhatsApp for approval.
         </p>
         <p className="text-[#2A2A2A] text-xs sm:text-sm leading-relaxed max-w-3xl">
-          From intimate home functions to grand marquee events, our decoration team handles everything: fresh floral arrangements, balloon garlands, backdrop draping and table centerpieces. We serve homes, farmhouses, hotels and event venues across Johar Town Lahore, with free quotes and flexible slots — even during peak wedding season.
+          We set up birthdays across Johar Town Phases 1 and 2, around Emporium Mall and G1 Market, and in nearby Faisal Town. Send your block, for example J or R, and a landmark so the team finds the house without calling around.
         </p>
         <div className="flex flex-wrap gap-4 pt-2 text-xs text-[#2A2A2A]">
           <span className="flex items-center gap-1.5"><Sparkles className="w-4 h-4 text-[#8B1E2D]" /> 100% fresh flowers</span>
@@ -67,7 +67,7 @@ export default function Page() {
           <li><strong>Entrance decor</strong> — welcoming floral arches and signage styling.</li>
         </ul>
         <p className="text-xs sm:text-sm text-[#2A2A2A] leading-relaxed">
-          Also see our <Link href="/wedding-room-decoration-lahore" className="text-[#8B1E2D] underline">wedding room decoration</Link>, <Link href="/wedding-car-decoration-lahore" className="text-[#8B1E2D] underline">wedding car decoration</Link> and <Link href="/gajray-lahore" className="text-[#8B1E2D] underline">fresh gajray</Link> services.
+          Also see our <Link href="/birthday-decoration-lahore" className="text-[#8B1E2D] underline">birthday decoration across Lahore</Link>, <Link href="/helium-balloons-lahore" className="text-[#8B1E2D] underline">helium balloons</Link> and <Link href="/custom-cakes-lahore" className="text-[#8B1E2D] underline">custom cakes</Link>.
         </p>
       </section>
       <section className="p-6 sm:p-8 rounded-2xl bg-[#0B0B0B] border border-[rgba(198,161,91,0.25)] shadow-sm space-y-4">
@@ -94,7 +94,7 @@ export default function Page() {
         </div>
       </section>
       <section className="text-xs text-[#777777]">
-        <p>Related: <Link href="/delivery-areas/johar-town" className="text-[#8B1E2D] underline">flower delivery Johar Town Lahore</Link> • <Link href="/wedding-decor" className="text-[#8B1E2D] underline">wedding decor</Link> • <Link href="/prices" className="text-[#8B1E2D] underline">price list</Link></p>
+        <p>Related: <Link href="/delivery-areas/johar-town" className="text-[#8B1E2D] underline">flower delivery Johar Town Lahore</Link> • <Link href="/birthday-surprises" className="text-[#8B1E2D] underline">birthday surprises</Link> • <Link href="/prices" className="text-[#8B1E2D] underline">price list</Link></p>
       </section>
     </main>
   );

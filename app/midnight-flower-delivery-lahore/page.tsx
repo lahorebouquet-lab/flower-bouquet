@@ -43,7 +43,7 @@ const FAQS = [
   },
   {
     q: "Which areas of Lahore do you cover for midnight delivery?",
-    a: "We deliver midnight surprises across all major Lahore areas including DHA, Gulberg, Bahria Town, Model Town, Johar Town, Cantt, Wapda Town and Lake City. Share the address on WhatsApp and we will confirm instantly.",
+    a: "We deliver midnight surprises across our listed Lahore areas, including DHA, Gulberg, Bahria Town, Model Town, Johar Town, Cantt, Wapda Town and Lake City. Share the address on WhatsApp and we will confirm instantly.",
   },
   {
     q: "Can I add a cake and message card to my midnight order?",
@@ -58,18 +58,6 @@ const FAQS = [
     a: "Share the recipient's phone number when you order. Our rider calls a few minutes before arriving to coordinate. If plans change, message us on WhatsApp and we will reschedule the surprise.",
   },
   {
-    q: "What is midnight flower delivery in Lahore?",
-    a: "Midnight flower delivery in Lahore is our special surprise service — we bring fresh bouquets, cakes and gifts to your loved one's doorstep right at 12 AM. It's the perfect way to be the very first to wish them on their birthday or anniversary.",
-  },
-  {
-    q: "Can I trust midnight flower delivery in Lahore to arrive on time?",
-    a: "Absolutely — that's the whole point! Our rider plans the route in advance and calls a few minutes before arriving, so your midnight flower delivery in Lahore lands right around 12 AM. Just share the recipient's phone number when you order and we'll coordinate everything.",
-  },
-  {
-    q: "What can I include in my midnight flower delivery in Lahore order?",
-    a: "Every midnight flower delivery in Lahore can include fresh flowers, a cake, chocolates, and a complimentary handwritten message card. Tell us your message on WhatsApp and we will handwrite it beautifully.",
-  },
-  {
     q: "How much does midnight flower delivery cost in Lahore?",
     a: "Midnight delivery is Rs. 800 in listed Lahore areas. Hand-tied bouquets start at Rs. 1,239–1,900, medium rose bouquets at Rs. 2,600–3,800 — all prices are confirmed on WhatsApp before dispatch.",
   },
@@ -81,6 +69,24 @@ const FAQS = [
     q: "Can I book a midnight surprise from the UK, USA or UAE?",
     a: "Yes — order online in under 5 minutes and pay by international card. We deliver at midnight in Lahore with a WhatsApp photo before dispatch.",
   },
+];
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+    { "@type": "ListItem", position: 2, name: "Same-Day Delivery", item: `${SITE_URL}/flower-delivery-in-lahore` },
+    { "@type": "ListItem", position: 3, name: "Midnight Delivery", item: `${SITE_URL}/midnight-flower-delivery-lahore` },
+  ],
+};
+
+const RELATED = [
+  { href: "/birthday-surprises", label: "Birthday surprise combos", note: "Bouquet, cake and a midnight knock" },
+  { href: "/gifts-and-cakes", label: "Flowers with cake", note: "Add a cake to any bouquet" },
+  { href: "/occasions/anniversary", label: "Anniversary flowers", note: "Roses for the two of you" },
+  { href: "/roses/red-roses", label: "Red rose bouquets", note: "The classic midnight choice" },
+  { href: "/delivery-areas", label: "Delivery areas", note: "Check that we cover the address" },
 ];
 
 const faqSchema = {
@@ -100,6 +106,10 @@ export default function MidnightDeliveryPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
 
       {/* Hero */}
       <section className="bg-[#0B0B0B] text-white px-4 sm:px-6 py-14 sm:py-20">
@@ -112,9 +122,9 @@ export default function MidnightDeliveryPage() {
             Midnight Flower Delivery in Lahore
           </h1>
           <p className="text-[#BDBDBD] text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
-            Make birthdays, anniversaries and special nights unforgettable with midnight flower delivery in Lahore.
-            Fresh bouquets, cakes and gifts delivered right at <strong className="text-[#C6A15B]">12 AM</strong> —
-            anywhere in Lahore.
+            Yes, we deliver flowers at midnight in our listed Lahore areas. Book by 8 PM and our rider
+            arrives between <strong className="text-[#C6A15B]">11:30 PM and 12:15 AM</strong> with the
+            bouquet, any cake you add and your handwritten card.
           </p>
           <div className="flex flex-wrap justify-center gap-3 pt-2">
             <a
@@ -147,7 +157,7 @@ export default function MidnightDeliveryPage() {
             <h3 className="font-semibold text-[#0B0B0B]">1. Pick your slot</h3>
             <p className="text-xs leading-relaxed text-[#2A2A2A]">
               Choose the Midnight Surprise slot (11:30 PM – 12:15 AM) when ordering, or simply
-              tell us on WhatsApp. Book 4–6 hours ahead for the freshest preparation.
+              tell us on WhatsApp. Book before 8 PM on the day so we can prepare it fresh.
             </p>
           </div>
           <div className="p-6 rounded-2xl bg-white border border-[rgba(198,161,91,0.25)] shadow-sm space-y-2">
@@ -196,20 +206,39 @@ export default function MidnightDeliveryPage() {
       <section className="max-w-4xl mx-auto px-4 sm:px-6 pb-12">
         <div className="space-y-4 text-xs sm:text-sm text-[#2A2A2A] leading-relaxed">
           <h2 className="font-playfair text-2xl sm:text-3xl font-bold text-[#0B0B0B] text-center">
-            Why Choose Midnight Flower Delivery in Lahore
+            Why People Book the Midnight Slot
           </h2>
           <p>
-            There&apos;s something magical about a knock on the door at midnight. With midnight flower
-            delivery in Lahore, you get to be the first person to make them smile on their special day.
-            Our midnight flower delivery in Lahore service covers birthdays, anniversaries, New Year —
-            and those just-because moments that deserve something extraordinary.
+            Most midnight orders are for birthdays and anniversaries, when someone wants to be the
+            first to wish. The doorbell at 12 AM does what a morning delivery can&apos;t: it turns the
+            first minute of the day into the surprise.
           </p>
           <p>
-            Every midnight flower delivery in Lahore order is prepared fresh in the evening — never
-            pre-made. Our florists hand-tie your bouquet, we send you its real photo on WhatsApp for
-            approval, and then our rider heads out so everything arrives right around 12 AM. Book on
-            WhatsApp at +92 310 4225974 and let&apos;s plan your surprise together.
+            We make every midnight bouquet in the evening, not the day before. You get a real photo on
+            WhatsApp before the rider leaves, and the rider calls the recipient a few minutes before
+            arriving so nobody is left waiting at the gate. For Valentine&apos;s night, New Year&apos;s
+            Eve and Chand Raat, book two or three days early, because those slots fill first. Plan it
+            with us on WhatsApp at +92 310 4225974.
           </p>
+        </div>
+      </section>
+
+      {/* Related pages */}
+      <section className="max-w-6xl mx-auto px-4 sm:px-6 pb-4">
+        <h2 className="font-playfair text-2xl sm:text-3xl font-bold text-[#0B0B0B] text-center mb-6">
+          Popular Midnight Combos
+        </h2>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+          {RELATED.map((r) => (
+            <Link
+              key={r.href}
+              href={r.href}
+              className="block p-4 rounded-xl bg-white border border-[rgba(198,161,91,0.25)] hover:border-[#8B1E2D] transition-colors"
+            >
+              <span className="block text-sm font-semibold text-[#0B0B0B]">{r.label}</span>
+              <span className="block text-xs text-[#2A2A2A] mt-1">{r.note}</span>
+            </Link>
+          ))}
         </div>
       </section>
 

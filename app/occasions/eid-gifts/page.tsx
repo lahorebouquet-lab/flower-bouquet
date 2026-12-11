@@ -6,6 +6,7 @@ import ProductCard from "../../components/ProductCard";
 import { Moon, Truck, Camera, MessageCircle } from "lucide-react";
 import { SITE_URL } from "@/lib/business";
 import { withSeo } from "@/lib/seo";
+import { PageFaq, RelatedPages } from "../../components/PageFaq";
 
 export const metadata: Metadata = withSeo("/occasions/eid-gifts", {
   title: {
@@ -139,6 +140,24 @@ export default async function EidGiftsPage() {
         </div>
       </section>
 
+      <PageFaq
+        faqs={[
+          { q: "Do you deliver Eid flowers and gifts in Lahore?", a: "Yes. We deliver bouquets, chocolate bouquets, cakes and gift hampers in our listed Lahore areas, including on Chand Raat and the days of Eid, between 9 AM and 1 AM." },
+          { q: "When should I order for Eid?", a: "A few days early if you can. Eid depends on the moon sighting and slots fill up in the last days. On regular days, orders placed before 4 PM are delivered the same day." },
+          { q: "Can I send an Eid gift to my family in Lahore from abroad?", a: "Yes. Order online, pay by international card and give the recipient's address and phone number. We send you a photo of the gift on WhatsApp before dispatch." },
+          { q: "What does Eid delivery cost?", a: "Delivery is a flat Rs. 800 in our listed Lahore areas. Hand-tied bouquets start from Rs. 1,239." },
+          { q: "How can I pay?", a: "Bank transfer, JazzCash, EasyPaisa or an international debit or credit card. Cash on Delivery is not available, and the order is confirmed once payment is received." },
+        ]}
+      />
+      <RelatedPages
+        links={[
+          { href: "/blog/eid-flowers-gifts-lahore", label: "Eid gift guide" },
+          { href: "/chocolate-bouquets-lahore", label: "Chocolate bouquets" },
+          { href: "/gifts-and-cakes", label: "Flowers with cake" },
+          { href: "/gajray-lahore", label: "Chand Raat gajray" },
+          { href: "/send-flowers-to-lahore-from-abroad", label: "Send from abroad" },
+        ]}
+      />
     </main>
   );
 }

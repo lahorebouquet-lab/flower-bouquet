@@ -171,7 +171,7 @@ export default async function ScentsAndPerfumesPage() {
             <div className="flex items-start justify-between gap-4">
               <div>
                 <span className="text-[11px] font-bold text-[#8B1E2D] uppercase tracking-wider">{item.tag}</span>
-                <h3 className="font-playfair text-xl font-bold text-[#0B0B0B] mt-1">{item.name}</h3>
+                <h2 className="font-playfair text-xl font-bold text-[#0B0B0B] mt-1">{item.name}</h2>
               </div>
               <span className="text-base font-bold text-[#8B1E2D] whitespace-nowrap bg-[#8B1E2D]/10 px-3 py-1 rounded-xl border border-[#8B1E2D]/20">
                 Rs. {item.price.toLocaleString()} PKR

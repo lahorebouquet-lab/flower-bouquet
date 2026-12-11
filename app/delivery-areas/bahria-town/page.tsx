@@ -107,7 +107,7 @@ export default async function BahriaTownDeliveryPage() {
           "@type": "Answer",
           text: "Yes — we regularly deliver nikkah-stage flowers, bridal bouquets and décor arrangements to events around Bahria's Grand Mosque and commercial areas. Share the venue name, event time and a contact number on WhatsApp at 0310-4225974, and we will schedule the delivery around your function.",
         },
-      },,
+      },
       {
         "@type": "Question",
         name: "How much does a flower bouquet cost in Bahria Town?",

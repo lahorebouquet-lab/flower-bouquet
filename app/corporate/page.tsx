@@ -6,6 +6,7 @@ import ProductCard from "../../app/components/ProductCard";
 import { Briefcase, Building, Clock, ShieldCheck, MessageCircle, FileText, CalendarCheck, Sparkles } from "lucide-react";
 import { SITE_URL, whatsappLink } from "@/lib/business";
 import { withSeo } from "@/lib/seo";
+import { RelatedPages } from "../components/PageFaq";
 
 export const metadata: Metadata = withSeo("/corporate", {
   title: {
@@ -266,6 +267,14 @@ export default async function CorporatePage() {
           ))}
         </div>
       </section>
+      <RelatedPages
+        links={[
+          { href: "/occasions/thank-you", label: "Thank you flowers" },
+          { href: "/occasions/congratulations", label: "Congratulations flowers" },
+          { href: "/gifts-and-cakes", label: "Flowers with cake" },
+          { href: "/payment-methods", label: "Payment methods" },
+        ]}
+      />
     </main>
   );
 }

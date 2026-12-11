@@ -99,7 +99,7 @@ const emeSocietyFaqSchema = {
         "@type": "Answer",
         text: "0310-4225974 par likhein — masalan 'EME Society me anniversary ke liye 50 surkh gulab aur cake chahiye, shaam 7 baje tak.' Hum apko WhatsApp par phoolon ki photo bhej kar confirm karenge, phir rider rawana hoga. JazzCash, EasyPaisa, bank transfer aur international cards sab chalte hain.",
       },
-    },,
+    },
     {
       "@type": "Question",
       name: "How much does a flower bouquet cost in EME Society?",

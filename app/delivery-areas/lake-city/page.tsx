@@ -99,7 +99,7 @@ const lakeCityFaqSchema = {
         "@type": "Answer",
         text: "0310-4225974 par likhein — masalan 'Lake City golf villas me birthday ke liye 30 imported gulab aur cake chahiye, dopehar 3 baje tak.' Hum apko WhatsApp par phoolon ki photo bhej kar confirm karenge, phir rider rawana hoga. JazzCash, EasyPaisa, bank transfer aur international cards sab chalte hain.",
       },
-    },,
+    },
     {
       "@type": "Question",
       name: "How much does a flower bouquet cost in Lake City?",

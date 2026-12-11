@@ -102,7 +102,7 @@ export default async function CanttDeliveryPage() {
           "@type": "Answer",
           text: "Bas itna keh dein ke 'Lahore Bouquet ka rider aa raha hai'. Hum rider ka naam aur mobile number WhatsApp par pehle se bhej dete hain taake gate par koi der na ho. Agar colony me visitor entry ke liye koi khaas procedure hai to order ke waqt hamein bata dein — hum usi ke mutabiq plan karenge.",
         },
-      },,
+      },
       {
         "@type": "Question",
         name: "How much does a flower bouquet cost in Cantt?",

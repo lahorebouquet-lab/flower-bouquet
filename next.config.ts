@@ -106,91 +106,6 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: "/flower-delivery-islamabad/f-10-islamabad",
-        destination: "/flower-delivery-islamabad",
-        permanent: true,
-      },
-      {
-        source: "/flower-delivery-islamabad/f-11-islamabad",
-        destination: "/flower-delivery-islamabad",
-        permanent: true,
-      },
-      {
-        source: "/flower-delivery-islamabad/g-6-islamabad",
-        destination: "/flower-delivery-islamabad",
-        permanent: true,
-      },
-      {
-        source: "/flower-delivery-islamabad/g-7-islamabad",
-        destination: "/flower-delivery-islamabad",
-        permanent: true,
-      },
-      {
-        source: "/flower-delivery-islamabad/g-9-islamabad",
-        destination: "/flower-delivery-islamabad",
-        permanent: true,
-      },
-      {
-        source: "/flower-delivery-islamabad/g-10-islamabad",
-        destination: "/flower-delivery-islamabad",
-        permanent: true,
-      },
-      {
-        source: "/flower-delivery-islamabad/g-13-islamabad",
-        destination: "/flower-delivery-islamabad",
-        permanent: true,
-      },
-      {
-        source: "/flower-delivery-islamabad/i-8-islamabad",
-        destination: "/flower-delivery-islamabad",
-        permanent: true,
-      },
-      {
-        source: "/flower-delivery-islamabad/i-9-islamabad",
-        destination: "/flower-delivery-islamabad",
-        permanent: true,
-      },
-      {
-        source: "/flower-delivery-islamabad/i-10-islamabad",
-        destination: "/flower-delivery-islamabad",
-        permanent: true,
-      },
-      {
-        source: "/flower-delivery-islamabad/e-7-islamabad",
-        destination: "/flower-delivery-islamabad",
-        permanent: true,
-      },
-      {
-        source: "/flower-delivery-islamabad/e-11-islamabad",
-        destination: "/flower-delivery-islamabad",
-        permanent: true,
-      },
-      {
-        source: "/flower-delivery-islamabad/d-12-islamabad",
-        destination: "/flower-delivery-islamabad",
-        permanent: true,
-      },
-      {
-        source: "/flower-delivery-islamabad/b-17-islamabad",
-        destination: "/flower-delivery-islamabad",
-        permanent: true,
-      },
-      {
-        source: "/flower-delivery-islamabad/blue-area-islamabad",
-        destination: "/flower-delivery-islamabad",
-        permanent: true,
-      },
-      {
-        source: "/flower-delivery-islamabad/gulberg-greens-islamabad",
-        destination: "/flower-delivery-islamabad",
-        permanent: true,
-      },
-      {
-        source: "/flower-delivery-islamabad/bahria-enclave-islamabad",
-        destination: "/flower-delivery-islamabad",
-        permanent: true,
-      },
-      {
         source: "/product-category/bouquets",
         destination: "/bouquets",
         permanent: true,
@@ -316,9 +231,127 @@ const nextConfig: NextConfig = {
         destination: "/sunflower-bouquet-lahore",
         permanent: true,
       },
+      // Islamabad pages removed on the owner's request (2026-12-11): the site is Lahore only.
+      {
+        source: "/flower-delivery-islamabad",
+        destination: "/flower-delivery-in-lahore",
+        permanent: true,
+      },
+      {
+        source: "/flower-delivery-islamabad/:path*",
+        destination: "/flower-delivery-in-lahore",
+        permanent: true,
+      },
+      {
+        source: "/islamabad",
+        destination: "/flower-delivery-in-lahore",
+        permanent: true,
+      },
+      {
+        source: "/islamabad/bouquets",
+        destination: "/bouquets",
+        permanent: true,
+      },
+      {
+        source: "/islamabad/birthday-flowers",
+        destination: "/birthday-surprises",
+        permanent: true,
+      },
+      {
+        source: "/islamabad/anniversary-flowers",
+        destination: "/occasions/anniversary",
+        permanent: true,
+      },
+      {
+        source: "/islamabad/flower-prices",
+        destination: "/prices",
+        permanent: true,
+      },
+      {
+        source: "/islamabad/rose-bouquets",
+        destination: "/roses",
+        permanent: true,
+      },
+      {
+        source: "/islamabad/sunflower-bouquets",
+        destination: "/sunflower-bouquet-lahore",
+        permanent: true,
+      },
+      {
+        source: "/islamabad/chocolate-bouquets",
+        destination: "/chocolate-bouquets-lahore",
+        permanent: true,
+      },
+      {
+        source: "/islamabad/gifts-and-cakes",
+        destination: "/gifts-and-cakes",
+        permanent: true,
+      },
+      {
+        source: "/islamabad/valentines-day",
+        destination: "/valentine-day-flowers-lahore",
+        permanent: true,
+      },
+      {
+        source: "/islamabad/wedding-flowers",
+        destination: "/wedding-decor",
+        permanent: true,
+      },
+      {
+        source: "/islamabad/:path*",
+        destination: "/flower-delivery-in-lahore",
+        permanent: true,
+      },
+      {
+        source: "/send-flowers-to-islamabad-from-abroad",
+        destination: "/send-flowers-to-lahore-from-abroad",
+        permanent: true,
+      },
       {
         source: "/blog/send-flowers-to-lahore-from-abroad",
         destination: "/send-flowers-to-lahore-from-abroad",
+        permanent: true,
+      },
+      {
+        // Merged into /prices (same 2026 price-list keyword)
+        source: "/blog/flower-prices-lahore-2026",
+        destination: "/prices",
+        permanent: true,
+      },
+      {
+        // Merged into the midnight delivery page (same keyword)
+        source: "/blog/midnight-flower-cake-delivery-lahore",
+        destination: "/midnight-flower-delivery-lahore",
+        permanent: true,
+      },
+      {
+        // Same topic as the CMS post /blog/birthday-flower-delivery-lahore
+        source: "/blog/birthday-flower-delivery-lahore-2026",
+        destination: "/blog/birthday-flower-delivery-lahore",
+        permanent: true,
+      },
+      {
+        // Old Shopify collection URL; the page only duplicated /gifts-and-cakes
+        source: "/collections/cakes-chocolates-in-lahore",
+        destination: "/gifts-and-cakes",
+        permanent: true,
+      },
+      {
+        // Merged into the country landing page (same topic, same keyword)
+        source: "/blog/send-flowers-to-lahore-from-uk",
+        destination: "/send-flowers-to-lahore-from-uk",
+        permanent: true,
+      },
+      {
+        // Merged into the country landing page (same topic, same keyword)
+        source: "/blog/send-flowers-to-lahore-from-usa",
+        destination: "/send-flowers-to-lahore-from-usa",
+        permanent: true,
+      },
+      {
+        // Merged into the country landing page (same topic, same keyword)
+        source: "/blog/send-flowers-to-lahore-from-uae",
+        destination: "/send-flowers-to-lahore-from-uae",
         permanent: true,
       },
       {

@@ -635,14 +635,6 @@ export default function HomeClient({
               <MessageCircle className="w-3.5 h-3.5 text-[#25D366]" />
               <span>Ask about delivery to your area on WhatsApp →</span>
             </a>
-            <div>
-              <a
-                href="/flower-delivery-islamabad"
-                className="inline-flex items-center gap-1 text-xs font-semibold text-[#8B1E2D] hover:text-[#101012] transition-colors underline"
-              >
-                <span>Now delivering in Islamabad →</span>
-              </a>
-            </div>
           </div>
         </div>
       </section>

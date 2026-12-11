@@ -102,7 +102,7 @@ export default async function GulbergDeliveryPage() {
           "@type": "Answer",
           text: "Yes — message 0310-4225974 on WhatsApp in Roman Urdu or English, for example asking for a red rose bouquet for a birthday in Gulberg II. Our team will reply right away and confirm your order. JazzCash, EasyPaisa, bank transfer and international cards are all accepted.",
         },
-      },,
+      },
       {
         "@type": "Question",
         name: "How much does a flower bouquet cost in Gulberg?",

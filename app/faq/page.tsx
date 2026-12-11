@@ -6,27 +6,27 @@ import { SITE_URL } from "@/lib/business";
 import { withSeo } from "@/lib/seo";
 
 export const metadata: Metadata = withSeo("/faq", {
-  title: { absolute: "Flower Delivery FAQ | Lahore & Islamabad Orders" },
-  description: "Answers to common questions about ordering flowers from Lahore Bouquet: delivery times, charges, payment, midnight slots, photos, Islamabad and overseas orders.",
+  title: { absolute: "Flower Delivery FAQ | Ordering Flowers in Lahore" },
+  description: "Answers to common questions about ordering flowers from Lahore Bouquet: delivery times, charges, payment, midnight slots, photos and overseas orders to Lahore.",
   alternates: { canonical: `${SITE_URL}/faq` },
   openGraph: {
-    title: "Flower Delivery FAQ | Lahore & Islamabad Orders",
-    description: "Answers to common questions about ordering flowers from Lahore Bouquet: delivery times, charges, payment, midnight slots, photos, Islamabad and overseas orders.",
+    title: "Flower Delivery FAQ | Ordering Flowers in Lahore",
+    description: "Answers to common questions about ordering flowers from Lahore Bouquet: delivery times, charges, payment, midnight slots, photos and overseas orders to Lahore.",
     url: `${SITE_URL}/faq`,
     siteName: "Lahore Bouquet",
     locale: "en_PK",
     type: "website",
-    images: [{ url: `${SITE_URL}/og-image.jpg`, width: 1200, height: 630, alt: "Flower Delivery FAQ | Lahore & Islamabad Orders" }],
+    images: [{ url: `${SITE_URL}/og-image.jpg`, width: 1200, height: 630, alt: "Flower Delivery FAQ | Ordering Flowers in Lahore" }],
   },
 });
 
-const H1 = "Flower Delivery FAQ: Lahore and Islamabad";
+const H1 = "Flower Delivery FAQ: Ordering Flowers in Lahore";
 const INTRO = "Quick answers about ordering flowers from Lahore Bouquet: how fast we deliver, what it costs, how to pay, and what happens before and after your order.";
 const GUIDE_TITLE = "Ordering at a Glance";
 const GUIDE: [string, string][] = [
   [
     "Where we deliver",
-    "Across listed areas of Lahore, and in listed sectors of Islamabad through our local delivery partner."
+    "Across listed areas of Lahore, including DHA, Gulberg, Bahria Town, Model Town, Johar Town and Cantt."
   ],
   [
     "Hours and timing",
@@ -34,7 +34,7 @@ const GUIDE: [string, string][] = [
   ],
   [
     "Cost",
-    "Hand-tied bouquets start from Rs. 1,239. Delivery is a flat Rs. 800 across listed areas of Lahore and Islamabad."
+    "Hand-tied bouquets start from Rs. 1,239. Delivery is a flat Rs. 800 across listed areas of Lahore."
   ],
   [
     "Payment",
@@ -47,12 +47,8 @@ const FAQS: { q: string; a: string }[] = [
     "a": "Yes. Orders placed before 4 PM Pakistan time are delivered the same day, usually in 2 to 5 hours."
   },
   {
-    "q": "Do you deliver in Islamabad?",
-    "a": "Yes, in listed sectors including F-6, F-7, F-8, G-11, DHA Islamabad and Bahria Town, through our local delivery partner. Delivery usually takes 2 to 5 hours."
-  },
-  {
     "q": "How much is delivery?",
-    "a": "Delivery is a flat Rs. 800 across listed areas of Lahore and Islamabad. For areas not listed, we confirm the fee on WhatsApp before you pay."
+    "a": "Delivery is a flat Rs. 800 across listed areas of Lahore. For areas not listed, we confirm the fee on WhatsApp before you pay."
   },
   {
     "q": "How much does a bouquet cost?",
@@ -72,7 +68,7 @@ const FAQS: { q: string; a: string }[] = [
   },
   {
     "q": "Can I send flowers from abroad?",
-    "a": "Yes. Order on our website or WhatsApp and pay with your international card. We deliver in Lahore and Islamabad and send you a photo first."
+    "a": "Yes. Order on our website or WhatsApp and pay with your international card. We deliver across Lahore and send you a photo first."
   },
   {
     "q": "Can I add a message card?",
@@ -99,7 +95,7 @@ const FAQS: { q: string; a: string }[] = [
     "a": "Use our order tracking page, or message us on WhatsApp with your order details."
   }
 ];
-const RELATED: [string, string][] = [["/payment-methods", "Payment methods"], ["/delivery-areas", "Delivery areas"], ["/policies", "Policies"], ["/track-order", "Track your order"], ["/flower-delivery-islamabad", "Islamabad delivery"], ["/flower-questions", "Flower care and gifting questions"]];
+const RELATED: [string, string][] = [["/payment-methods", "Payment methods"], ["/delivery-areas", "Delivery areas"], ["/policies", "Policies"], ["/track-order", "Track your order"], ["/flower-questions", "Flower care and gifting questions"]];
 const WA_TEXT = "Hello Lahore Bouquet! I have a question about ordering flowers.";
 
 export default async function Page() {

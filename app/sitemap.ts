@@ -83,13 +83,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/delivery-areas/thokar-niaz-baig", file: "app/delivery-areas/thokar-niaz-baig/page.tsx" },
     { path: "/delivery-areas/iqbal-town", file: "app/delivery-areas/iqbal-town/page.tsx" },
     { path: "/delivery-areas/faisal-town", file: "app/delivery-areas/faisal-town/page.tsx" },
+    { path: "/delivery-areas/shadman", file: "app/delivery-areas/shadman/page.tsx" },
     { path: "/blog", file: "app/blog/page.tsx" },
-    { path: "/blog/flower-prices-lahore-2026", file: "app/blog/flower-prices-lahore-2026/page.tsx" },
-    { path: "/blog/midnight-flower-cake-delivery-lahore", file: "app/blog/midnight-flower-cake-delivery-lahore/page.tsx" },
     { path: "/blog/best-flowers-birthday-anniversary-get-well-pakistan", file: "app/blog/best-flowers-birthday-anniversary-get-well-pakistan/page.tsx" },
-    { path: "/blog/send-flowers-to-lahore-from-uk", file: "app/blog/send-flowers-to-lahore-from-uk/page.tsx" },
-    { path: "/blog/send-flowers-to-lahore-from-usa", file: "app/blog/send-flowers-to-lahore-from-usa/page.tsx" },
-    { path: "/blog/send-flowers-to-lahore-from-uae", file: "app/blog/send-flowers-to-lahore-from-uae/page.tsx" },
     { path: "/blog/nikkah-flowers-guide-lahore", file: "app/blog/nikkah-flowers-guide-lahore/page.tsx" },
     { path: "/blog/rose-color-meanings-pakistan", file: "app/blog/rose-color-meanings-pakistan/page.tsx" },
     { path: "/blog/gajra-prices-lahore-2026", file: "app/blog/gajra-prices-lahore-2026/page.tsx" },
@@ -125,24 +121,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/policies", file: "app/policies/page.tsx" },
     { path: "/midnight-flower-delivery-lahore", file: "app/midnight-flower-delivery-lahore/page.tsx" },
     { path: "/umrah-hajj-mubarak-flowers-lahore", file: "app/umrah-hajj-mubarak-flowers-lahore/page.tsx" },
-    // Islamabad delivery pages
-    { path: "/flower-delivery-islamabad", file: "app/flower-delivery-islamabad/page.tsx" },
-    { path: "/flower-delivery-islamabad/f-6-islamabad", file: "app/flower-delivery-islamabad/f-6-islamabad/page.tsx" },
-    { path: "/flower-delivery-islamabad/f-7-islamabad", file: "app/flower-delivery-islamabad/f-7-islamabad/page.tsx" },
-    { path: "/flower-delivery-islamabad/f-8-islamabad", file: "app/flower-delivery-islamabad/f-8-islamabad/page.tsx" },
-    { path: "/flower-delivery-islamabad/g-11-islamabad", file: "app/flower-delivery-islamabad/g-11-islamabad/page.tsx" },
-    { path: "/flower-delivery-islamabad/dha-islamabad", file: "app/flower-delivery-islamabad/dha-islamabad/page.tsx" },
-    { path: "/flower-delivery-islamabad/bahria-town-islamabad", file: "app/flower-delivery-islamabad/bahria-town-islamabad/page.tsx" },
-    { path: "/islamabad/bouquets", file: "app/islamabad/bouquets/page.tsx" },
-    { path: "/islamabad/birthday-flowers", file: "app/islamabad/birthday-flowers/page.tsx" },
-    { path: "/islamabad/anniversary-flowers", file: "app/islamabad/anniversary-flowers/page.tsx" },
-    { path: "/islamabad/flower-prices", file: "app/islamabad/flower-prices/page.tsx" },
-    { path: "/islamabad/rose-bouquets", file: "app/islamabad/rose-bouquets/page.tsx" },
-    { path: "/islamabad/sunflower-bouquets", file: "app/islamabad/sunflower-bouquets/page.tsx" },
-    { path: "/islamabad/chocolate-bouquets", file: "app/islamabad/chocolate-bouquets/page.tsx" },
-    { path: "/islamabad/gifts-and-cakes", file: "app/islamabad/gifts-and-cakes/page.tsx" },
-    { path: "/islamabad/valentines-day", file: "app/islamabad/valentines-day/page.tsx" },
-    { path: "/islamabad/wedding-flowers", file: "app/islamabad/wedding-flowers/page.tsx" },
     // Send flowers to Lahore from abroad (country landing pages)
     { path: "/send-flowers-to-lahore-from-uk", file: "app/send-flowers-to-lahore-from-uk/page.tsx" },
     { path: "/send-flowers-to-lahore-from-usa", file: "app/send-flowers-to-lahore-from-usa/page.tsx" },
@@ -163,7 +141,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/faq", file: "app/faq/page.tsx" },
     { path: "/flower-questions", file: "app/flower-questions/page.tsx" },
     { path: "/payment-methods", file: "app/payment-methods/page.tsx" },
-    { path: "/send-flowers-to-islamabad-from-abroad", file: "app/send-flowers-to-islamabad-from-abroad/page.tsx" },
   ];
 
   const routes: MetadataRoute.Sitemap = staticRoutes
@@ -202,6 +179,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   );
   // Redirected to /send-flowers-to-lahore-from-abroad (see next.config.ts)
   seenBlogSlugs.add("send-flowers-to-lahore-from-abroad");
+  seenBlogSlugs.add("send-flowers-to-lahore-from-uk");
+  seenBlogSlugs.add("send-flowers-to-lahore-from-usa");
+  seenBlogSlugs.add("send-flowers-to-lahore-from-uae");
+  seenBlogSlugs.add("flower-prices-lahore-2026");
+  seenBlogSlugs.add("midnight-flower-cake-delivery-lahore");
   const sanityBlogs = await getSanityBlogPosts();
   for (const post of sanityBlogs) {
     if (seenBlogSlugs.has(post.slug)) continue;

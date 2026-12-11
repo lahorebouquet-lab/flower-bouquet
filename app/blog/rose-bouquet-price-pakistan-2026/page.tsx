@@ -211,7 +211,7 @@ export default function RoseBouquetPriceBlogPage() {
         </section>
 
         <section className="text-xs text-[#777777] pt-4">
-          <p>Related: <Link href="/blog/flower-prices-lahore-2026" className="text-[#8B1E2D] underline">flower prices Lahore 2026</Link> • <Link href="/roses" className="text-[#8B1E2D] underline">rose bouquets</Link> • <Link href="/valentine-day-flowers-lahore" className="text-[#8B1E2D] underline">Valentine's flowers</Link></p>
+          <p>Related: <Link href="/prices" className="text-[#8B1E2D] underline">flower prices in Lahore</Link> • <Link href="/roses" className="text-[#8B1E2D] underline">rose bouquets</Link> • <Link href="/valentine-day-flowers-lahore" className="text-[#8B1E2D] underline">Valentine's flowers</Link></p>
         </section>
       </article>
     </main>

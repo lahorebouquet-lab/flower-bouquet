@@ -321,7 +321,7 @@ export default async function BouquetsPage({
           </div>
 
           <h1 className="font-playfair text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight">
-            Fresh Flowers in Lahore — Hand-Tied Bouquets, Delivered Today
+            Flower Bouquets in Lahore — Hand-Tied and Delivered Today
           </h1>
 
           {/* AEO / GEO Direct Answer */}

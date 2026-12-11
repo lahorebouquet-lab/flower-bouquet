@@ -99,7 +99,7 @@ const bahriaOrchardFaqSchema = {
         "@type": "Answer",
         text: "0310-4225974 par likhein — masalan 'Bahria Orchard Phase 3 me anniversary ke liye 50 surkh gulab ka guldasta chahiye, shaam 7 baje tak.' Hum WhatsApp par phoolon ki photo bhej kar confirm karenge, phir rider rawana hoga. JazzCash, EasyPaisa, bank transfer aur international cards sab chalte hain.",
       },
-    },,
+    },
     {
       "@type": "Question",
       name: "How much does a flower bouquet cost in Bahria Orchard?",

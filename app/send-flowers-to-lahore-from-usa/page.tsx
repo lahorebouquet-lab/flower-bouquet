@@ -56,10 +56,6 @@ const FAQS = [
   {
     "q": "How much do flowers cost in Lahore?",
     "a": "Hand-tied small bouquets are Rs. 1,239–1,900, medium rose bouquets Rs. 2,600–3,800, the large signature rose arrangement Rs. 7,499, sunflower bouquets from Rs. 1,699 and chocolate bouquets from Rs. 3,800. See our full price guide for details."
-  },
-  {
-    "q": "Can I send flowers to Islamabad from the USA?",
-    "a": "Yes. We also deliver flowers in Islamabad through our local partner, including F-6, F-7, DHA Islamabad and Bahria Town. See our Islamabad flower delivery page for areas and prices."
   }
 ];
 
@@ -374,7 +370,6 @@ export default function SendFlowersToLahoreFromUsaPage() {
             <Link href="/prices" className="px-4 py-2 rounded-full border border-[#E5DED2] hover:border-[#8B1E2D] hover:text-[#8B1E2D] transition-colors">Price Guide</Link>
             <Link href="/blog/how-to-order-flowers-online-lahore-2026" className="px-4 py-2 rounded-full border border-[#E5DED2] hover:border-[#8B1E2D] hover:text-[#8B1E2D] transition-colors">How to Order Flowers Online</Link>
             <Link href="/send-flowers-to-lahore-from-abroad" className="px-4 py-2 rounded-full border border-[#E5DED2] hover:border-[#8B1E2D] hover:text-[#8B1E2D] transition-colors">Send Flowers from Abroad</Link>
-            <Link href="/flower-delivery-islamabad" className="px-4 py-2 rounded-full border border-[#E5DED2] hover:border-[#8B1E2D] hover:text-[#8B1E2D] transition-colors">Flower Delivery in Islamabad</Link>
             <Link href="/midnight-flower-delivery-lahore" className="px-4 py-2 rounded-full border border-[#E5DED2] hover:border-[#8B1E2D] hover:text-[#8B1E2D] transition-colors">Midnight Delivery</Link>
           </div>
         </div>

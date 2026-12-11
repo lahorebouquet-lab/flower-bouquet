@@ -6,6 +6,7 @@ import ProductCard from "../components/ProductCard";
 import { Truck, Camera, MessageCircle, HelpCircle, Gift } from "lucide-react";
 import { SITE_URL } from "@/lib/business";
 import { withSeo } from "@/lib/seo";
+import { RelatedPages, BreadcrumbJsonLd } from "../components/PageFaq";
 
 export const metadata: Metadata = withSeo("/birthday-surprises", {
   title: {
@@ -157,6 +158,17 @@ export default async function BirthdaySurprisesPage() {
           </div>
         </div>
       </section>
+      <BreadcrumbJsonLd items={[{ name: "Birthday Surprises", path: "/birthday-surprises" }]} />
+      <RelatedPages
+        links={[
+          { href: "/blog/birthday-flower-delivery-lahore", label: "Birthday flower guide" },
+          { href: "/birthday-decoration-lahore", label: "Birthday decoration at home" },
+          { href: "/helium-balloons-lahore", label: "Helium balloons" },
+          { href: "/midnight-flower-delivery-lahore", label: "Midnight delivery" },
+          { href: "/custom-cakes-lahore", label: "Custom cakes" },
+          { href: "/bouquets-under-2000", label: "Bouquets under Rs. 2,000" },
+        ]}
+      />
     </main>
   );
 }

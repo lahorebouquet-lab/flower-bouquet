@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Camera, MessageCircle, HelpCircle } from "lucide-react";
 import { SITE_URL } from "@/lib/business";
 import { withSeo } from "@/lib/seo";
+import { RelatedPages } from "../../components/PageFaq";
 import { getSanityProducts } from "@/sanity/lib/fetch";
 import ProductCard from "../../components/ProductCard";
 import { ALL_PRODUCTS } from "../../data/products";
@@ -168,6 +169,14 @@ export default async function Page() {
           </React.Fragment>
         ))}
       </p>
+      <RelatedPages
+        links={[
+          { href: "/helium-balloons-lahore", label: "Helium balloons" },
+          { href: "/teddy-bears-lahore", label: "Teddy bears" },
+          { href: "/gifts-and-cakes", label: "Flowers with cake" },
+          { href: "/bouquets-under-2000", label: "Bouquets under Rs. 2,000" },
+        ]}
+      />
     </main>
   );
 }

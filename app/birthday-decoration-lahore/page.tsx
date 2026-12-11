@@ -269,7 +269,7 @@ export default function BirthdayDecorationLahorePage() {
             <span className="text-sm font-semibold text-[#0B0B0B]">Birthday Flower Delivery Guide</span>
             <span className="text-[#8B1E2D] ml-2">→</span>
           </Link>
-          <Link href="/blog/midnight-flower-cake-delivery-lahore" className="block p-4 rounded-xl bg-white border border-[#E5DED2] hover:border-[#8B1E2D] transition-colors">
+          <Link href="/midnight-flower-delivery-lahore" className="block p-4 rounded-xl bg-white border border-[#E5DED2] hover:border-[#8B1E2D] transition-colors">
             <span className="text-sm font-semibold text-[#0B0B0B]">Midnight Flower & Cake Delivery</span>
             <span className="text-[#8B1E2D] ml-2">→</span>
           </Link>

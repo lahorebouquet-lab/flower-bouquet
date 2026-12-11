@@ -355,7 +355,7 @@ export default function LandingPage() {
               <p className="kicker">
                 <span /> Online flower shop in Lahore
               </p>
-              <h1>Same-Day Flower Delivery in Lahore</h1>
+              <h1>Order Flowers Online in Lahore</h1>
               <p className="hero-lede">
                 Order beautiful flower bouquets in Lahore for birthdays,
                 anniversaries and romantic surprises. Choose from our real

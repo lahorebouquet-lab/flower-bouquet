@@ -6,6 +6,7 @@ import ProductCard from "../../components/ProductCard";
 import { Heart, Truck, Camera, MessageCircle, HelpCircle } from "lucide-react";
 import { SITE_URL } from "@/lib/business";
 import { withSeo } from "@/lib/seo";
+import { RelatedPages, BreadcrumbJsonLd } from "../../components/PageFaq";
 
 export const metadata: Metadata = withSeo("/occasions/love-and-romance", {
   title: {
@@ -158,6 +159,17 @@ export default async function LoveAndRomancePage() {
           </div>
         </div>
       </section>
+      <BreadcrumbJsonLd items={[{ name: "Romantic Flowers", path: "/occasions/love-and-romance" }]} />
+      <RelatedPages
+        links={[
+          { href: "/roses/red-roses", label: "Red rose bouquets" },
+          { href: "/flowers-for-wife-in-lahore", label: "Flowers for wife" },
+          { href: "/midnight-flower-delivery-lahore", label: "Midnight delivery" },
+          { href: "/valentine-day-flowers-lahore", label: "Valentine's Day flowers" },
+          { href: "/chocolate-bouquets-lahore", label: "Chocolate bouquets" },
+          { href: "/teddy-bears-lahore", label: "Teddy bears" },
+        ]}
+      />
     </main>
   );
 }

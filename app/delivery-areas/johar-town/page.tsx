@@ -94,7 +94,7 @@ export default async function JoharTownDeliveryPage() {
           "@type": "Answer",
           text: "Yes. We deliver corporate bouquets, stage flowers and event arrangements to offices and venues around Expo Centre and Khayaban-e-Firdousi. For bulk or event orders, message us on WhatsApp a day ahead so we can schedule the delivery around your program.",
         },
-      },,
+      },
       {
         "@type": "Question",
         name: "How much does a flower bouquet cost in Johar Town?",
