@@ -8,6 +8,7 @@ import { ALL_PRODUCTS } from "../data/products";
 import ProductCard from "../components/ProductCard";
 import { SITE_URL, itemListSchema } from "@/lib/business";
 import { withSeo } from "@/lib/seo";
+import { RelatedPages } from "../components/PageFaq";
 
 export const metadata: Metadata = withSeo("/lily-bouquet-lahore", {
   title: {
@@ -214,6 +215,14 @@ export default async function LilyBouquetLahorePage() {
           ))}
         </div>
       </section>
+      <RelatedPages
+        links={[
+          { href: "/roses/white-roses", label: "White roses" },
+          { href: "/tulip-bouquet-lahore", label: "Tulip bouquets" },
+          { href: "/sunflower-bouquet-lahore", label: "Sunflower bouquets" },
+          { href: "/bouquets", label: "All bouquets" },
+        ]}
+      />
     </main>
   );
 }

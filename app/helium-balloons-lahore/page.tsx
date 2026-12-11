@@ -55,26 +55,26 @@ const FAQS = [
   },
   {
     q: "Where can I buy helium balloons in Lahore?",
-    a: "From us. If you're looking for helium balloons in Lahore, we inflate them fresh on the day of your event — latex from Rs. 199, metallic numbers and letters from Rs. 349, confetti from Rs. 299. Order on WhatsApp (0310-4225974) and we'll deliver them floating and fabulous."
+    a: "You can order them from us. We inflate them fresh on the day of your event — latex from Rs. 199, metallic numbers and letters from Rs. 349, confetti from Rs. 299. Order on WhatsApp (0310-4225974) and we'll deliver them floating and fabulous."
   },
   {
     q: "How much do helium balloons in Lahore cost?",
-    a: "Good news — helium balloons in Lahore don't have to be expensive! Singles start at Rs. 199, ready bunches of 10 are Rs. 1,799, and full birthday decoration packages start at Rs. 9,999. Message us your theme and we'll quote you exactly."
+    a: "They are not expensive. Singles start at Rs. 199, ready bunches of 10 are Rs. 1,799, and full birthday decoration packages start at Rs. 9,999. Message us your theme and we'll quote you exactly."
   },
   {
     q: "Do you deliver helium balloons in Lahore on the same day?",
-    a: "Yes! Helium balloons in Lahore ordered before 4:00 PM are delivered the same day within 2–5 hours — inflated fresh 2–3 hours before your event so they look perfect when guests arrive. We cover DHA, Gulberg, Model Town, Johar Town, Bahria Town, Cantt and beyond."
+    a: "Yes. Balloons ordered before 4:00 PM are delivered the same day within 2–5 hours — inflated fresh 2–3 hours before your event so they look perfect when guests arrive. We cover DHA, Gulberg, Model Town, Johar Town, Bahria Town, Cantt and beyond."
   },
   {
     q: "Can I get helium balloons near me in Lahore?",
     a: "Yes — wherever you are in Lahore, we bring the balloons to you. We inflate helium balloons fresh and deliver across DHA, Gulberg, Model Town, Johar Town, Bahria Town, Cantt, Wapda Town and Askari with Rs. 800 delivery. Just message us on WhatsApp (0310-4225974), and we'll send a photo of your balloons for approval before dispatch."
   },
   {
-    q: "Do you offer midnight delivery of helium balloons in Lahore?",
+    q: "Can balloons come with a midnight delivery?",
     a: "Yes. For birthday surprises, you can book our midnight delivery slot (11:30 PM–12:15 AM) — just place your order before 8:00 PM. The balloons are inflated fresh shortly before dispatch, so they arrive floating and photo-ready right at midnight."
   },
   {
-    q: "Is delivery (Rs. 800) on helium balloons in Lahore?",
+    q: "What does balloon delivery cost?",
     a: "Yes — delivery is Rs. 800 across Lahore on helium balloons and balloon bunches. Order before 4:00 PM for same-day delivery within 2–5 hours, and pay by bank transfer, JazzCash, EasyPaisa or card."
   }
 ];

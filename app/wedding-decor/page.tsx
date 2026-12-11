@@ -7,6 +7,7 @@ import ProductCard from "../components/ProductCard";
 import { Sparkles, Camera, MessageCircle, HelpCircle, Calendar, ShieldCheck } from "lucide-react";
 import { SITE_URL, serviceSchema, itemListSchema } from "@/lib/business";
 import { withSeo } from "@/lib/seo";
+import { RelatedPages } from "../components/PageFaq";
 
 export const metadata: Metadata = withSeo("/wedding-decor", {
   title: {
@@ -275,6 +276,16 @@ export default async function WeddingDecorPage() {
           </div>
         </div>
       </section>
+      <RelatedPages
+        links={[
+          { href: "/bridal-room-decoration-lahore", label: "Bridal room decoration" },
+          { href: "/wedding-car-decoration-lahore", label: "Wedding car decoration" },
+          { href: "/wedding-room-decoration-lahore", label: "Wedding room decoration" },
+          { href: "/blog/wedding-decoration-cost-lahore-2026", label: "Wedding decoration cost" },
+          { href: "/flower-jewellery-lahore", label: "Floral jewellery" },
+          { href: "/garlands-lahore", label: "Garlands" },
+        ]}
+      />
     </main>
   );
 }

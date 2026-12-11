@@ -6,6 +6,7 @@ import ProductCard from "../../components/ProductCard";
 import { Sparkles, Truck, Camera, MessageCircle, HelpCircle, Calendar } from "lucide-react";
 import { SITE_URL } from "@/lib/business";
 import { withSeo } from "@/lib/seo";
+import { RelatedPages, BreadcrumbJsonLd } from "../../components/PageFaq";
 
 export const metadata: Metadata = withSeo("/occasions/barat-and-walima", {
   title: {
@@ -169,6 +170,17 @@ export default async function BaratAndWalimaPage() {
           </div>
         </div>
       </section>
+      <BreadcrumbJsonLd items={[{ name: "Barat & Walima Flowers", path: "/occasions/barat-and-walima" }]} />
+      <RelatedPages
+        links={[
+          { href: "/wedding-decor", label: "Wedding decoration" },
+          { href: "/garlands-lahore", label: "Garlands and haar" },
+          { href: "/gajray-lahore", label: "Gajray" },
+          { href: "/blog/nikkah-flowers-guide-lahore", label: "Nikkah flowers guide" },
+          { href: "/wedding-car-decoration-lahore", label: "Wedding car decoration" },
+          { href: "/bridal-room-decoration-lahore", label: "Bridal room decoration" },
+        ]}
+      />
     </main>
   );
 }

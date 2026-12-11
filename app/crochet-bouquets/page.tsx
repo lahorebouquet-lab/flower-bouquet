@@ -7,6 +7,7 @@ import ProductCard from "../components/ProductCard";
 import { Truck, Camera, MessageCircle, HelpCircle, Heart } from "lucide-react";
 import { SITE_URL, itemListSchema } from "@/lib/business";
 import { withSeo } from "@/lib/seo";
+import { RelatedPages } from "../components/PageFaq";
 
 export const metadata: Metadata = withSeo("/crochet-bouquets", {
   title: {
@@ -252,6 +253,14 @@ export default async function CrochetBouquetsPage() {
           </div>
         </div>
       </section>
+      <RelatedPages
+        links={[
+          { href: "/dried-flowers", label: "Dried flower bouquets" },
+          { href: "/bouquets", label: "Fresh bouquets" },
+          { href: "/teddy-bears-lahore", label: "Teddy bears" },
+          { href: "/custom-bouquets-lahore", label: "Custom bouquets" },
+        ]}
+      />
     </main>
   );
 }

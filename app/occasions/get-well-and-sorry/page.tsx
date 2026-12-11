@@ -6,6 +6,7 @@ import ProductCard from "../../components/ProductCard";
 import { Truck, Camera, MessageCircle, HeartHandshake, AlertCircle } from "lucide-react";
 import { SITE_URL } from "@/lib/business";
 import { withSeo } from "@/lib/seo";
+import { PageFaq, RelatedPages } from "../../components/PageFaq";
 
 export const metadata: Metadata = withSeo("/occasions/get-well-and-sorry", {
   title: {
@@ -147,6 +148,23 @@ export default async function GetWellAndSorryPage() {
         </div>
       </section>
 
+      <PageFaq
+        faqs={[
+          { q: "Can you deliver get well flowers to a hospital in Lahore?", a: "Yes, to hospitals in our listed areas, including CMH and Shaukat Khanum. Give the ward or room number and a family member's phone number, and check the hospital's rules on flowers before you order." },
+          { q: "Which flowers are good for someone who is unwell?", a: "Light, cheerful flowers such as sunflowers or soft mixed bouquets, with little scent, work best in a hospital room." },
+          { q: "What flowers should I send to say sorry?", a: "A modest hand-tied bouquet with a short, sincere note usually says more than a very large arrangement. White or soft pink roses are a common choice." },
+          { q: "How quickly can get well flowers arrive?", a: "Orders placed before 4 PM are delivered the same day, usually within 2 to 5 hours. Delivery is a flat Rs. 800 in our listed Lahore areas." },
+          { q: "How can I pay?", a: "Bank transfer, JazzCash, EasyPaisa or an international debit or credit card. Cash on Delivery is not available, and the order is confirmed once payment is received." },
+        ]}
+      />
+      <RelatedPages
+        links={[
+          { href: "/blog/get-well-soon-flowers-lahore", label: "Get well flower guide" },
+          { href: "/roses/white-roses", label: "White roses" },
+          { href: "/sunflower-bouquet-lahore", label: "Sunflower bouquets" },
+          { href: "/delivery-areas", label: "Delivery areas" },
+        ]}
+      />
     </main>
   );
 }

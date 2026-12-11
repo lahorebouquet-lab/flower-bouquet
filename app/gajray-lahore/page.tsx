@@ -52,15 +52,7 @@ const FAQS = [
   },
   {
     q: "Where can I buy fresh gajray in Lahore?",
-    a: "From us, of course! If you're hunting for fresh gajray in Lahore, Lahore Bouquet hand-ties them every morning — fragrant motia, desi red roses and baby's breath. A classic pair starts at just Rs. 370, and we deliver fresh across the whole city on the day of your event."
-  },
-  {
-    q: "What is the price of gajray in Lahore?",
-    a: "Wondering about gajray in Lahore and what they cost? Our classic red rose gajra pair starts at Rs. 370, bridal wrist cuffs are Rs. 2,499, and a white jasmine hand corsage is Rs. 2,999. Message us on WhatsApp (0310-4225974) and we'll quote you exactly for what you need."
-  },
-  {
-    q: "Do you make bridal gajray in Lahore for mehndi?",
-    a: "Yes, and brides love them! Our bridal gajray in Lahore include matching wrist cuffs, double gajray and floral chokers in motia or red rose — made fresh on the morning of your mehndi. Send your outfit colour on WhatsApp and we'll match the flowers to it."
+    a: "You can order them from us. We hand-tie them every morning — fragrant motia, desi red roses and baby's breath. A classic pair starts at just Rs. 370, and we deliver fresh across the whole city on the day of your event."
   },
   {
     q: "What are gajray made of?",
@@ -154,7 +146,7 @@ export default function GajrayLahorePage() {
         </h1>
 
         <p className="text-[#2A2A2A] text-xs sm:text-sm leading-relaxed max-w-3xl">
-          Looking for <strong>fresh gajray in Lahore</strong>? Lahore Bouquet hand-ties fragrant <strong>motia (jasmine) and red rose gajray</strong> every morning — from a classic Rs. 370 gajra pair to bridal wrist cuffs and complete matching gajra sets. Delivered fresh in 2–5 hours across DHA, Gulberg, Model Town, Johar Town, Bahria Town, Cantt and Wapda Town, in time for your mehndi, dholki or shaadi. Every gajra is made with real flowers and photographed for your WhatsApp approval before dispatch.
+          Yes, you can order <strong>fresh gajray in Lahore</strong> for same-day delivery. We hand-tie fragrant <strong>motia (jasmine) and red rose gajray</strong> every morning — from a classic Rs. 370 gajra pair to bridal wrist cuffs and complete matching gajra sets. Delivered fresh in 2–5 hours across DHA, Gulberg, Model Town, Johar Town, Bahria Town, Cantt and Wapda Town, in time for your mehndi, dholki or shaadi. Every gajra is made with real flowers and photographed for your WhatsApp approval before dispatch.
         </p>
 
         <div className="flex flex-wrap gap-4 pt-2 text-xs text-[#2A2A2A]">

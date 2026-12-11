@@ -6,6 +6,7 @@ import ProductCard from "../../components/ProductCard";
 import { Truck, Camera, MessageCircle, Award } from "lucide-react";
 import { SITE_URL } from "@/lib/business";
 import { withSeo } from "@/lib/seo";
+import { PageFaq, RelatedPages } from "../../components/PageFaq";
 
 export const metadata: Metadata = withSeo("/occasions/congratulations", {
   title: {
@@ -87,7 +88,7 @@ export default async function CongratulationsPage() {
           </span>
 
           <h1 className="font-playfair text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight">
-            Congratulations and Graduation Flowers in Lahore
+            Congratulations Flowers in Lahore for Results, Jobs and New Homes
           </h1>
 
           <p className="text-[#F8F3EA]/85 text-xs sm:text-sm leading-relaxed font-light">
@@ -134,6 +135,24 @@ export default async function CongratulationsPage() {
         </div>
       </section>
 
+      <PageFaq
+        faqs={[
+          { q: "What flowers are best for congratulations?", a: "Sunflowers and bright mixed bouquets are the usual choice for good news because they look cheerful. For a graduate, a money bouquet or a bouquet with chocolates is popular. Hand-tied bouquets start from Rs. 1,239." },
+          { q: "Can you deliver congratulations flowers to an office in Lahore?", a: "Yes. Give the recipient's name, the company, the floor or reception and a phone number, and the rider will hand it to the right person. Office deliveries go out between 9 AM and 1 AM." },
+          { q: "How fast can congratulations flowers arrive?", a: "Orders placed before 4 PM are delivered the same day, usually within 2 to 5 hours, in our listed Lahore areas. Delivery is a flat Rs. 800." },
+          { q: "Can I add a message card?", a: "Yes. Send your message with the order and we write it on a card. You also get a photo of the bouquet on WhatsApp before it leaves." },
+          { q: "How can I pay?", a: "Bank transfer, JazzCash, EasyPaisa or an international debit or credit card. Cash on Delivery is not available, and the order is confirmed once payment is received." },
+        ]}
+      />
+      <RelatedPages
+        links={[
+          { href: "/sunflower-bouquet-lahore", label: "Sunflower bouquets" },
+          { href: "/money-bouquets", label: "Money bouquets" },
+          { href: "/blog/graduation-flowers-lahore", label: "Graduation flower ideas" },
+          { href: "/corporate", label: "Corporate orders" },
+          { href: "/gifts-and-cakes", label: "Flowers with cake" },
+        ]}
+      />
     </main>
   );
 }

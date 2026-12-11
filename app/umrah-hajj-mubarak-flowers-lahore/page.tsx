@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Heart, Truck, Camera, MessageCircle, HelpCircle, Flower2 } from "lucide-react";
 import { SITE_URL } from "@/lib/business";
 import { withSeo } from "@/lib/seo";
+import { RelatedPages, BreadcrumbJsonLd } from "../components/PageFaq";
 
 export const metadata: Metadata = withSeo("/umrah-hajj-mubarak-flowers-lahore", {
   title: {
@@ -197,6 +198,15 @@ export default function UmrahHajjFlowersPage() {
           </div>
         </div>
       </section>
+      <BreadcrumbJsonLd items={[{ name: "Hajj & Umrah Mubarak Flowers", path: "/umrah-hajj-mubarak-flowers-lahore" }]} />
+      <RelatedPages
+        links={[
+          { href: "/garlands-lahore", label: "Welcome garlands" },
+          { href: "/gifts-and-cakes", label: "Flowers with cake" },
+          { href: "/occasions/eid-gifts", label: "Eid gifts" },
+          { href: "/delivery-areas", label: "Delivery areas" },
+        ]}
+      />
     </main>
   );
 }

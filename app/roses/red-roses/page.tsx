@@ -6,6 +6,7 @@ import ProductCard from "../../components/ProductCard";
 import { Heart, Truck, Camera, MessageCircle, HelpCircle } from "lucide-react";
 import { SITE_URL, itemListSchema } from "@/lib/business";
 import { withSeo } from "@/lib/seo";
+import { RelatedPages } from "../../components/PageFaq";
 
 export const metadata: Metadata = withSeo("/roses/red-roses", {
   title: {
@@ -209,6 +210,14 @@ export default async function RedRosesPage() {
           </div>
         </div>
       </section>
+      <RelatedPages
+        links={[
+          { href: "/roses", label: "All rose bouquets" },
+          { href: "/roses/white-roses", label: "White roses" },
+          { href: "/occasions/love-and-romance", label: "Romantic flowers" },
+          { href: "/blog/rose-color-meanings-pakistan", label: "Rose colour meanings" },
+        ]}
+      />
     </main>
   );
 }
