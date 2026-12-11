@@ -138,8 +138,10 @@ export function CartProvider({ children }: { children: ReactNode }) {
   const [senderPhone, setSenderPhone] = useState(String(savedForm.senderPhone ?? ""));
   const [recipientName, setRecipientName] = useState(String(savedForm.recipientName ?? ""));
   const [recipientPhone, setRecipientPhone] = useState(String(savedForm.recipientPhone ?? ""));
-  const [selectedArea, setSelectedArea] = useState(String(savedForm.selectedArea ?? ""));
-  const [selectedCity, setSelectedCity] = useState(String((savedForm as any).selectedCity ?? "Lahore"));
+  // Lahore only: drop a saved Islamabad area or city from an older visit.
+  const savedArea = String(savedForm.selectedArea ?? "");
+  const [selectedArea, setSelectedArea] = useState(savedArea.includes("Islamabad") ? "" : savedArea);
+  const [selectedCity, setSelectedCity] = useState("Lahore");
   const [streetAddress, setStreetAddress] = useState(String(savedForm.streetAddress ?? ""));
   const [deliveryDate, setDeliveryDate] = useState(String(savedForm.deliveryDate ?? getTodayISO()));
   const [deliveryTimeSlot, setDeliveryTimeSlot] = useState(

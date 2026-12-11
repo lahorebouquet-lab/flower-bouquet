@@ -5,7 +5,9 @@
  * /delivery-areas and /prices pages.
  *
  * Current policy (owner-confirmed 2026-11-25): flat Rs. 800 delivery charge
- * across all listed areas (Lahore and Islamabad). Delivery is NOT free.
+ * across all listed Lahore areas. Delivery is NOT free. Lahore only:
+ * Islamabad delivery was removed from the site on the owner's request
+ * (2026-12-11).
  * "Other ... Area" = fee confirmed on WhatsApp.
  */
 
@@ -36,39 +38,8 @@ export const DELIVERY_AREA_FEES: DeliveryAreaFee[] = [
   { area: "Other Lahore Area", fee: null },
 ];
 
-/** Islamabad delivery areas — vendor-confirmed same-day 2–5 hr delivery. */
-export const ISLAMABAD_AREA_FEES: DeliveryAreaFee[] = [
-  { area: "F-6, Islamabad", fee: 800 },
-  { area: "F-7, Islamabad", fee: 800 },
-  { area: "F-8, Islamabad", fee: 800 },
-  { area: "F-10, Islamabad", fee: 800 },
-  { area: "F-11, Islamabad", fee: 800 },
-  { area: "G-6, Islamabad", fee: 800 },
-  { area: "G-7, Islamabad", fee: 800 },
-  { area: "G-9, Islamabad", fee: 800 },
-  { area: "G-10, Islamabad", fee: 800 },
-  { area: "G-11, Islamabad", fee: 800 },
-  { area: "G-13, Islamabad", fee: 800 },
-  { area: "I-8, Islamabad", fee: 800 },
-  { area: "I-9, Islamabad", fee: 800 },
-  { area: "I-10, Islamabad", fee: 800 },
-  { area: "E-7, Islamabad", fee: 800 },
-  { area: "E-11, Islamabad", fee: 800 },
-  { area: "D-12, Islamabad", fee: 800 },
-  { area: "B-17, Islamabad", fee: 800 },
-  { area: "Blue Area, Islamabad", fee: 800 },
-  { area: "DHA, Islamabad", fee: 800 },
-  { area: "Bahria Town, Islamabad", fee: 800 },
-  { area: "Gulberg Greens, Islamabad", fee: 800 },
-  { area: "Bahria Enclave, Islamabad", fee: 800 },
-  { area: "Other Islamabad Area", fee: null },
-];
-
-/** All delivery areas across both cities. */
-export const ALL_DELIVERY_AREA_FEES: DeliveryAreaFee[] = [
-  ...DELIVERY_AREA_FEES,
-  ...ISLAMABAD_AREA_FEES,
-];
+/** All delivery areas. Lahore only (owner decision 2026-12-11). */
+export const ALL_DELIVERY_AREA_FEES: DeliveryAreaFee[] = [...DELIVERY_AREA_FEES];
 
 /** Optional order-value threshold for Rs. 800 delivery. null = no threshold. */
 export const FREE_DELIVERY_THRESHOLD: number | null = null;

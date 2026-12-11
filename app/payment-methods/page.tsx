@@ -38,7 +38,7 @@ const GUIDE: [string, string][] = [
   ],
   [
     "What you pay",
-    "The bouquet price plus a flat Rs. 800 delivery charge across listed areas of Lahore and Islamabad. For areas not listed, we confirm the fee on WhatsApp before you pay."
+    "The bouquet price plus a flat Rs. 800 delivery charge across listed areas of Lahore. For areas not listed, we confirm the fee on WhatsApp before you pay."
   ]
 ];
 const FAQS: { q: string; a: string }[] = [

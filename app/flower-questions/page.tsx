@@ -179,13 +179,13 @@ const GROUPS: Group[] = [
       },
       {
         q: "How much will my order cost in total?",
-        a: "Hand-tied bouquets start from Rs. 1,239, and delivery is a flat Rs. 800 across listed areas of Lahore and Islamabad. We confirm the total on WhatsApp before you pay.",
+        a: "Hand-tied bouquets start from Rs. 1,239, and delivery is a flat Rs. 800 across listed areas of Lahore. We confirm the total on WhatsApp before you pay.",
         link: ["/prices", "See the price guide"],
       },
       {
-        q: "Can I send flowers to Islamabad from Lahore, or from abroad?",
-        a: "Yes. We deliver in listed sectors of Islamabad through our local partner, and you can order from abroad with an international card or bank transfer.",
-        link: ["/flower-delivery-islamabad", "Islamabad flower delivery"],
+        q: "Can I send flowers to Lahore from abroad?",
+        a: "Yes. Order on our website or WhatsApp from the UK, USA, UAE or anywhere else, and pay with an international card or bank transfer. We send a photo before dispatch.",
+        link: ["/send-flowers-to-lahore-from-abroad", "Sending flowers from abroad"],
       },
       {
         q: "How can I see what I am sending before it is delivered?",
