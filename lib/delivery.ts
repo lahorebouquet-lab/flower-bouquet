@@ -75,6 +75,9 @@ export interface DeliverySlot {
   /** Slot start in 24h Lahore time — cutoff = start minus CUTOFF_HOURS. */
   startHour: number;
   startMinute: number;
+  /** Optional fixed order-by time (24h Lahore time) that replaces the 2-hour rule. */
+  cutoffHour?: number;
+  cutoffMinute?: number;
 }
 
 /** Hours before a slot starts after which it can't be booked for today. */
@@ -84,6 +87,8 @@ export const DELIVERY_SLOTS: DeliverySlot[] = [
   { id: "morning", label: "Morning Delivery", time: "10:00 AM – 1:00 PM", icon: "🌅", startHour: 10, startMinute: 0 },
   { id: "afternoon", label: "Afternoon Delivery", time: "1:00 PM – 5:00 PM", icon: "☀️", startHour: 13, startMinute: 0 },
   { id: "evening", label: "Evening Delivery", time: "5:00 PM – 9:00 PM", icon: "🌆", startHour: 17, startMinute: 0 },
+  // Same-day orders are taken until 10 PM, delivered within 90 minutes.
+  { id: "late", label: "Late Evening Delivery", time: "9:00 PM – 11:30 PM", icon: "🌃", startHour: 21, startMinute: 0, cutoffHour: 22, cutoffMinute: 0 },
   { id: "midnight", label: "Midnight Surprise Slot", time: "11:30 PM – 12:15 AM", icon: "🌙", startHour: 23, startMinute: 30 },
 ];
 
@@ -133,16 +138,20 @@ export function formatDeliveryDate(iso: string): string {
 export function isSlotAvailableToday(slot: DeliverySlot, now?: Date): boolean {
   const lahoreNow = now ?? getLahoreNow();
   const cutoff = new Date(lahoreNow);
-  cutoff.setHours(slot.startHour - SLOT_CUTOFF_HOURS, slot.startMinute, 0, 0);
+  if (slot.cutoffHour !== undefined) {
+    cutoff.setHours(slot.cutoffHour, slot.cutoffMinute ?? 0, 0, 0);
+  } else {
+    cutoff.setHours(slot.startHour - SLOT_CUTOFF_HOURS, slot.startMinute, 0, 0);
+  }
   return lahoreNow.getTime() < cutoff.getTime();
 }
 
 /** Human-readable order-by time for today's cutoff, e.g. "3:00 PM". */
 export function getSlotCutoffLabel(slot: DeliverySlot): string {
-  const h24 = slot.startHour - SLOT_CUTOFF_HOURS;
+  const h24 = slot.cutoffHour ?? slot.startHour - SLOT_CUTOFF_HOURS;
   const h = h24 % 12 === 0 ? 12 : h24 % 12;
   const ampm = h24 < 12 ? "AM" : "PM";
-  const mm = String(slot.startMinute).padStart(2, "0");
+  const mm = String(slot.cutoffHour !== undefined ? slot.cutoffMinute ?? 0 : slot.startMinute).padStart(2, "0");
   return `${h}:${mm} ${ampm}`;
 }
 
