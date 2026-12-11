@@ -20,7 +20,7 @@ export const metadata: Metadata = withSeo("/wedding-decoration-gulberg-lahore", 
 
 const FAQS = [
   { q: "What is the price of wedding decoration in Gulberg Lahore?", a: "Prices depend on the venue size and flower selection. Message us on WhatsApp (0310-4225974) with your event date and venue in Gulberg Lahore for a free instant quote." },
-  { q: "How early should I book wedding decoration in Gulberg Lahore?", a: "We recommend booking 1–2 weeks in advance for Gulberg Lahore, especially during wedding season (Nov–Feb). Last-minute bookings are sometimes possible — ask on WhatsApp." },
+  { q: "How far ahead should I book?", a: "Book 1 to 2 weeks ahead, especially during wedding season (Nov–Feb). Last-minute bookings are sometimes possible — ask on WhatsApp." },
   { q: "Do you provide fresh flowers for the decoration?", a: "Yes — 100% fresh flowers, arranged on the day of your event. We send setup photos on WhatsApp for your approval." },
   { q: "Which venues in Gulberg Lahore have you decorated?", a: "We decorate homes, farmhouses, marquees, hotels and event halls across Gulberg Lahore. Share your venue name on WhatsApp and we'll plan the setup." },
   { q: "Can I customize the colour theme?", a: "Absolutely. Share your outfit or theme colours on WhatsApp (0310-4225974) and our team matches the flowers and drapes to your theme." }
@@ -46,10 +46,10 @@ export default function Page() {
         </span>
         <h1 className="font-playfair text-3xl sm:text-4xl lg:text-5xl font-bold text-[#0B0B0B] leading-tight">Wedding Decoration in Gulberg Lahore</h1>
         <p className="text-[#2A2A2A] text-xs sm:text-sm leading-relaxed max-w-3xl">
-          Planning wedding decoration in <strong>Gulberg Lahore</strong>? Lahore Bouquet creates sophisticated floral stages and venue decoration for Gulberg marquees, hotels and event halls. Every setup uses <strong>100% fresh flowers</strong>, arranged on the day of your event — and we send you setup photos on WhatsApp for approval.
+          Yes, we do wedding decoration at homes and venues in <strong>Gulberg Lahore</strong>. Our team creates sophisticated floral stages and venue decoration for Gulberg marquees, hotels and event halls. Every setup uses <strong>100% fresh flowers</strong>, arranged on the day of your event — and we send you setup photos on WhatsApp for approval.
         </p>
         <p className="text-[#2A2A2A] text-xs sm:text-sm leading-relaxed max-w-3xl">
-          From intimate home functions to grand marquee events, our decoration team handles everything: fresh floral arrangements, balloon garlands, backdrop draping and table centerpieces. We serve homes, farmhouses, hotels and event venues across Gulberg Lahore, with free quotes and flexible slots — even during peak wedding season.
+          Gulberg I, II and III, Liberty and the Main Boulevard are close to our workshop, which makes last-minute touch-ups easier for functions here. For a hotel or banquet hall, share the hall name and the manager's number so our team can plan its setup slot with the venue.
         </p>
         <div className="flex flex-wrap gap-4 pt-2 text-xs text-[#2A2A2A]">
           <span className="flex items-center gap-1.5"><Sparkles className="w-4 h-4 text-[#8B1E2D]" /> 100% fresh flowers</span>

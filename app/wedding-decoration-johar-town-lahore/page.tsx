@@ -20,7 +20,7 @@ export const metadata: Metadata = withSeo("/wedding-decoration-johar-town-lahore
 
 const FAQS = [
   { q: "What is the price of wedding decoration in Johar Town Lahore?", a: "Prices depend on the venue size and flower selection. Message us on WhatsApp (0310-4225974) with your event date and venue in Johar Town Lahore for a free instant quote." },
-  { q: "How early should I book wedding decoration in Johar Town Lahore?", a: "We recommend booking 1–2 weeks in advance for Johar Town Lahore, especially during wedding season (Nov–Feb). Last-minute bookings are sometimes possible — ask on WhatsApp." },
+  { q: "How far ahead should I book?", a: "Book 1 to 2 weeks ahead, especially during wedding season (Nov–Feb). Last-minute bookings are sometimes possible — ask on WhatsApp." },
   { q: "Do you provide fresh flowers for the decoration?", a: "Yes — 100% fresh flowers, arranged on the day of your event. We send setup photos on WhatsApp for your approval." },
   { q: "Which venues in Johar Town Lahore have you decorated?", a: "We decorate homes, farmhouses, marquees, hotels and event halls across Johar Town Lahore. Share your venue name on WhatsApp and we'll plan the setup." },
   { q: "Can I customize the colour theme?", a: "Absolutely. Share your outfit or theme colours on WhatsApp (0310-4225974) and our team matches the flowers and drapes to your theme." }
@@ -46,10 +46,10 @@ export default function Page() {
         </span>
         <h1 className="font-playfair text-3xl sm:text-4xl lg:text-5xl font-bold text-[#0B0B0B] leading-tight">Wedding Decoration in Johar Town Lahore</h1>
         <p className="text-[#2A2A2A] text-xs sm:text-sm leading-relaxed max-w-3xl">
-          Planning wedding decoration in <strong>Johar Town Lahore</strong>? Lahore Bouquet creates elegant stage backdrops, fresh floral arches and entrance florals for Johar Town wedding venues, farmhouses and marquees. Every setup uses <strong>100% fresh flowers</strong>, arranged on the day of your event — and we send you setup photos on WhatsApp for approval.
+          Yes, we do wedding decoration at homes and venues in <strong>Johar Town Lahore</strong>. Our team creates elegant stage backdrops, fresh floral arches and entrance florals for Johar Town wedding venues, farmhouses and marquees. Every setup uses <strong>100% fresh flowers</strong>, arranged on the day of your event — and we send you setup photos on WhatsApp for approval.
         </p>
         <p className="text-[#2A2A2A] text-xs sm:text-sm leading-relaxed max-w-3xl">
-          From intimate home functions to grand marquee events, our decoration team handles everything: fresh floral arrangements, balloon garlands, backdrop draping and table centerpieces. We serve homes, farmhouses, hotels and event venues across Johar Town Lahore, with free quotes and flexible slots — even during peak wedding season.
+          We decorate functions across Johar Town Phases 1 and 2, around Emporium Mall and G1 Market, and in nearby Faisal Town. Send your block and a nearby landmark, and for a marquee or hall, the venue name and manager's number so we can plan the setup slot.
         </p>
         <div className="flex flex-wrap gap-4 pt-2 text-xs text-[#2A2A2A]">
           <span className="flex items-center gap-1.5"><Sparkles className="w-4 h-4 text-[#8B1E2D]" /> 100% fresh flowers</span>
