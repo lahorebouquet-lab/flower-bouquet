@@ -143,7 +143,7 @@ export default function ShadmanDeliveryPage() {
           <li><strong>Services Hospital:</strong> patient&apos;s full name, ward and room or bed number, and a phone number for someone with the patient.</li>
         </ul>
         <p className="text-xs text-[#2A2A2A] leading-relaxed">
-          Close by, we also deliver to <Link href="/delivery-areas/gulberg" className="text-[#8B1E2D] underline">Gulberg</Link>, <Link href="/delivery-areas/model-town" className="text-[#8B1E2D] underline">Model Town and Garden Town</Link> and <Link href="/delivery-areas/cantt" className="text-[#8B1E2D] underline">Cantt</Link>.
+          Close by, we also deliver to <Link href="/delivery-areas/gulberg" className="text-[#8B1E2D] underline">Gulberg</Link>, <Link href="/delivery-areas/model-town" className="text-[#8B1E2D] underline">Model Town</Link>, <Link href="/delivery-areas/garden-town" className="text-[#8B1E2D] underline">Garden Town</Link>, <Link href="/delivery-areas/mall-road" className="text-[#8B1E2D] underline">Mall Road</Link> and <Link href="/delivery-areas/cantt" className="text-[#8B1E2D] underline">Cantt</Link>.
         </p>
       </section>
 

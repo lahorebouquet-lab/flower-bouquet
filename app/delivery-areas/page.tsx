@@ -34,11 +34,11 @@ export const LAHORE_ZONES = [
   { name: "DHA Lahore (Phases 1 to 9)", time: "90 minutes", slug: "/delivery-areas/dha", highlight: "Phases 1–9, Sector Y, Raya, Phase 5 Commercial" },
   { name: "Gulberg (I, II & III)", time: "90 minutes", slug: "/delivery-areas/gulberg", highlight: "MM Alam Road, Main Boulevard, Mini Market, Liberty" },
   { name: "Bahria Town & Lake City", time: "90 minutes", slug: "/delivery-areas/bahria-town", highlight: "Sectors A–F, Safari Villas, Lake City Ring Road" },
-  { name: "Model Town & Garden Town", time: "90 minutes", slug: "/delivery-areas/model-town", highlight: "Blocks A to M, Model Town Link Road, Barkat Market" },
+  { name: "Model Town", time: "90 minutes", slug: "/delivery-areas/model-town", highlight: "Blocks A to M, Model Town Link Road, Barkat Market" },
   { name: "Johar Town & Faisal Town", time: "90 minutes", slug: "/delivery-areas/johar-town", highlight: "G1 Market, Shaukat Khanum, Emporium Mall, Kotha Pind" },
   { name: "Cantt & Cavalry Ground", time: "90 minutes", slug: "/delivery-areas/cantt", highlight: "Saddar, PAF Colony, Cavalry Commercial, CMH" },
   { name: "Askari Housing (Askari 1 to 11)", time: "90 minutes", slug: "/delivery-areas/askari", highlight: "Askari 1, 5, 9, 10, 11 (Bedian Road)" },
-  { name: "Wapda Town & Township", time: "90 minutes", slug: "/delivery-areas/wapda-town", highlight: "Chaudhary Chowk, College Road, Peco Road" },
+  { name: "Wapda Town", time: "90 minutes", slug: "/delivery-areas/wapda-town", highlight: "Chaudhary Chowk, College Road, Peco Road" },
   { name: "Lake City Lahore", time: "90 minutes", slug: "/delivery-areas/lake-city", highlight: "Golf Course, Downtown, Ring Road Interchange" },
   { name: "Valencia Town", time: "90 minutes", slug: "/delivery-areas/valencia-town", highlight: "Main Boulevard, Commercial Market" },
   { name: "EME Society", time: "90 minutes", slug: "/delivery-areas/eme-society", highlight: "Commercial Area, Multan Road Link" },
@@ -52,6 +52,13 @@ export const LAHORE_ZONES = [
   { name: "Iqbal Town", time: "90 minutes", slug: "/delivery-areas/iqbal-town", highlight: "Moon Market, Allama Iqbal Town Blocks" },
   { name: "Faisal Town", time: "90 minutes", slug: "/delivery-areas/faisal-town", highlight: "Residential Blocks, near Johar Town" },
   { name: "Shadman", time: "90 minutes", slug: "/delivery-areas/shadman", highlight: "Shadman Market, Jail Road, Services Hospital" },
+  { name: "Garden Town", time: "90 minutes", slug: "/delivery-areas/garden-town", highlight: "Barkat Market, New Garden Town, Ferozepur Road" },
+  { name: "Township", time: "90 minutes", slug: "/delivery-areas/township", highlight: "Sectors A1 to D, Akbar Chowk, College Road" },
+  { name: "Gulshan-e-Ravi", time: "90 minutes", slug: "/delivery-areas/gulshan-e-ravi", highlight: "All blocks, Bund Road, Multan Road side" },
+  { name: "Samanabad", time: "90 minutes", slug: "/delivery-areas/samanabad", highlight: "Samanabad Mor, Multan Road, towards Ichra" },
+  { name: "Muslim Town", time: "90 minutes", slug: "/delivery-areas/muslim-town", highlight: "Muslim Town Mor, Canal Road, PU New Campus" },
+  { name: "Mall Road & Upper Mall", time: "90 minutes", slug: "/delivery-areas/mall-road", highlight: "Hotels, offices, Ganga Ram, Mayo Hospital" },
+  { name: "Shalimar & Baghbanpura", time: "90 minutes", slug: "/delivery-areas/shalimar", highlight: "GT Road, UET, Shalimar Link Road" },
 ];
 
 export default function DeliveryAreasPage() {

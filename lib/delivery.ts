@@ -35,6 +35,11 @@ export const DELIVERY_AREA_FEES: DeliveryAreaFee[] = [
   { area: "Allama Iqbal Town, Lahore", fee: 800 },
   { area: "Shadman, Lahore", fee: 800 },
   { area: "Lake City, Lahore", fee: 800 },
+  { area: "Gulshan-e-Ravi, Lahore", fee: 800 },
+  { area: "Samanabad, Lahore", fee: 800 },
+  { area: "Muslim Town, Lahore", fee: 800 },
+  { area: "Mall Road & Upper Mall, Lahore", fee: 800 },
+  { area: "Shalimar & Baghbanpura, Lahore", fee: 800 },
   { area: "Other Lahore Area", fee: null },
 ];
 

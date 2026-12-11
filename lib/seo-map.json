@@ -1074,5 +1074,33 @@
   "/payment-methods": {
     "title": "Payment Methods | Bank Transfer, JazzCash, EasyPaisa",
     "description": "How to pay Lahore Bouquet: bank transfer, JazzCash, EasyPaisa and international cards. Cash on Delivery is not available. Order confirmed once paid."
+  },
+  "/delivery-areas/garden-town": {
+    "title": "Flower Delivery in Garden Town Lahore | Same-Day Bouquets",
+    "description": "Same-day flower delivery to Garden Town and New Garden Town Lahore, near Barkat Market and Ferozepur Road. Fresh bouquets, photo on WhatsApp first."
+  },
+  "/delivery-areas/township": {
+    "title": "Flower Delivery in Township Lahore | Same-Day Bouquets",
+    "description": "Same-day flower delivery to Township Lahore, all sectors and blocks near Akbar Chowk, College Road and Peco Road. Fresh bouquets, photo on WhatsApp."
+  },
+  "/delivery-areas/gulshan-e-ravi": {
+    "title": "Flower Delivery in Gulshan-e-Ravi Lahore | Same-Day Bouquets",
+    "description": "Same-day flower delivery to Gulshan-e-Ravi Lahore, all blocks between Bund Road and Multan Road. Fresh bouquets and cakes, photo on WhatsApp first."
+  },
+  "/delivery-areas/samanabad": {
+    "title": "Flower Delivery in Samanabad Lahore | Same-Day Bouquets",
+    "description": "Same-day flower delivery to Samanabad Lahore, near Samanabad Mor, Multan Road and Ichra. Fresh rose bouquets with a photo on WhatsApp first."
+  },
+  "/delivery-areas/muslim-town": {
+    "title": "Flower Delivery in Muslim Town Lahore | Same-Day Bouquets",
+    "description": "Same-day flower delivery to Muslim Town Lahore, near Muslim Town Mor, Canal Road and Wahdat Road. Fresh bouquets, photo on WhatsApp first."
+  },
+  "/delivery-areas/mall-road": {
+    "title": "Flower Delivery on Mall Road and Upper Mall Lahore",
+    "description": "Same-day flower delivery on Mall Road and Upper Mall Lahore: hotels, offices, Ganga Ram and Mayo Hospital. Fresh bouquets, photo on WhatsApp first."
+  },
+  "/delivery-areas/shalimar": {
+    "title": "Flower Delivery in Shalimar and Baghbanpura Lahore",
+    "description": "Same-day flower delivery to Shalimar, Baghbanpura and Mughalpura Lahore, along GT Road and Shalimar Link Road. Fresh bouquets, photo on WhatsApp."
   }
 }
