@@ -126,11 +126,12 @@ export default function FlowerJewelleryLahorePage() {
         </h1>
 
         <p className="text-[#2A2A2A] text-xs sm:text-sm leading-relaxed max-w-3xl">
+          <strong>Yes, we make fresh flower jewellery in Lahore for mehndi and nikkah, from Rs. 2,499. Order on WhatsApp with your event date.</strong> 
           Looking for <strong>fresh flower jewellery in Lahore</strong>? Lahore Bouquet handcrafts real-flower <strong>bridal chokers, gajra sets and mehndi jewellery</strong> — fragrant motia, red roses and baby's breath, made fresh on your event morning. From a Rs. 2,499 gajra set to a Rs. 4,499 bridal choker, delivered across DHA, Gulberg, Model Town, Johar Town, Bahria Town, Cantt and Wapda Town. Send your outfit photo on WhatsApp and we'll match the flowers to it — free.
         </p>
 
         <div className="flex flex-wrap gap-4 pt-2 text-xs text-[#2A2A2A]">
-          <span className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-[#8B1E2D]" /> Same-day 2–5 hour delivery</span>
+          <span className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-[#8B1E2D]" /> Same-day 90-minute delivery</span>
           <span className="flex items-center gap-1.5"><Camera className="w-4 h-4 text-[#C6A15B]" /> Photo approval on WhatsApp first</span>
           <span className="flex items-center gap-1.5"><Flower2 className="w-4 h-4 text-[#8B1E2D]" /> 100% real fresh flowers</span>
         </div>
@@ -207,7 +208,7 @@ export default function FlowerJewelleryLahorePage() {
       <section className="p-6 sm:p-8 rounded-2xl bg-white border border-[rgba(198,161,91,0.25)] shadow-sm space-y-4">
         <h2 className="font-playfair text-2xl font-bold text-[#0B0B0B]">Flower Jewellery Delivery Across Lahore</h2>
         <p className="text-xs sm:text-sm text-[#2A2A2A] leading-relaxed">
-          Fresh flower jewellery is made the same morning and delivered within 2–5 hours across <strong>DHA</strong> (all phases), <strong>Gulberg</strong>, <strong>Model Town</strong>, <strong>Johar Town</strong>, <strong>Bahria Town</strong>, <strong>Cantt</strong>, <strong>Wapda Town</strong> and <strong>Askari</strong>. For morning functions, order the night before and pick an early slot. Delivery is <strong>Rs. 800</strong> across all listed areas.
+          Fresh flower jewellery is made the same morning and delivered within 90 minutes across <strong>DHA</strong> (all phases), <strong>Gulberg</strong>, <strong>Model Town</strong>, <strong>Johar Town</strong>, <strong>Bahria Town</strong>, <strong>Cantt</strong>, <strong>Wapda Town</strong> and <strong>Askari</strong>. For morning functions, order the night before and pick an early slot. Delivery is <strong>Rs. 800</strong> across all listed areas.
         </p>
         <p className="text-xs sm:text-sm text-[#2A2A2A] leading-relaxed">
           Ordering from abroad? Brides' families in the <strong>UK, USA and UAE</strong> order jewellery sets for Lahore weddings every week — pay by international card, approve the photo on WhatsApp, and we'll handle the delivery.
@@ -220,7 +221,7 @@ export default function FlowerJewelleryLahorePage() {
         <ol className="space-y-3 text-xs sm:text-sm text-[#E5DED2] leading-relaxed list-decimal list-inside">
           <li><strong className="text-white">WhatsApp us:</strong> message <strong className="text-[#C6A15B]">0310-4225974</strong> with your outfit photo (for colour matching) plus the delivery address in Lahore.</li>
           <li><strong className="text-white">Approve the photo:</strong> we send a real photo of your jewellery set before dispatch — nothing leaves until you approve.</li>
-          <li><strong className="text-white">Pay & receive:</strong> pay by JazzCash, EasyPaisa, bank transfer or international card. Same-day delivery in 2–5 hours.</li>
+          <li><strong className="text-white">Pay & receive:</strong> pay by JazzCash, EasyPaisa, bank transfer or international card. Same-day delivery within 90 minutes.</li>
         </ol>
         <a
           href={whatsappLink("Hello Lahore Bouquet! I want to order fresh flower jewellery in Lahore.")}

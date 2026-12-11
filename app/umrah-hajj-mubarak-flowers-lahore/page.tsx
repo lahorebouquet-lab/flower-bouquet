@@ -44,7 +44,7 @@ const FAQS = [
   },
   {
     q: "How fast can you deliver Umrah Mubarak flowers?",
-    a: "Standard delivery takes 2 to 5 hours anywhere in Lahore after your order is confirmed. If you know the arrival date in advance, you can also schedule delivery for that exact day.",
+    a: "Standard delivery takes up to 90 minutes anywhere in Lahore after your order is confirmed. If you know the arrival date in advance, you can also schedule delivery for that exact day.",
   },
   {
     q: "Can I include a personalized Umrah Mubarak message?",
@@ -89,6 +89,7 @@ export default function UmrahHajjFlowersPage() {
             Umrah & Hajj Mubarak Flowers in Lahore
           </h1>
           <p className="text-[#BDBDBD] text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
+          <strong>Yes, we deliver Umrah and Hajj Mubarak flowers in Lahore to homes anywhere in Lahore, within 90 minutes or on the day they arrive.</strong> 
             Welcome your loved ones home from their blessed journey with elegant fresh flower
             bouquets — delivered same-day anywhere in Lahore.
           </p>

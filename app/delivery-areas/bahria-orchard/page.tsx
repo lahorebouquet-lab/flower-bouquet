@@ -10,22 +10,22 @@ import { withSeo } from "@/lib/seo";
 
 export const metadata: Metadata = withSeo("/delivery-areas/bahria-orchard", {
   title: {
-    absolute: "Flower Delivery in Bahria Orchard Lahore | Same-Day, 3–4 hrs",
+    absolute: "Flower Delivery in Bahria Orchard Lahore | Same-Day, 90 minutes",
   },
-  description: "Same-day flower delivery to Bahria Orchard Lahore — Phases 1–4 near Raiwind Road in 3–4 hours. Fresh roses, money bouquets, cakes &",
+  description: "Same-day flower delivery to Bahria Orchard Lahore — Phases 1–4 near Raiwind Road within 90 minutes. Fresh roses, money bouquets, cakes &",
   alternates: {
     canonical: `${SITE_URL}/delivery-areas/bahria-orchard`,
   },
   openGraph: {
-    title: "Flower Delivery in Bahria Orchard Lahore | Same-Day, 3–4 hrs",
-    description: "Same-day flower delivery to Bahria Orchard Lahore — Phases 1–4 near Raiwind Road in 3–4 hours. Fresh roses, money bouquets, cakes &",
+    title: "Flower Delivery in Bahria Orchard Lahore | Same-Day, 90 minutes",
+    description: "Same-day flower delivery to Bahria Orchard Lahore — Phases 1–4 near Raiwind Road within 90 minutes. Fresh roses, money bouquets, cakes &",
     url: `${SITE_URL}/delivery-areas/bahria-orchard`,
     images: [
       {
         url: `${SITE_URL}/og-image.jpg`,
         width: 1200,
         height: 630,
-        alt: "Flower Delivery in Bahria Orchard Lahore | Same-Day, 3–4 hrs",
+        alt: "Flower Delivery in Bahria Orchard Lahore | Same-Day, 90 minutes",
       },
     ],
   }
@@ -65,7 +65,7 @@ const bahriaOrchardFaqSchema = {
       name: "How long does flower delivery to Bahria Orchard take, and what is the fee?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Delivery to Bahria Orchard takes 3 to 4 hours with Rs. 800 delivery. Phase 1 and Phase 2 orders usually arrive fastest; Phases 3 and 4 take the full window during peak Raiwind Road traffic.",
+        text: "Delivery to Bahria Orchard takes up to 90 minutes with Rs. 800 delivery. Phase 1 and Phase 2 orders usually arrive fastest; Phases 3 and 4 take the full window during peak Raiwind Road traffic.",
       },
     },
     {
@@ -166,11 +166,11 @@ export default async function BahriaOrchardDeliveryPage() {
         </h1>
 
         <p className="text-[#2A2A2A] text-xs sm:text-sm leading-relaxed max-w-3xl">
-          Bahria Orchard spreads across Phases 1 to 4 near Raiwind Road, and our riders run these phases daily. Most orders arrive within 3 to 4 hours for a flat Rs. 800 delivery. Because Bahria security runs strict gate checks, share your phase, block and house number exactly, and pre-inform your guard. Our florists send you a photo on WhatsApp before your bouquet leaves. Order on WhatsApp at 0310-4225974 (9 AM–1 AM), then pay by JazzCash, EasyPaisa, bank transfer or international card.
+          Bahria Orchard spreads across Phases 1 to 4 near Raiwind Road, and our riders run these phases daily. Orders arrive within 90 minutes for a flat Rs. 800 delivery. Because Bahria security runs strict gate checks, share your phase, block and house number exactly, and pre-inform your guard. Our florists send you a photo on WhatsApp before your bouquet leaves. Order on WhatsApp at 0310-4225974 (9 AM–1 AM), then pay by JazzCash, EasyPaisa, bank transfer or international card.
         </p>
 
         <div className="flex flex-wrap gap-4 pt-2 text-xs text-[#2A2A2A]">
-          <span className="flex items-center gap-1.5"><Clock className="w-4 h-4 text-[#8B1E2D]" /> 3 to 4 hours • Rs. 800 delivery</span>
+          <span className="flex items-center gap-1.5"><Clock className="w-4 h-4 text-[#8B1E2D]" /> 90 minutes • Rs. 800 delivery</span>
           <span className="flex items-center gap-1.5"><Camera className="w-4 h-4 text-[#C6A15B]" /> Photo on WhatsApp before it leaves</span>
           <a
             href="https://wa.me/923104225974?text=Hello%20Lahore%20Bouquet!%20I%20would%20like%20to%20order%20flowers%20to%20Bahria%20Orchard%20Lahore."
@@ -202,7 +202,7 @@ export default async function BahriaOrchardDeliveryPage() {
         </div>
         <ul className="space-y-2 text-xs text-[#2A2A2A] list-disc list-inside leading-relaxed">
           <li><strong>Delivery fee: Rs. 800</strong> — across Bahria Orchard Phases 1 to 4 and the commercial areas.</li>
-          <li><strong>Delivery time: 3 to 4 hours</strong>, 7 days a week, 9 AM to 1 AM. Phase 1–2 orders are usually fastest; Phases 3–4 take the full window in peak traffic.</li>
+          <li><strong>Delivery time: within 90 minutes</strong>, 7 days a week, 9 AM to 1 AM. Phase 1–2 orders are usually fastest; Phases 3–4 take the full window in peak traffic.</li>
           <li><strong>Midnight slot:</strong> 11:30 PM–12:15 AM, with Rs. 800 delivery. Reserve on WhatsApp by the evening so we can coordinate gate entry.</li>
           <li><strong>Payments:</strong> JazzCash, EasyPaisa, bank transfer and international cards.</li>
           <li><strong>Prices start at Rs. 1,239.</strong> Call or WhatsApp <strong>0310-4225974</strong> and our florists will confirm your slot instantly.</li>
@@ -243,7 +243,7 @@ export default async function BahriaOrchardDeliveryPage() {
         <div className="divide-y divide-[rgba(198,161,91,0.25)]">
           <div className="py-3 space-y-1">
             <h3 className="text-xs sm:text-sm font-bold text-[#0B0B0B]">How long does flower delivery to Bahria Orchard take, and what is the fee?</h3>
-            <p className="text-xs text-[#2A2A2A] leading-relaxed">Delivery to Bahria Orchard takes 3 to 4 hours with Rs. 800 delivery. Phase 1 and Phase 2 orders usually arrive fastest; Phases 3 and 4 take the full window during peak Raiwind Road traffic.</p>
+            <p className="text-xs text-[#2A2A2A] leading-relaxed">Delivery to Bahria Orchard takes up to 90 minutes with Rs. 800 delivery. Phase 1 and Phase 2 orders usually arrive fastest; Phases 3 and 4 take the full window during peak Raiwind Road traffic.</p>
           </div>
           <div className="py-3 space-y-1">
             <h3 className="text-xs sm:text-sm font-bold text-[#0B0B0B]">Which Bahria Orchard phases do you cover?</h3>
@@ -281,7 +281,7 @@ export default async function BahriaOrchardDeliveryPage() {
         <ol className="space-y-3 text-xs text-[#2A2A2A] leading-relaxed list-decimal list-inside">
           <li><strong>Tell us what you need.</strong> Browse the bouquets below or message <strong>0310-4225974</strong> on WhatsApp (open 9 AM–1 AM daily) with your phase, block, house number, the occasion and your budget. Our florists will suggest fresh options starting at Rs. 1,239.</li>
           <li><strong>Approve the photo.</strong> We tie your bouquet fresh and send you a photo on WhatsApp before the rider leaves. Nothing ships until you reply it looks perfect — ask for tweaks and we redo it.</li>
-          <li><strong>Pay your way and receive.</strong> Pay by JazzCash, EasyPaisa, bank transfer or an international card. The rider reaches your phase within 3–4 hours for the Rs. 800 fee — or in the midnight slot.</li>
+          <li><strong>Pay your way and receive.</strong> Pay by JazzCash, EasyPaisa, bank transfer or an international card. The rider reaches your phase within 90 minutes for the Rs. 800 fee — or in the midnight slot.</li>
         </ol>
       </section>
 
@@ -310,15 +310,15 @@ export default async function BahriaOrchardDeliveryPage() {
         <div className="grid sm:grid-cols-3 gap-3">
           <Link href="/delivery-areas/al-kabir-town" className="p-4 rounded-xl border border-[rgba(198,161,91,0.25)] hover:border-[#8B1E2D] transition-colors space-y-1">
             <p className="text-xs sm:text-sm font-bold text-[#8B1E2D]">Al Kabir Town →</p>
-            <p className="text-xs text-[#2A2A2A]">Rs. 800 • 3–4 hours. Phase 1 & 2 near Raiwind Road.</p>
+            <p className="text-xs text-[#2A2A2A]">Rs. 800 • 90 minutes. Phase 1 & 2 near Raiwind Road.</p>
           </Link>
           <Link href="/delivery-areas/raiwind-road" className="p-4 rounded-xl border border-[rgba(198,161,91,0.25)] hover:border-[#8B1E2D] transition-colors space-y-1">
             <p className="text-xs sm:text-sm font-bold text-[#8B1E2D]">Raiwind Road →</p>
-            <p className="text-xs text-[#2A2A2A]">Rs. 800 • 3–4 hours. Raiwind Road corridor.</p>
+            <p className="text-xs text-[#2A2A2A]">Rs. 800 • 90 minutes. Raiwind Road corridor.</p>
           </Link>
           <Link href="/delivery-areas/lake-city" className="p-4 rounded-xl border border-[rgba(198,161,91,0.25)] hover:border-[#8B1E2D] transition-colors space-y-1">
             <p className="text-xs sm:text-sm font-bold text-[#8B1E2D]">Lake City →</p>
-            <p className="text-xs text-[#2A2A2A]">Rs. 800 • 3–4 hours. Golf course & Downtown commercial.</p>
+            <p className="text-xs text-[#2A2A2A]">Rs. 800 • 90 minutes. Golf course & Downtown commercial.</p>
           </Link>
         </div>
       </section>

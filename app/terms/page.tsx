@@ -68,7 +68,7 @@ export default function TermsPage() {
       <section className="space-y-3">
         <h2 className="font-playfair text-xl font-bold text-[#0B0B0B]">2. Delivery</h2>
         <p className="text-sm leading-relaxed">
-          We deliver across Lahore, typically within 2–5 hours for same-day orders placed before our daily cutoff. Delivery times may vary by area, stock availability and order volume, especially on Valentine's Day, Eid and Mother's Day. Please provide a complete address and an reachable phone number for the recipient.
+          We deliver across Lahore, within 90 minutes for same-day orders placed before our daily cutoff. Delivery times may vary by area, stock availability and order volume, especially on Valentine's Day, Eid and Mother's Day. Please provide a complete address and an reachable phone number for the recipient.
         </p>
       </section>
 

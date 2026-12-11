@@ -25,12 +25,34 @@ function resolveImage(img: any): string {
   return FALLBACK_IMAGE;
 }
 
-/** Normalize a fetched product's image/gallery to real URLs. */
-function normalizeProductImages<T extends { image?: any; gallery?: any }>(p: T): T {
+/**
+ * Older product descriptions in the CMS still quote delivery as "in 2 to 4
+ * hours". Delivery is now within 90 minutes everywhere, so rewrite only those
+ * delivery-time phrases (a "deliver..." word must come just before them).
+ */
+function fixDeliveryTime(text: any): any {
+  if (typeof text !== "string") return text;
+  return text.replace(
+    /(deliver[a-z]*[^.]{0,40}?)\b(?:in|within)\s+\d+(?:\.\d+)?\s*(?:to|–|-)\s*\d+\s*hours?\b/gi,
+    "$1within 90 minutes"
+  );
+}
+
+/**
+ * Normalize a fetched product: real image URLs, current delivery time, and no
+ * star rating or review count. The per-product rating fields were typed in by
+ * hand, not counted from real reviews, so they are not shown or used in schema.
+ * Real customer reviews come from the separate review documents.
+ */
+function normalizeProductImages<T extends { image?: any; gallery?: any; desc?: any; stems?: any; rating?: any; reviewCount?: any }>(p: T): T {
   return {
     ...p,
     image: resolveImage(p.image),
     gallery: Array.isArray(p.gallery) ? p.gallery.map(resolveImage) : p.gallery,
+    desc: fixDeliveryTime(p.desc),
+    stems: fixDeliveryTime(p.stems),
+    rating: undefined,
+    reviewCount: 0,
   };
 }
 

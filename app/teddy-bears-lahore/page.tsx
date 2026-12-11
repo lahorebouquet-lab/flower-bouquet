@@ -126,11 +126,12 @@ export default function TeddyBearsLahorePage() {
         </h1>
 
         <p className="text-[#2A2A2A] text-xs sm:text-sm leading-relaxed max-w-3xl">
+          <strong>Yes, we deliver teddy bears in Lahore, from small cuddle bears to 6-foot giants, on their own or with flowers, within 90 minutes.</strong> 
           Looking for a <strong>teddy bear in Lahore</strong>? Lahore Bouquet delivers soft, premium-quality teddy bears — from cute 1.5-feet cuddle bears to jaw-dropping <strong>6-feet giant teddy bears</strong> — across DHA, Gulberg, Model Town, Johar Town, Bahria Town, Cantt, Wapda Town and Askari. Pair them with fresh roses, chocolates or a birthday cake, and make it a midnight surprise they'll never forget. Every teddy is quality-checked, fluffed and photographed for your WhatsApp approval before dispatch.
         </p>
 
         <div className="flex flex-wrap gap-4 pt-2 text-xs text-[#2A2A2A]">
-          <span className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-[#8B1E2D]" /> Same-day 2–5 hour delivery</span>
+          <span className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-[#8B1E2D]" /> Same-day 90-minute delivery</span>
           <span className="flex items-center gap-1.5"><Camera className="w-4 h-4 text-[#C6A15B]" /> Photo approval on WhatsApp first</span>
           <span className="flex items-center gap-1.5"><MoonStar className="w-4 h-4 text-[#8B1E2D]" /> Midnight delivery 11:30 PM – 12:15 AM</span>
         </div>
@@ -207,7 +208,7 @@ export default function TeddyBearsLahorePage() {
       <section className="p-6 sm:p-8 rounded-2xl bg-white border border-[rgba(198,161,91,0.25)] shadow-sm space-y-4">
         <h2 className="font-playfair text-2xl font-bold text-[#0B0B0B]">Teddy Bear Delivery Across Lahore</h2>
         <p className="text-xs sm:text-sm text-[#2A2A2A] leading-relaxed">
-          We deliver teddy bears to every corner of Lahore. Standard sizes (small to large) go out the same day in 2–5 hours across <strong>DHA</strong> (all phases), <strong>Gulberg</strong>, <strong>Model Town</strong>, <strong>Johar Town</strong>, <strong>Bahria Town</strong>, <strong>Cantt</strong>, <strong>Wapda Town</strong> and <strong>Askari</strong>. Giant 6-feet bears need a day's notice and travel in protective covering with a dedicated rider so they arrive spotless. Delivery is a flat <strong>Rs. 800</strong> across all listed areas; for unlisted areas the fee is shown before you confirm — never added silently at checkout.
+          We deliver teddy bears to every corner of Lahore. Standard sizes (small to large) go out the same day within 90 minutes across <strong>DHA</strong> (all phases), <strong>Gulberg</strong>, <strong>Model Town</strong>, <strong>Johar Town</strong>, <strong>Bahria Town</strong>, <strong>Cantt</strong>, <strong>Wapda Town</strong> and <strong>Askari</strong>. Giant 6-feet bears need a day's notice and travel in protective covering with a dedicated rider so they arrive spotless. Delivery is a flat <strong>Rs. 800</strong> across all listed areas; for unlisted areas the fee is shown before you confirm — never added silently at checkout.
         </p>
         <p className="text-xs sm:text-sm text-[#2A2A2A] leading-relaxed">
           Ordering from abroad? We deliver teddy bear surprises for overseas Pakistanis every week — pay by international card from the <strong>UK, USA or UAE</strong>, approve the photo on WhatsApp, and we'll handle the Lahore delivery, including midnight slots. Many parents in Dubai and London order giant teddies for their kids' birthdays back home; the look on a child's face when a 6-feet bear walks through the door is worth every rupee.
@@ -220,7 +221,7 @@ export default function TeddyBearsLahorePage() {
         <ol className="space-y-3 text-xs sm:text-sm text-[#E5DED2] leading-relaxed list-decimal list-inside">
           <li><strong className="text-white">WhatsApp us:</strong> message <strong className="text-[#C6A15B]">0310-4225974</strong> with the size you want (or send a reference photo) plus the delivery address in Lahore.</li>
           <li><strong className="text-white">Approve the photo:</strong> we send a real photo of your teddy (and combo items) before dispatch — nothing leaves until you approve.</li>
-          <li><strong className="text-white">Pay & receive:</strong> pay by JazzCash, EasyPaisa, bank transfer or international card. Same-day delivery in 2–5 hours; midnight slot on request.</li>
+          <li><strong className="text-white">Pay & receive:</strong> pay by JazzCash, EasyPaisa, bank transfer or international card. Same-day delivery within 90 minutes; midnight slot on request.</li>
         </ol>
         <a
           href={whatsappLink("Hello Lahore Bouquet! I want to order a teddy bear in Lahore.")}

@@ -165,7 +165,7 @@ export default function CartDrawer() {
                 <div className="space-y-3.5">
                   <div className="p-3 rounded-xl bg-white border border-[rgba(198,161,91,0.30)] text-xs text-[#2A2A2A] flex items-center gap-2.5 shadow-xs">
                     <Truck className="w-4 h-4 flex-shrink-0 text-[#8B1E2D]" />
-                    <span><strong className="text-[#0B0B0B]">{DELIVERY_POLICY_LINE}</strong> — 2–5 hour express.</span>
+                    <span><strong className="text-[#0B0B0B]">{DELIVERY_POLICY_LINE}</strong> — 90-minute express.</span>
                   </div>
 
                   {cart.map((item) => {

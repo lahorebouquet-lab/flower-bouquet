@@ -125,6 +125,7 @@ export default async function LilyBouquetLahorePage() {
             Lily Bouquet in Lahore — Elegant &amp; Made to Order
           </h1>
           <p className="text-[#F8F3EA]/90 text-sm sm:text-base leading-relaxed font-light">
+          <strong>Yes, we deliver lily bouquets in Lahore when lilies are in stock. Message us on WhatsApp to check today&apos;s lilies before you order.</strong> 
             Lilies are the flower of quiet elegance — chosen for <strong>sympathy, get-well wishes</strong>, and refined celebrations.
             Because lilies are a premium, short-season stem in Lahore, we prepare lily bouquets <strong>to order</strong> rather than
             holding old stock: message us on WhatsApp, we confirm today&apos;s availability and price, hand-tie your bouquet fresh,
@@ -134,7 +135,7 @@ export default async function LilyBouquetLahorePage() {
             <a href="tel:+923104225974" className="text-[#C6A15B] font-semibold hover:underline">0310-4225974</a>.
           </p>
           <div className="flex flex-wrap gap-4 pt-3 text-xs text-white/80">
-            <span className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-[#C6A15B]" /> Delivery in 2 to 5 hours</span>
+            <span className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-[#C6A15B]" /> Delivery within 90 minutes</span>
             <span className="flex items-center gap-1.5"><Camera className="w-4 h-4 text-[#C6A15B]" /> Live WhatsApp photo before dispatch</span>
             <span className="flex items-center gap-1.5"><Droplets className="w-4 h-4 text-[#C6A15B]" /> Made to order — fresh stems only</span>
           </div>

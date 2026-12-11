@@ -123,7 +123,7 @@ export default function PricesClient() {
             </h1>
 
             <p className="text-[#F8F3EA]/90 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
-              Looking for <Link href="/bouquets" className="underline font-semibold">bouquets in Lahore</Link>? At Lahore Bouquet, the flower bouquet price in Lahore starts from <strong>Rs. 1,239</strong> for a small hand-tied bunch, with medium rose bouquets at <strong>Rs. 2,600–3,800</strong> and a large signature rose bouquet at <strong>Rs. 7,499</strong>. Sunflower bouquets start at Rs. 1,699 and chocolate bouquets at Rs. 3,800. All bouquets are arranged fresh to order with same-day delivery across Lahore. Want to understand how the flower market sets its prices? Read our <Link href="/blog/phool-mandi-lahore-flower-prices-2026" className="underline font-semibold">Phool Mandi flower price guide</Link>. Shopping on a budget? See <Link href="/bouquets-under-2000" className="underline font-semibold">bouquets under Rs. 2,000</Link>. <em>Last updated: November 2026</em>.
+              <strong>A flower bouquet in Lahore costs from Rs. 1,239 at Lahore Bouquet, delivered the same day within 90 minutes.</strong> For <Link href="/bouquets" className="underline font-semibold">bouquets in Lahore</Link>, that Rs. 1,239 buys a small hand-tied bunch, with medium rose bouquets at <strong>Rs. 2,600–3,800</strong> and a large signature rose bouquet at <strong>Rs. 7,499</strong>. Sunflower bouquets start at Rs. 1,699 and chocolate bouquets at Rs. 3,800. All bouquets are arranged fresh to order with same-day delivery across Lahore. Want to understand how the flower market sets its prices? Read our <Link href="/blog/phool-mandi-lahore-flower-prices-2026" className="underline font-semibold">Phool Mandi flower price guide</Link>. Shopping on a budget? See <Link href="/bouquets-under-2000" className="underline font-semibold">bouquets under Rs. 2,000</Link> or <Link href="/bouquets-under-3000" className="underline font-semibold">under Rs. 3,000</Link>, and our <Link href="/blog/rose-bouquet-price-pakistan-2026" className="underline font-semibold">rose bouquet price guide</Link>. <em>Last updated: November 2026</em>.
             </p>
           </div>
 
@@ -131,7 +131,7 @@ export default function PricesClient() {
           <div className="pt-2 flex flex-wrap items-center justify-center gap-3 sm:gap-6 text-xs text-white/80">
             <div className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/[0.06] border border-white/10">
               <Clock className="w-3.5 h-3.5 text-[#C6A15B]" />
-              <span>2–5h Express Same-Day Delivery</span>
+              <span>90 minutes Express Same-Day Delivery</span>
             </div>
             <div className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/[0.06] border border-white/10">
               <ShieldCheck className="w-3.5 h-3.5 text-[#C6A15B]" />
@@ -579,7 +579,7 @@ export default function PricesClient() {
             Delivery Areas in Lahore
           </h2>
           <p className="text-xs text-[#2A2A2A]">
-            Same-day 2–5 hours express dispatch across all major residential and commercial sectors in Lahore.
+            Same-day 90-minute express dispatch across all major residential and commercial sectors in Lahore.
           </p>
         </div>
 

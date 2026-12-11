@@ -133,7 +133,7 @@ const FAQS = [
   },
   {
     q: "When should I order for same-day or midnight delivery in Lahore?",
-    a: "For same-day delivery, order before 4:00 PM and your bouquet arrives within 2 to 5 hours. For a midnight birthday surprise, the slot is 11:30 PM–12:15 AM and must be booked before 8:00 PM. Delivery is Rs. 800 across listed Lahore areas, including DHA, Gulberg, Model Town, Johar Town and Bahria Town.",
+    a: "For same-day delivery, order by 10:00 PM and your bouquet arrives within 90 minutes. For a midnight birthday surprise, the slot is 11:30 PM–12:15 AM and must be booked before 8:00 PM. Delivery is Rs. 800 across listed Lahore areas, including DHA, Gulberg, Model Town, Johar Town and Bahria Town.",
   },
 ];
 
@@ -183,6 +183,7 @@ export default async function BestBouquetInLahorePage() {
               Best Bouquet in Lahore: How to Choose One They&apos;ll Actually Love
             </h1>
             <p className="text-sm sm:text-base text-[#2A2A2A] leading-relaxed max-w-2xl mx-auto">
+          <strong>The best bouquet in Lahore is a fresh one that suits the occasion and arrives on time. Ours are hand-tied on the day from Rs. 1,239 and delivered within 90 minutes, with a photo on WhatsApp before they leave.</strong> 
               &ldquo;Best&rdquo; is not the biggest bunch or the highest price. In Lahore, the best bouquet is the one that arrives fresh, suits the occasion, and looks like the photo you were promised. This guide explains how to judge a bouquet before you pay — what to check, what each budget honestly buys, and our real picks for the occasions that matter.
             </p>
             <div className="flex flex-wrap gap-3 justify-center pt-2">
@@ -228,7 +229,7 @@ export default async function BestBouquetInLahorePage() {
                 {
                   icon: <Clock size={20} />,
                   title: "Short time between tying and doorstep",
-                  text: "Flowers fade by the hour once cut. Order before 4:00 PM and your bouquet is delivered the same day within 2 to 5 hours — not carried over to tomorrow.",
+                  text: "Flowers fade by the hour once cut. Order by 10:00 PM and your bouquet is delivered the same day within 90 minutes — not carried over to tomorrow.",
                 },
                 {
                   icon: <Wallet size={20} />,
@@ -342,7 +343,7 @@ export default async function BestBouquetInLahorePage() {
                 },
                 {
                   q: "How fast will it reach them, and what is the cut-off?",
-                  a: "Order before 4:00 PM for same-day delivery in 2 to 5 hours. Midnight surprises (11:30 PM–12:15 AM) are booked before 8:00 PM.",
+                  a: "Order by 10:00 PM for same-day delivery within 90 minutes. Midnight surprises (11:30 PM–12:15 AM) are booked before 8:00 PM.",
                 },
                 {
                   q: "Is delivery (Rs. 800) in my area?",
@@ -425,7 +426,7 @@ export default async function BestBouquetInLahorePage() {
               Still Deciding? Tell Us the Occasion
             </h2>
             <p className="text-white/90 max-w-xl mx-auto">
-              Message us the occasion and your budget on WhatsApp — we will suggest two or three real options with photos, and deliver today if you order before 4:00 PM.
+              Message us the occasion and your budget on WhatsApp — we will suggest two or three real options with photos, and deliver today if you order by 10:00 PM.
             </p>
             <div className="flex flex-wrap gap-3 justify-center">
               <a
@@ -444,7 +445,7 @@ export default async function BestBouquetInLahorePage() {
               </a>
             </div>
             <p className="text-sm text-white/70 flex items-center justify-center gap-2">
-              <Truck size={14} /> Same-day delivery in 2–5 hours
+              <Truck size={14} /> Same-day delivery within 90 minutes
               <span aria-hidden="true">·</span>
               <MapPin size={14} /> Across Lahore
               <span aria-hidden="true">·</span>

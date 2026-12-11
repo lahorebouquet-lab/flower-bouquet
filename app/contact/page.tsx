@@ -95,6 +95,7 @@ export default function ContactPage() {
           </h1>
 
           <p className="text-[#2A2A2A] max-w-2xl mx-auto text-sm sm:text-base leading-relaxed">
+          <strong>You can reach Lahore Bouquet on WhatsApp or by phone at 0310-4225974, every day from 9 AM to 1 AM.</strong> 
             Send us a WhatsApp message or call our helpline. A real florist will answer your questions and take custom bouquet orders.
           </p>
 
@@ -224,7 +225,7 @@ export default function ContactPage() {
         <div className="p-8 rounded-2xl bg-white border border-[#E5DED2] space-y-4 shadow-xs">
           <div className="space-y-1">
             <h2 className="font-playfair text-xl font-bold text-[#0B0B0B]">Same-Day Delivery Sectors Across Lahore</h2>
-            <p className="text-xs text-[#2A2A2A]">Delivering in air-conditioned vans in 2 to 5 hours:</p>
+            <p className="text-xs text-[#2A2A2A]">Delivering in air-conditioned vans within 90 minutes:</p>
           </div>
           <div className="flex flex-wrap gap-2 pt-1">
             {LAHORE_AREAS.map((area) => (

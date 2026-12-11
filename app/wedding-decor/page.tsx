@@ -144,6 +144,7 @@ export default async function WeddingDecorPage() {
           </h1>
 
           <p className="text-[#F8F3EA]/90 text-xs sm:text-sm leading-relaxed font-light">
+          <strong>Yes, we do wedding room and car decoration in Lahore, from Rs. 6,500. Book a few days ahead in wedding season.</strong> 
             Make your wedding unforgettable with fresh bridal room decoration, traditional masehri designs, and elegant wedding car decoration. Lahore Bouquet provides complete on-site floral styling across Lahore—including DHA, Gulberg, Bahria Town, and Model Town—using fragrant red roses, motia, and imported orchids. Prices start from <strong>Rs. 6,500</strong> for car decoration and <strong>Rs. 12,000</strong> for bridal room canopies.
           </p>
 
@@ -215,7 +216,7 @@ export default async function WeddingDecorPage() {
         <p className="text-xs sm:text-sm text-[#2A2A2A] leading-relaxed max-w-3xl">
           Our <strong>bridal room decoration in Lahore</strong> turns the couple&apos;s first night into something
           unforgettable. We create romantic canopy drapes over the bed, fresh rose petal trails, scented
-          candle arrangements and floral headboard styling — completed discreetly in 2–3 hours while the
+          candle arrangements and floral headboard styling — completed discreetly within 90 minutes while the
           wedding events are underway. Packages start from <strong>Rs. 14,500</strong>, and every setup is
           customised to your room size, colour theme and budget. Share a photo of your room on WhatsApp
           at +92 310 4225974 for an exact quote the same day.
@@ -284,6 +285,10 @@ export default async function WeddingDecorPage() {
           { href: "/blog/wedding-decoration-cost-lahore-2026", label: "Wedding decoration cost" },
           { href: "/flower-jewellery-lahore", label: "Floral jewellery" },
           { href: "/garlands-lahore", label: "Garlands" },
+          { href: "/wedding-decoration-dha-lahore", label: "Wedding decoration in DHA" },
+          { href: "/wedding-decoration-gulberg-lahore", label: "Wedding decoration in Gulberg" },
+          { href: "/wedding-decoration-bahria-town-lahore", label: "Wedding decoration in Bahria Town" },
+          { href: "/wedding-decoration-johar-town-lahore", label: "Wedding decoration in Johar Town" },
         ]}
       />
     </main>

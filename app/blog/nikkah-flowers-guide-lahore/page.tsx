@@ -47,7 +47,7 @@ const FAQS = [
   },
   {
     q: "Can I get fresh gajray on the nikkah morning?",
-    a: "Yes. Gajray are made fresh on the event morning from that day's jasmine and roses, and delivered within 2–5 hours anywhere in Lahore. For large family orders (10+ pairs), order the evening before."
+    a: "Yes. Gajray are made fresh on the event morning from that day's jasmine and roses, and delivered within 90 minutes anywhere in Lahore. For large family orders (10+ pairs), order the evening before."
   }
 ];
 

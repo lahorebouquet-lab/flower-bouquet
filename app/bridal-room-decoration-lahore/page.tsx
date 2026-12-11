@@ -142,6 +142,7 @@ export default function BridalRoomDecorationLahorePage() {
         </h1>
 
         <p className="text-[#2A2A2A] text-xs sm:text-sm leading-relaxed max-w-3xl">
+          <strong>Yes, we decorate bridal rooms in homes and hotels across Lahore, starting at Rs. 7,999. Book 2 to 3 days ahead, or a week ahead on wedding-season weekends.</strong> 
           Make the wedding night unforgettable with <strong>bridal room decoration in Lahore</strong>. Lahore Bouquet's team creates rose-petal beds, draped canopies, fairy-light ceilings and candle-lit ambience — at your home or hotel suite, anywhere in <strong>DHA, Gulberg, Model Town, Johar Town, Bahria Town, Cantt or Wapda Town</strong>. Décor setups start at <strong>Rs. 7,999</strong>. We arrive hours before, set up everything, and leave the room photo-ready. Share your theme on WhatsApp for an instant custom quote.
         </p>
 

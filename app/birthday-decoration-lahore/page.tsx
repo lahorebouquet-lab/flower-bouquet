@@ -40,7 +40,7 @@ const FAQS = [
   },
   {
     q: "Do you provide helium balloons in Lahore?",
-    a: "Yes. We arrange helium balloon bunches in chrome, pastel and confetti styles, including number and letter foil balloons. Helium balloons can be added to any birthday decoration package or ordered on their own with 2–5 hour delivery across Lahore.",
+    a: "Yes. We arrange helium balloon bunches in chrome, pastel and confetti styles, including number and letter foil balloons. Helium balloons can be added to any birthday decoration package or ordered on their own with 90-minute delivery across Lahore.",
   },
   {
     q: "Can you decorate at home for a surprise birthday?",
@@ -48,7 +48,7 @@ const FAQS = [
   },
   {
     q: "How early should I book birthday decoration?",
-    a: "For weekends and peak dates, book 2–3 days in advance. For simple balloon setups on weekdays, same-day booking is usually possible if you message us before 4 PM.",
+    a: "For weekends and peak dates, book 2–3 days in advance. For simple balloon setups on weekdays, same-day booking is usually possible if you message us early in the day.",
   },
   {
     q: "Which areas of Lahore do you cover for decoration?",
@@ -149,6 +149,7 @@ export default function BirthdayDecorationLahorePage() {
           Birthday Decoration in Lahore
         </h1>
         <p className="text-sm sm:text-base leading-relaxed max-w-3xl">
+          <strong>Yes, we decorate homes, offices and venues for birthdays anywhere in Lahore, with packages from Rs. 4,999. Book on WhatsApp 1 to 2 weeks ahead for weekends.</strong> 
           Turn any home into a celebration with our <strong>birthday decoration service in Lahore</strong>.
           From <strong>helium balloon bunches</strong> and balloon garland backdrops to fresh-flower
           styling and LED-lit surprise setups, our team decorates your space in 1–2 hours while you
@@ -225,7 +226,7 @@ export default function BirthdayDecorationLahorePage() {
           <ol className="text-xs sm:text-sm leading-relaxed space-y-2 list-decimal list-inside">
             <li>Message us on WhatsApp with your date, area and budget.</li>
             <li>We confirm your package and decoration theme.</li>
-            <li>Our team arrives 2–3 hours before party time and sets up everything.</li>
+            <li>Our team arrives 90 minutes before party time and sets up everything.</li>
             <li>You walk into a ready celebration — we handle the rest.</li>
           </ol>
         </div>

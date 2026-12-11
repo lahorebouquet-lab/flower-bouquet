@@ -34,7 +34,7 @@ export const metadata: Metadata = withSeo("/occasions/anniversary", {
 const GUIDE_TITLE = "Choosing Anniversary Flowers in Lahore";
 const GUIDE: [string, string][] = [
   ["Match the flowers to the milestone", "For an early anniversary, a hand-tied red rose bouquet from around Rs. 1,499 says it simply. For a bigger year, a large arrangement (our signature bouquets go up to Rs. 7,499) or a 50-rose bouquet makes more of a statement. Many couples send one rose for every year they have been together."],
-  ["Plan the surprise timing", "Orders placed before 4 PM Pakistan time are delivered the same day, usually in 2 to 5 hours. For a midnight surprise, message us on WhatsApp before 8 PM to reserve the slot and we will confirm the time with you."],
+  ["Plan the surprise timing", "Orders placed by 10 PM Pakistan time are delivered the same day, within 90 minutes. For a midnight surprise, message us on WhatsApp before 8 PM to reserve the slot and we will confirm the time with you."],
   ["Add a cake and a message", "Roses pair well with a cake from our gifts range. Send the card message with your order and we will include it with the bouquet. A photo of the finished arrangement is sent on WhatsApp before dispatch so you can approve it."],
   ["Delivery and payment", "We deliver across listed Lahore areas from 9 AM to 1 AM. We accept bank transfer, JazzCash, EasyPaisa and international cards. Cash on Delivery is not available."],
 ];
@@ -89,11 +89,12 @@ export default async function AnniversaryOccasionPage() {
           </h1>
 
           <p className="text-[#F8F3EA]/85 text-xs sm:text-sm leading-relaxed font-light">
+          <strong>For an anniversary in Lahore, red roses are the classic choice. We deliver within 90 minutes, or at midnight between 11:30 PM and 12:15 AM.</strong> 
             Remembering the date is half of it. The other half is making it feel like a moment. Send red roses to the office at lunch, arrange a midnight delivery when the date changes, or surprise your spouse with rose petals and a cake at home.
           </p>
 
           <div className="flex flex-wrap gap-4 pt-2 text-xs text-white/80">
-            <span className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-[#C6A15B]" /> Delivery in 2 to 5 hours</span>
+            <span className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-[#C6A15B]" /> Delivery within 90 minutes</span>
             <span className="flex items-center gap-1.5"><Camera className="w-4 h-4 text-[#C6A15B]" /> Photo on WhatsApp before it leaves</span>
             <a 
               href="https://wa.me/923104225974?text=Hello%20Lahore%20Bouquet!%20I%20would%20like%20to%20order%20anniversary%20flowers."

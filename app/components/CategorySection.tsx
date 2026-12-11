@@ -170,7 +170,7 @@ export const ALL_DEPARTMENTS: DepartmentItem[] = [
     id: "same-day-delivery",
     name: "Same-Day Express Delivery",
     type: "gifts",
-    tagline: "2 to 5 hour delivery across all Lahore",
+    tagline: "90-minute delivery across all Lahore",
     href: "/delivery-areas",
     badge: "Express",
     image: "/images/bestseller_wrapped_1.jpg",
@@ -509,7 +509,7 @@ export default function CategorySection({ categories, products }: CategorySectio
             <span className="font-medium text-[#101012]">Handcrafted fresh daily — imported Dutch roses in our rose bouquets, local fresh flowers clearly labeled</span>
           </div>
           <div className="flex items-center gap-4 text-[11px] text-[#555555]">
-            <span>● 2–5h Express Delivery in Lahore</span>
+            <span>● 90 minutes Express Delivery in Lahore</span>
             <span>● Real-Time WhatsApp Photo Proof</span>
             <span>● Midnight Surprise Slots</span>
           </div>

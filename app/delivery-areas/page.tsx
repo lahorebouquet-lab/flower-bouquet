@@ -11,13 +11,13 @@ export const metadata: Metadata = withSeo("/delivery-areas", {
   title: {
     absolute: "Flower Delivery Areas in Lahore | DHA, Gulberg, Bahria",
   },
-  description: "We deliver flowers to DHA, Gulberg, Bahria Town, Model Town, Johar Town, Cantt, Askari and more across Lahore in 2 to 5 hours.",
+  description: "We deliver flowers to DHA, Gulberg, Bahria Town, Model Town, Johar Town, Cantt, Askari and more across Lahore within 90 minutes.",
   alternates: {
     canonical: `${SITE_URL}/delivery-areas`,
   },
   openGraph: {
     title: "Flower Delivery Areas in Lahore | DHA, Gulberg, Bahria",
-    description: "We deliver flowers to DHA, Gulberg, Bahria Town, Model Town, Johar Town, Cantt, Askari and more across Lahore in 2 to 5 hours.",
+    description: "We deliver flowers to DHA, Gulberg, Bahria Town, Model Town, Johar Town, Cantt, Askari and more across Lahore within 90 minutes.",
     url: `${SITE_URL}/delivery-areas`,
     images: [
       {
@@ -31,27 +31,34 @@ export const metadata: Metadata = withSeo("/delivery-areas", {
 });
 
 export const LAHORE_ZONES = [
-  { name: "DHA Lahore (Phases 1 to 9)", time: "2 to 3 hours", slug: "/delivery-areas/dha", highlight: "Phases 1–9, Sector Y, Raya, Phase 5 Commercial" },
-  { name: "Gulberg (I, II & III)", time: "30 to 90 mins", slug: "/delivery-areas/gulberg", highlight: "MM Alam Road, Main Boulevard, Mini Market, Liberty" },
-  { name: "Bahria Town & Lake City", time: "2.5 to 4 hours", slug: "/delivery-areas/bahria-town", highlight: "Sectors A–F, Safari Villas, Lake City Ring Road" },
-  { name: "Model Town & Garden Town", time: "1.5 to 2.5 hours", slug: "/delivery-areas/model-town", highlight: "Blocks A to M, Model Town Link Road, Barkat Market" },
-  { name: "Johar Town & Faisal Town", time: "2 to 3 hours", slug: "/delivery-areas/johar-town", highlight: "G1 Market, Shaukat Khanum, Emporium Mall, Kotha Pind" },
-  { name: "Cantt & Cavalry Ground", time: "2 to 2.5 hours", slug: "/delivery-areas/cantt", highlight: "Saddar, PAF Colony, Cavalry Commercial, CMH" },
-  { name: "Askari Housing (Askari 1 to 11)", time: "2 to 3 hours", slug: "/delivery-areas/askari", highlight: "Askari 1, 5, 9, 10, 11 (Bedian Road)" },
-  { name: "Wapda Town & Township", time: "2.5 to 3.5 hours", slug: "/delivery-areas/wapda-town", highlight: "Chaudhary Chowk, College Road, Peco Road" },
-  { name: "Lake City Lahore", time: "3 to 4 hours", slug: "/delivery-areas/lake-city", highlight: "Golf Course, Downtown, Ring Road Interchange" },
-  { name: "Valencia Town", time: "2.5 to 3.5 hours", slug: "/delivery-areas/valencia-town", highlight: "Main Boulevard, Commercial Market" },
-  { name: "EME Society", time: "2.5 to 3.5 hours", slug: "/delivery-areas/eme-society", highlight: "Commercial Area, Multan Road Link" },
-  { name: "NFC Society", time: "2.5 to 3.5 hours", slug: "/delivery-areas/nfc", highlight: "NFC Commercial Market, Housing Blocks" },
-  { name: "Tariq Gardens", time: "2.5 to 3.5 hours", slug: "/delivery-areas/tariq-gardens", highlight: "Housing Blocks, Multan Road Corridor" },
-  { name: "DHA Rahbar", time: "3 to 4 hours", slug: "/delivery-areas/dha-rahbar", highlight: "Sectors, Commercial Area, near Valencia" },
-  { name: "Al Kabir Town", time: "3 to 4 hours", slug: "/delivery-areas/al-kabir-town", highlight: "Phase 1 & 2, Raiwind Road" },
-  { name: "Bahria Orchard", time: "3 to 4 hours", slug: "/delivery-areas/bahria-orchard", highlight: "Phases 1–4, Raiwind Road" },
-  { name: "Raiwind Road", time: "3 to 4 hours", slug: "/delivery-areas/raiwind-road", highlight: "Road Corridor, Housing Schemes" },
-  { name: "Thokar Niaz Baig", time: "2 to 3 hours", slug: "/delivery-areas/thokar-niaz-baig", highlight: "Interchange, M-2 Motorway Link" },
-  { name: "Iqbal Town", time: "2 to 3 hours", slug: "/delivery-areas/iqbal-town", highlight: "Moon Market, Allama Iqbal Town Blocks" },
-  { name: "Faisal Town", time: "2 to 3 hours", slug: "/delivery-areas/faisal-town", highlight: "Residential Blocks, near Johar Town" },
-  { name: "Shadman", time: "2 to 5 hours", slug: "/delivery-areas/shadman", highlight: "Shadman Market, Jail Road, Services Hospital" },
+  { name: "DHA Lahore (Phases 1 to 9)", time: "90 minutes", slug: "/delivery-areas/dha", highlight: "Phases 1–9, Sector Y, Raya, Phase 5 Commercial" },
+  { name: "Gulberg (I, II & III)", time: "90 minutes", slug: "/delivery-areas/gulberg", highlight: "MM Alam Road, Main Boulevard, Mini Market, Liberty" },
+  { name: "Bahria Town & Lake City", time: "90 minutes", slug: "/delivery-areas/bahria-town", highlight: "Sectors A–F, Safari Villas, Lake City Ring Road" },
+  { name: "Model Town", time: "90 minutes", slug: "/delivery-areas/model-town", highlight: "Blocks A to M, Model Town Link Road, Barkat Market" },
+  { name: "Johar Town & Faisal Town", time: "90 minutes", slug: "/delivery-areas/johar-town", highlight: "G1 Market, Shaukat Khanum, Emporium Mall, Kotha Pind" },
+  { name: "Cantt & Cavalry Ground", time: "90 minutes", slug: "/delivery-areas/cantt", highlight: "Saddar, PAF Colony, Cavalry Commercial, CMH" },
+  { name: "Askari Housing (Askari 1 to 11)", time: "90 minutes", slug: "/delivery-areas/askari", highlight: "Askari 1, 5, 9, 10, 11 (Bedian Road)" },
+  { name: "Wapda Town", time: "90 minutes", slug: "/delivery-areas/wapda-town", highlight: "Chaudhary Chowk, College Road, Peco Road" },
+  { name: "Lake City Lahore", time: "90 minutes", slug: "/delivery-areas/lake-city", highlight: "Golf Course, Downtown, Ring Road Interchange" },
+  { name: "Valencia Town", time: "90 minutes", slug: "/delivery-areas/valencia-town", highlight: "Main Boulevard, Commercial Market" },
+  { name: "EME Society", time: "90 minutes", slug: "/delivery-areas/eme-society", highlight: "Commercial Area, Multan Road Link" },
+  { name: "NFC Society", time: "90 minutes", slug: "/delivery-areas/nfc", highlight: "NFC Commercial Market, Housing Blocks" },
+  { name: "Tariq Gardens", time: "90 minutes", slug: "/delivery-areas/tariq-gardens", highlight: "Housing Blocks, Multan Road Corridor" },
+  { name: "DHA Rahbar", time: "90 minutes", slug: "/delivery-areas/dha-rahbar", highlight: "Sectors, Commercial Area, near Valencia" },
+  { name: "Al Kabir Town", time: "90 minutes", slug: "/delivery-areas/al-kabir-town", highlight: "Phase 1 & 2, Raiwind Road" },
+  { name: "Bahria Orchard", time: "90 minutes", slug: "/delivery-areas/bahria-orchard", highlight: "Phases 1–4, Raiwind Road" },
+  { name: "Raiwind Road", time: "90 minutes", slug: "/delivery-areas/raiwind-road", highlight: "Road Corridor, Housing Schemes" },
+  { name: "Thokar Niaz Baig", time: "90 minutes", slug: "/delivery-areas/thokar-niaz-baig", highlight: "Interchange, M-2 Motorway Link" },
+  { name: "Iqbal Town", time: "90 minutes", slug: "/delivery-areas/iqbal-town", highlight: "Moon Market, Allama Iqbal Town Blocks" },
+  { name: "Faisal Town", time: "90 minutes", slug: "/delivery-areas/faisal-town", highlight: "Residential Blocks, near Johar Town" },
+  { name: "Shadman", time: "90 minutes", slug: "/delivery-areas/shadman", highlight: "Shadman Market, Jail Road, Services Hospital" },
+  { name: "Garden Town", time: "90 minutes", slug: "/delivery-areas/garden-town", highlight: "Barkat Market, New Garden Town, Ferozepur Road" },
+  { name: "Township", time: "90 minutes", slug: "/delivery-areas/township", highlight: "Sectors A1 to D, Akbar Chowk, College Road" },
+  { name: "Gulshan-e-Ravi", time: "90 minutes", slug: "/delivery-areas/gulshan-e-ravi", highlight: "All blocks, Bund Road, Multan Road side" },
+  { name: "Samanabad", time: "90 minutes", slug: "/delivery-areas/samanabad", highlight: "Samanabad Mor, Multan Road, towards Ichra" },
+  { name: "Muslim Town", time: "90 minutes", slug: "/delivery-areas/muslim-town", highlight: "Muslim Town Mor, Canal Road, PU New Campus" },
+  { name: "Mall Road & Upper Mall", time: "90 minutes", slug: "/delivery-areas/mall-road", highlight: "Hotels, offices, Ganga Ram, Mayo Hospital" },
+  { name: "Shalimar & Baghbanpura", time: "90 minutes", slug: "/delivery-areas/shalimar", highlight: "GT Road, UET, Shalimar Link Road" },
 ];
 
 export default function DeliveryAreasPage() {
@@ -99,6 +106,7 @@ export default function DeliveryAreasPage() {
         </h1>
 
         <p className="text-[#2A2A2A] text-xs sm:text-sm leading-relaxed max-w-3xl">
+          <strong>We deliver flowers to every listed area of Lahore within 90 minutes, for a flat Rs. 800.</strong> 
           We deliver across Lahore from our local base. Areas closer to our dispatch points are usually quicker. Tell us the full address and we'll confirm the time.
         </p>
       </section>
@@ -198,7 +206,7 @@ export default function DeliveryAreasPage() {
         <h3 className="font-playfair text-lg font-bold text-white">More Areas We Deliver Across Lahore</h3>
         <p className="text-xs text-[#BDBDBD] leading-relaxed max-w-2xl">
           Beyond our dedicated delivery guides above, our riders cover these neighbourhoods daily
-          within the same 2–5 hour window:
+          within the same 90-minute window:
         </p>
         <p className="text-xs text-[#C6A15B] leading-loose">
           Valencia Town · Allama Iqbal Town · Faisal Town · Garden Town · Shadman · Sabzazar ·

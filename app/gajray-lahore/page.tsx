@@ -68,7 +68,7 @@ const FAQS = [
   },
   {
     q: "Can I get gajray delivered in Lahore on Gajra Day 2026?",
-    a: "Yes. Order on WhatsApp (0310-4225974) — for Gajra Day, booking a day ahead is best, and orders placed before 4:00 PM are still delivered the same day within 2–5 hours with Rs. 800 delivery. We photograph your actual gajray for WhatsApp approval before dispatch, and you can pay by bank transfer, JazzCash, EasyPaisa or card."
+    a: "Yes. Order on WhatsApp (0310-4225974) — for Gajra Day, booking a day ahead is best, and orders placed by 10:00 PM are still delivered the same day within 90 minutes with Rs. 800 delivery. We photograph your actual gajray for WhatsApp approval before dispatch, and you can pay by bank transfer, JazzCash, EasyPaisa or card."
   }
 ];
 
@@ -146,11 +146,11 @@ export default function GajrayLahorePage() {
         </h1>
 
         <p className="text-[#2A2A2A] text-xs sm:text-sm leading-relaxed max-w-3xl">
-          Yes, you can order <strong>fresh gajray in Lahore</strong> for same-day delivery. We hand-tie fragrant <strong>motia (jasmine) and red rose gajray</strong> every morning — from a classic Rs. 370 gajra pair to bridal wrist cuffs and complete matching gajra sets. Delivered fresh in 2–5 hours across DHA, Gulberg, Model Town, Johar Town, Bahria Town, Cantt and Wapda Town, in time for your mehndi, dholki or shaadi. Every gajra is made with real flowers and photographed for your WhatsApp approval before dispatch.
+          Yes, you can order <strong>fresh gajray in Lahore</strong> for same-day delivery. We hand-tie fragrant <strong>motia (jasmine) and red rose gajray</strong> every morning — from a classic Rs. 370 gajra pair to bridal wrist cuffs and complete matching gajra sets. Delivered fresh within 90 minutes across DHA, Gulberg, Model Town, Johar Town, Bahria Town, Cantt and Wapda Town, in time for your mehndi, dholki or shaadi. Every gajra is made with real flowers and photographed for your WhatsApp approval before dispatch.
         </p>
 
         <div className="flex flex-wrap gap-4 pt-2 text-xs text-[#2A2A2A]">
-          <span className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-[#8B1E2D]" /> Same-day 2–5 hour delivery</span>
+          <span className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-[#8B1E2D]" /> Same-day 90-minute delivery</span>
           <span className="flex items-center gap-1.5"><Camera className="w-4 h-4 text-[#C6A15B]" /> Photo approval on WhatsApp first</span>
           <span className="flex items-center gap-1.5"><Hand className="w-4 h-4 text-[#8B1E2D]" /> Hand-tied with soft thread</span>
         </div>
@@ -205,7 +205,7 @@ export default function GajrayLahorePage() {
       <section className="p-6 sm:p-8 rounded-2xl bg-white border border-[rgba(198,161,91,0.25)] shadow-sm space-y-4">
         <h2 className="font-playfair text-2xl font-bold text-[#0B0B0B]">Fresh Gajray Delivery Across Lahore</h2>
         <p className="text-xs sm:text-sm text-[#2A2A2A] leading-relaxed">
-          Gajray are at their best when they're fresh — that's why we make them the same morning and deliver within 2–5 hours across <strong>DHA</strong> (all phases), <strong>Gulberg</strong>, <strong>Model Town</strong>, <strong>Johar Town</strong>, <strong>Bahria Town</strong>, <strong>Cantt</strong>, <strong>Wapda Town</strong> and <strong>Askari</strong>. For early-morning mehndi functions, order the night before and pick a morning slot — your gajray arrive cool, fragrant and photo-ready. Delivery is <strong>Rs. 800</strong> across all listed areas.
+          Gajray are at their best when they're fresh — that's why we make them the same morning and deliver within 90 minutes across <strong>DHA</strong> (all phases), <strong>Gulberg</strong>, <strong>Model Town</strong>, <strong>Johar Town</strong>, <strong>Bahria Town</strong>, <strong>Cantt</strong>, <strong>Wapda Town</strong> and <strong>Askari</strong>. For early-morning mehndi functions, order the night before and pick a morning slot — your gajray arrive cool, fragrant and photo-ready. Delivery is <strong>Rs. 800</strong> across all listed areas.
         </p>
         <p className="text-xs sm:text-sm text-[#2A2A2A] leading-relaxed">
           Ordering from abroad for a family wedding? We deliver gajray for overseas Pakistanis every week — pay by international card from the <strong>UK, USA or UAE</strong>, approve the photo on WhatsApp, and we'll handle the Lahore delivery.
@@ -218,7 +218,7 @@ export default function GajrayLahorePage() {
         <ol className="space-y-3 text-xs sm:text-sm text-[#E5DED2] leading-relaxed list-decimal list-inside">
           <li><strong className="text-white">WhatsApp us:</strong> message <strong className="text-[#C6A15B]">0310-4225974</strong> with the gajra style you want (or your outfit photo for colour matching) plus the delivery address in Lahore.</li>
           <li><strong className="text-white">Approve the photo:</strong> we send a real photo of your fresh gajray before dispatch — nothing leaves until you approve.</li>
-          <li><strong className="text-white">Pay & receive:</strong> pay by JazzCash, EasyPaisa, bank transfer or international card. Same-day delivery in 2–5 hours.</li>
+          <li><strong className="text-white">Pay & receive:</strong> pay by JazzCash, EasyPaisa, bank transfer or international card. Same-day delivery within 90 minutes.</li>
         </ol>
         <a
           href={whatsappLink("Hello Lahore Bouquet! I want to order fresh gajray in Lahore.")}

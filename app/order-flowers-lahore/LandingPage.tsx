@@ -46,7 +46,7 @@ const benefits = [
   {
     icon: Truck,
     eyebrow: "Same-day service",
-    title: "At your door in 2–5 hours",
+    title: "At your door within 90 minutes",
     copy: "Fast delivery across listed Lahore areas, with Rs. 800 delivery where we serve.",
   },
   {
@@ -182,7 +182,7 @@ const faqs = [
   {
     question: "How quickly can you deliver flowers in Lahore?",
     answer:
-      "Same-day delivery is available, usually within 2–5 hours, depending on the area and order time.",
+      "Same-day delivery is available, within 90 minutes, depending on the area and order time.",
   },
   {
     question: "Do you offer Rs. 800 delivery?",
@@ -357,9 +357,12 @@ export default function LandingPage() {
               </p>
               <h1>Order Flowers Online in Lahore</h1>
               <p className="hero-lede">
-                Order beautiful flower bouquets in Lahore for birthdays,
-                anniversaries and romantic surprises. Choose from our real
-                bouquet photos, then confirm your order on WhatsApp.
+                <strong>
+                  Order flowers online in Lahore from Rs. 1,239 and get them
+                  delivered the same day within 90 minutes.
+                </strong>{" "}
+                Pick a bouquet from our real photos for a birthday,
+                anniversary or surprise, then confirm your order on WhatsApp.
               </p>
               <div className="hero-actions">
                 <WhatsAppButton
@@ -388,7 +391,7 @@ export default function LandingPage() {
                 </button>
               </div>
               <p className="urgency">
-                <Clock3 size={15} /> Order before 4:00 PM for same-day
+                <Clock3 size={15} /> Order by 10:00 PM for same-day
                 delivery.
               </p>
               <div className="hero-trust">
@@ -443,7 +446,7 @@ export default function LandingPage() {
             <div>
               <Truck size={22} />
               <span>
-                <b>2–5 hour delivery (Rs. 800)</b>
+                <b>90-minute delivery (Rs. 800)</b>
                 <small>across listed Lahore areas</small>
               </span>
             </div>

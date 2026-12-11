@@ -47,7 +47,7 @@ const FAQS = [
   },
   {
     "q": "Can I get flowers delivered to my wife today?",
-    "a": "Yes. Orders placed before 4:00 PM Pakistan time are delivered the same day in 2 to 5 hours across Lahore."
+    "a": "Yes. Orders placed by 10:00 PM Pakistan time are delivered the same day within 90 minutes across Lahore."
   },
   {
     "q": "Can I add a cake or a gift with the flowers?",
@@ -115,7 +115,7 @@ export default function FlowersForWifeInLahorePage() {
     "@id": `${SITE_URL}/flowers-for-wife-in-lahore#service`,
     name: "Flowers for Wife in Lahore",
     serviceType: "Flower delivery",
-    description: "Romantic flower bouquets for wives in Lahore — red roses, pink roses and chocolate bouquets, delivered same-day in 2-5 hours.",
+    description: "Romantic flower bouquets for wives in Lahore — red roses, pink roses and chocolate bouquets, delivered same-day within 90 minutes.",
     provider: {
       "@type": "Organization",
       "@id": `${SITE_URL}/#organization`,
@@ -157,7 +157,8 @@ export default function FlowersForWifeInLahorePage() {
             Flowers for Wife in Lahore – Romantic Roses, Same-Day
           </h1>
           <p className="text-sm sm:text-base text-[#2A2A2A] leading-relaxed">
-            <strong>Nothing says it quite like red roses.</strong> Lahore Bouquet delivers romantic, hand-tied bouquets to wives across Lahore — DHA, Gulberg, Bahria Town, Model Town, Johar Town and more. Classic red roses, soft pink roses and chocolate bouquets from <strong>Rs. 1,239</strong>, delivered <strong>same-day in 2 to 5 hours</strong>. Order on WhatsApp at <strong>0310-4225974</strong> and see a real photo of the actual bouquet before it is dispatched.
+          <strong>To send flowers to your wife in Lahore, pick a bouquet from Rs. 1,239 and we deliver it within 90 minutes, or at midnight between 11:30 PM and 12:15 AM.</strong> 
+            <strong>Nothing says it quite like red roses.</strong> Lahore Bouquet delivers romantic, hand-tied bouquets to wives across Lahore — DHA, Gulberg, Bahria Town, Model Town, Johar Town and more. Classic red roses, soft pink roses and chocolate bouquets from <strong>Rs. 1,239</strong>, delivered <strong>same-day within 90 minutes</strong>. Order on WhatsApp at <strong>0310-4225974</strong> and see a real photo of the actual bouquet before it is dispatched.
           </p>
           <div className="flex flex-wrap justify-center gap-3 pt-2">
             <Link
@@ -296,7 +297,7 @@ export default function FlowersForWifeInLahorePage() {
           <ol className="space-y-3 text-sm sm:text-base leading-relaxed list-decimal list-inside">
             <li><strong>Choose your bouquet</strong> — browse the picks above or message us on WhatsApp with your budget.</li>
             <li><strong>Share the delivery details</strong> — recipient's name, phone number and complete Lahore address.</li>
-            <li><strong>We confirm</strong> — availability, exact price and delivery time (2–5 hours).</li>
+            <li><strong>We confirm</strong> — availability, exact price and delivery time (90 minutes).</li>
             <li><strong>Pay & receive</strong> — pay by bank transfer, JazzCash, EasyPaisa or card; your flowers arrive fresh the same day.</li>
           </ol>
           <div className="text-center pt-2">
@@ -325,7 +326,7 @@ export default function FlowersForWifeInLahorePage() {
             </div>
             <div className="p-5 rounded-2xl bg-[#F8F3EA] border border-[#E5DED2]">
               <h3 className="font-bold text-[#0B0B0B] text-sm flex items-center gap-2"><Clock size={16} className="text-[#8B1E2D]" /> Delivery Time</h3>
-              <p className="text-xs text-[#2A2A2A] mt-2 leading-relaxed"><strong>Same-day in 2–5 hours</strong> for orders placed before 4:00 PM Pakistan time. Midnight slot: 11:30 PM–12:15 AM (book before 8:00 PM).</p>
+              <p className="text-xs text-[#2A2A2A] mt-2 leading-relaxed"><strong>Same-day within 90 minutes</strong> for orders placed by 10:00 PM Pakistan time. Midnight slot: 11:30 PM–12:15 AM (book before 8:00 PM).</p>
             </div>
             <div className="p-5 rounded-2xl bg-[#F8F3EA] border border-[#E5DED2]">
               <h3 className="font-bold text-[#0B0B0B] text-sm flex items-center gap-2"><MessageCircle size={16} className="text-[#8B1E2D]" /> Payment</h3>
@@ -344,7 +345,7 @@ export default function FlowersForWifeInLahorePage() {
           <div className="grid sm:grid-cols-2 gap-4">
             <div className="flex items-start gap-3 bg-white rounded-xl p-4 border border-[#E5DED2]">
               <span className="text-[#8B1E2D] mt-0.5"><Clock size={20} /></span>
-              <p className="text-sm">Same-day delivery in 2–5 hours across Lahore for orders placed before 4:00 PM</p>
+              <p className="text-sm">Same-day delivery within 90 minutes across Lahore for orders placed by 10:00 PM</p>
             </div>
             <div className="flex items-start gap-3 bg-white rounded-xl p-4 border border-[#E5DED2]">
               <span className="text-[#8B1E2D] mt-0.5"><Camera size={20} /></span>

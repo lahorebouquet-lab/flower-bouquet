@@ -37,7 +37,7 @@ const FAQS = [
   },
   {
     q: "How quickly will my flowers reach Lahore?",
-    a: "Standard delivery takes 2 to 5 hours anywhere in Lahore after your order is confirmed. If you need a midnight surprise (11:30 PM – 12:15 AM), book a few hours in advance.",
+    a: "Standard delivery takes up to 90 minutes anywhere in Lahore after your order is confirmed. If you need a midnight surprise (11:30 PM – 12:15 AM), book a few hours in advance.",
   },
   {
     q: "Can I schedule delivery for a specific date, like Eid or a birthday?",
@@ -61,7 +61,7 @@ const FAQS = [
   },
   {
     q: "How can I send flowers to Lahore from the UK?",
-    a: "It's easy! When you send flowers to Lahore through Lahore Bouquet, just pick a bouquet on our website, pay with your UK card, and give us the Lahore delivery address. We'll hand-deliver everything fresh in 2 to 5 hours and send you a photo on WhatsApp first.",
+    a: "It's easy! When you send flowers to Lahore through Lahore Bouquet, just pick a bouquet on our website, pay with your UK card, and give us the Lahore delivery address. We'll hand-deliver everything fresh within 90 minutes and send you a photo on WhatsApp first.",
   },
   {
     q: "Is it safe to send flowers to Lahore online from abroad?",
@@ -69,7 +69,7 @@ const FAQS = [
   },
   {
     q: "How long does it take to send flowers to Lahore from the USA?",
-    a: "Once you send flowers to Lahore with us, delivery takes just 2 to 5 hours after your order is confirmed — whether you're ordering from the USA, UK, UAE or anywhere else. For Eid or birthdays, you can also schedule the delivery days in advance.",
+    a: "Once you send flowers to Lahore with us, delivery takes just 90 minutes after your order is confirmed — whether you're ordering from the USA, UK, UAE or anywhere else. For Eid or birthdays, you can also schedule the delivery days in advance.",
   },
 ];
 
@@ -134,10 +134,11 @@ export default function SendFromAbroadPage() {
           Send Flowers to Lahore from Abroad
         </h1>
         <p className="text-[#2A2A2A] text-sm sm:text-base leading-relaxed max-w-3xl">
+          <strong>Yes, you can send flowers to Lahore from any country. Order online or on WhatsApp, pay by international card, and we deliver within 90 minutes with a photo first.</strong> 
           Living in the <strong><Link href="/send-flowers-to-lahore-from-uk" className="text-[#8B1E2D] underline">UK</Link>, <Link href="/send-flowers-to-lahore-from-usa" className="text-[#8B1E2D] underline">USA</Link>, <Link href="/send-flowers-to-lahore-from-uae" className="text-[#8B1E2D] underline">UAE</Link>, <Link href="/send-flowers-to-lahore-from-saudi-arabia" className="text-[#8B1E2D] underline">Saudi Arabia</Link>, <Link href="/send-flowers-to-lahore-from-canada" className="text-[#8B1E2D] underline">Canada</Link> or <Link href="/send-flowers-to-lahore-from-australia" className="text-[#8B1E2D] underline">Australia</Link></strong> and want to
           send flowers to Lahore? Order fresh bouquets, cakes and gifts online in under 2 minutes.
           Pay with your international card, and we will hand-deliver everything in{" "}
-          <strong>2 to 5 hours</strong> — with a real photo sent to you on WhatsApp before dispatch,
+          <strong>90 minutes</strong> — with a real photo sent to you on WhatsApp before dispatch,
           so you see exactly what your loved ones receive.
         </p>
       </section>
@@ -167,7 +168,7 @@ export default function SendFromAbroadPage() {
             <h3 className="font-semibold text-[#0B0B0B]">3. We deliver with photo proof</h3>
             <p className="text-xs leading-relaxed">
               Our florists prepare your bouquet fresh, send you its photo on WhatsApp for approval,
-              then deliver across Lahore in 2 to 5 hours.
+              then deliver across Lahore within 90 minutes.
             </p>
           </div>
         </div>

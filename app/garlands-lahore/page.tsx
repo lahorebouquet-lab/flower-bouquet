@@ -124,11 +124,12 @@ export default function GarlandsLahorePage() {
         </h1>
 
         <p className="text-[#2A2A2A] text-xs sm:text-sm leading-relaxed max-w-3xl">
+          <strong>Yes, we make fresh flower garlands (haar) in Lahore every morning, from Rs. 799. For weddings, order a day ahead so we can string enough.</strong> 
           No Pakistani wedding is complete without fresh <strong>phoolon ke haar</strong>. Lahore Bouquet hand-strings <strong>flower garlands in Lahore</strong> every morning — marigold (genda), red rose and fragrant jasmine (motia) haar for baraat welcomes, nikkah couple exchange, mehndi stages and VIP receptions. We deliver single garlands and bulk wedding orders across DHA, Gulberg, Model Town, Johar Town, Bahria Town, Cantt, Wapda Town and Askari, misted and packed so they arrive fresh for your ceremony and photos.
         </p>
 
         <div className="flex flex-wrap gap-4 pt-2 text-xs text-[#2A2A2A]">
-          <span className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-[#8B1E2D]" /> Same-day 2–5 hour delivery</span>
+          <span className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-[#8B1E2D]" /> Same-day 90-minute delivery</span>
           <span className="flex items-center gap-1.5"><Camera className="w-4 h-4 text-[#C6A15B]" /> Photo approval on WhatsApp first</span>
           <span className="flex items-center gap-1.5"><Leaf className="w-4 h-4 text-[#8B1E2D]" /> Strung fresh the same morning</span>
         </div>
@@ -217,7 +218,7 @@ export default function GarlandsLahorePage() {
         <ol className="space-y-3 text-xs sm:text-sm text-[#E5DED2] leading-relaxed list-decimal list-inside">
           <li><strong className="text-white">WhatsApp your need:</strong> message <strong className="text-[#C6A15B]">0310-4225974</strong> with garland type, quantity and event date — or send a reference photo.</li>
           <li><strong className="text-white">Confirm & pay:</strong> we confirm availability and price; pay by JazzCash, EasyPaisa, bank transfer or international card.</li>
-          <li><strong className="text-white">Fresh delivery:</strong> garlands are strung the same morning and delivered misted and packed — same-day in 2–5 hours.</li>
+          <li><strong className="text-white">Fresh delivery:</strong> garlands are strung the same morning and delivered misted and packed — same-day within 90 minutes.</li>
         </ol>
         <p className="text-xs sm:text-sm text-[#E5DED2] leading-relaxed">
           We deliver garlands across <strong className="text-white">DHA, Gulberg, Model Town, Johar Town, Bahria Town, Cantt, Wapda Town and Askari</strong> — to homes, marquees, farmhouses and mosques. For weddings outside Lahore (Kasur, Sheikhupura, Gujranwala), advance bulk orders can be arranged with a day's notice.

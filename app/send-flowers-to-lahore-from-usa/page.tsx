@@ -9,13 +9,13 @@ export const metadata: Metadata = withSeo("/send-flowers-to-lahore-from-usa", {
   title: {
     absolute: "Send Flowers to Lahore from USA | Same-Day Delivery",
   },
-  description: "Send flowers to Lahore from the USA. Pay by international card, see a WhatsApp photo before dispatch. Same-day delivery in 2–5 hours, from Rs. 1,239.",
+  description: "Send flowers to Lahore from the USA. Pay by international card, see a WhatsApp photo before dispatch. Same-day delivery within 90 minutes, from Rs. 1,239.",
   alternates: {
     canonical: `${SITE_URL}/send-flowers-to-lahore-from-usa`,
   },
   openGraph: {
     title: "Send Flowers to Lahore from USA | Same-Day Delivery",
-    description: "Send flowers to Lahore from the USA. Pay by international card, see a WhatsApp photo before dispatch. Same-day delivery in 2–5 hours, from Rs. 1,239.",
+    description: "Send flowers to Lahore from the USA. Pay by international card, see a WhatsApp photo before dispatch. Same-day delivery within 90 minutes, from Rs. 1,239.",
     url: `${SITE_URL}/send-flowers-to-lahore-from-usa`,
     siteName: "Lahore Bouquet",
     type: "website",
@@ -24,7 +24,7 @@ export const metadata: Metadata = withSeo("/send-flowers-to-lahore-from-usa", {
   twitter: {
     card: "summary_large_image",
     title: "Send Flowers to Lahore from USA | Same-Day Delivery",
-    description: "Send flowers to Lahore from the USA. Pay by international card, see a WhatsApp photo before dispatch. Same-day delivery in 2–5 hours, from Rs. 1,239.",
+    description: "Send flowers to Lahore from the USA. Pay by international card, see a WhatsApp photo before dispatch. Same-day delivery within 90 minutes, from Rs. 1,239.",
   },
 });
 
@@ -35,7 +35,7 @@ const FAQS = [
   },
   {
     "q": "How long does flower delivery take in Lahore?",
-    "a": "Same-day delivery in 2 to 5 hours for orders placed before 4:00 PM Pakistan time. Order earlier in the day for the fastest delivery."
+    "a": "Same-day delivery within 90 minutes for orders placed by 10:00 PM Pakistan time. Order earlier in the day for the fastest delivery."
   },
   {
     "q": "Can I see the bouquet before it is delivered?",
@@ -115,7 +115,7 @@ export default function SendFlowersToLahoreFromUsaPage() {
     "@id": `${SITE_URL}/send-flowers-to-lahore-from-usa#service`,
     name: "Send Flowers to Lahore from the USA",
     serviceType: "Flower delivery",
-    description: "Send fresh flower bouquets to Lahore from the USA, with same-day delivery in 2-5 hours and a photo on WhatsApp before dispatch.",
+    description: "Send fresh flower bouquets to Lahore from the USA, with same-day delivery within 90 minutes and a photo on WhatsApp before dispatch.",
     provider: {
       "@type": "Organization",
       "@id": `${SITE_URL}/#organization`,
@@ -157,7 +157,7 @@ export default function SendFlowersToLahoreFromUsaPage() {
             Send Flowers to Lahore from the USA – Same-Day in 2-5 Hours
           </h1>
           <p className="text-sm sm:text-base text-[#2A2A2A] leading-relaxed">
-            <strong>Living in the USA and want to send flowers to family in Lahore?</strong> Lahore Bouquet delivers fresh, hand-tied bouquets across Lahore — DHA, Gulberg, Bahria Town, Model Town, Johar Town and more. Order on WhatsApp at <strong>0310-4225974</strong>, pay by international debit or credit card, and see a real photo of the actual bouquet on WhatsApp before it is dispatched. <strong>Same-day delivery in 2 to 5 hours</strong> for orders placed before 4 PM Pakistan time.
+            <strong>Living in the USA and want to send flowers to family in Lahore?</strong> Lahore Bouquet delivers fresh, hand-tied bouquets across Lahore — DHA, Gulberg, Bahria Town, Model Town, Johar Town and more. Order on WhatsApp at <strong>0310-4225974</strong>, pay by international debit or credit card, and see a real photo of the actual bouquet on WhatsApp before it is dispatched. <strong>Same-day delivery within 90 minutes</strong> for orders placed by 10 PM Pakistan time.
           </p>
           <div className="flex flex-wrap justify-center gap-3 pt-2">
             <Link
@@ -271,7 +271,7 @@ export default function SendFlowersToLahoreFromUsaPage() {
             Ordering Across the Time Difference
           </h2>
           <p className="text-sm text-[#2A2A2A] text-center max-w-2xl mx-auto leading-relaxed">
-            Lahore is 9 to 13 hours ahead of the USA, depending on the US time zone — about 10 hours ahead of New York in winter and 13 hours ahead of California. Our 4 PM Pakistan-time cut-off for same-day delivery is around 6 AM in New York and 3 AM in Los Angeles in winter, so the easiest way to get same-day delivery is to order the evening before in the USA. We are open every day from 9:00 AM to 1:00 AM Pakistan time, and WhatsApp messages are answered during those hours.
+            Lahore is 9 to 13 hours ahead of the USA, depending on the US time zone — about 10 hours ahead of New York in winter and 13 hours ahead of California. You can order for same-day delivery until 10 PM Pakistan time, which is 12 noon in New York and 9 AM in Los Angeles in winter, so order in your morning for delivery in the Lahore evening, or the evening before for a daytime delivery. We are open every day from 9:00 AM to 1:00 AM Pakistan time, and WhatsApp messages are answered during those hours.
           </p>
           <div className="grid sm:grid-cols-2 gap-4">
             <div className="p-5 rounded-2xl bg-[#F8F3EA] border border-[#E5DED2]">
@@ -280,7 +280,7 @@ export default function SendFlowersToLahoreFromUsaPage() {
             </div>
             <div className="p-5 rounded-2xl bg-[#F8F3EA] border border-[#E5DED2]">
               <h3 className="font-bold text-[#0B0B0B] text-sm">Same-day cut-off</h3>
-              <p className="text-xs text-[#2A2A2A] mt-2 leading-relaxed">Order before 4:00 PM Pakistan time for delivery the same day in 2 to 5 hours — that is early morning in the USA, so order the evening before.</p>
+              <p className="text-xs text-[#2A2A2A] mt-2 leading-relaxed">Order by 10:00 PM Pakistan time for delivery the same day within 90 minutes. That is 12 noon in New York and 9:00 AM in Los Angeles in winter.</p>
             </div>
           </div>
         </div>
@@ -324,7 +324,7 @@ export default function SendFlowersToLahoreFromUsaPage() {
             </div>
             <div className="p-5 rounded-2xl bg-[#F8F3EA] border border-[#E5DED2]">
               <h3 className="font-bold text-[#0B0B0B] text-sm flex items-center gap-2"><Clock size={16} className="text-[#8B1E2D]" /> Delivery Time</h3>
-              <p className="text-xs text-[#2A2A2A] mt-2 leading-relaxed"><strong>Same-day in 2–5 hours</strong> for orders placed before 4:00 PM Pakistan time. Midnight slot: 11:30 PM–12:15 AM (book before 8:00 PM).</p>
+              <p className="text-xs text-[#2A2A2A] mt-2 leading-relaxed"><strong>Same-day within 90 minutes</strong> for orders placed by 10:00 PM Pakistan time. Midnight slot: 11:30 PM–12:15 AM (book before 8:00 PM).</p>
             </div>
             <div className="p-5 rounded-2xl bg-[#F8F3EA] border border-[#E5DED2]">
               <h3 className="font-bold text-[#0B0B0B] text-sm flex items-center gap-2"><MessageCircle size={16} className="text-[#8B1E2D]" /> Payment</h3>
@@ -343,7 +343,7 @@ export default function SendFlowersToLahoreFromUsaPage() {
           <div className="grid sm:grid-cols-2 gap-4">
             <div className="flex items-start gap-3 bg-white rounded-xl p-4 border border-[#E5DED2]">
               <span className="text-[#8B1E2D] mt-0.5"><Clock size={20} /></span>
-              <p className="text-sm">Same-day delivery in 2–5 hours across Lahore for orders placed before 4:00 PM Pakistan time</p>
+              <p className="text-sm">Same-day delivery within 90 minutes across Lahore for orders placed by 10:00 PM Pakistan time</p>
             </div>
             <div className="flex items-start gap-3 bg-white rounded-xl p-4 border border-[#E5DED2]">
               <span className="text-[#8B1E2D] mt-0.5"><Camera size={20} /></span>

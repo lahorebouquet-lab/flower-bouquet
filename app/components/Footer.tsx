@@ -139,7 +139,8 @@ export default function Footer() {
               <li><Link href="/delivery-areas/gulberg" className="hover:text-[#C6A15B] transition-colors">Gulberg</Link></li>
               <li><Link href="/delivery-areas/bahria-town" className="hover:text-[#C6A15B] transition-colors">Bahria Town</Link></li>
               <li><Link href="/delivery-areas/model-town" className="hover:text-[#C6A15B] transition-colors">Model Town</Link></li>
-              <li><Link href="/flower-delivery-in-lahore" className="hover:text-[#C6A15B] transition-colors">All Areas →</Link></li>
+              <li><Link href="/delivery-areas/johar-town" className="hover:text-[#C6A15B] transition-colors">Johar Town</Link></li>
+              <li><Link href="/delivery-areas" className="hover:text-[#C6A15B] transition-colors">All Areas →</Link></li>
             </ul>
           </div>
 

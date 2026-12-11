@@ -6,7 +6,7 @@ export interface FAQItem {
 export const HOMEPAGE_FAQS: FAQItem[] = [
   {
     q: "Why choose Lahore Bouquet?",
-    a: "We hand-tie every bouquet fresh to order, deliver the same day across Lahore in 2 to 5 hours, and share a photo on WhatsApp before dispatch. You get freshness, reliability, and fair prices — hand-tied bouquets from Rs. 1,239 — every single day."
+    a: "We hand-tie every bouquet fresh to order, deliver the same day across Lahore within 90 minutes, and share a photo on WhatsApp before dispatch. You get freshness, reliability, and fair prices — hand-tied bouquets from Rs. 1,239 — every single day."
   },
   {
     q: "Where can I find a flower shop near me in Lahore?",
@@ -14,7 +14,7 @@ export const HOMEPAGE_FAQS: FAQItem[] = [
   },
   {
     q: "Which flower shops in Lahore deliver the same day?",
-    a: "Lahore Bouquet delivers the same day across Lahore — order before 4:00 PM and your flowers arrive in 2–5 hours, with a photo on WhatsApp first. Every bouquet is hand-tied fresh on the day of delivery, never pre-made."
+    a: "Lahore Bouquet delivers the same day across Lahore — order by 10:00 PM and your flowers arrive within 90 minutes, with a photo on WhatsApp first. Every bouquet is hand-tied fresh on the day of delivery, never pre-made."
   },
   {
     q: "How much does a flower bouquet cost in Lahore?",
@@ -26,7 +26,7 @@ export const HOMEPAGE_FAQS: FAQItem[] = [
   },
   {
     q: "Is there a phoolon ki dukaan near me in Lahore with same-day phool delivery?",
-    a: "Yes. Lahore Bouquet is based in Lahore and delivers the same day across all major areas — DHA, Gulberg, Johar Town, Model Town, Bahria Town, Cantt, Wapda Town and Askari — for orders placed before 4:00 PM. Phool delivery typically takes 2 to 5 hours depending on your area."
+    a: "Yes. Lahore Bouquet is based in Lahore and delivers the same day across all major areas — DHA, Gulberg, Johar Town, Model Town, Bahria Town, Cantt, Wapda Town and Askari — for orders placed by 10:00 PM. Phool delivery takes up to 90 minutes depending on your area."
   },
   {
     q: "Which areas of Lahore do you deliver flowers to?",
@@ -50,7 +50,7 @@ export const HOMEPAGE_FAQS: FAQItem[] = [
   },
   {
     q: "I live in the UK/USA/UAE. How do I send flowers to Lahore?",
-    a: "Yes — order online in under 5 minutes and pay by international card. We deliver the same day in Lahore with a WhatsApp photo before dispatch. Tell us the recipient's Lahore address and phone number, and order before 4:00 PM Pakistan time for same-day delivery."
+    a: "Yes — order online in under 5 minutes and pay by international card. We deliver the same day in Lahore with a WhatsApp photo before dispatch. Tell us the recipient's Lahore address and phone number, and order by 10:00 PM Pakistan time for same-day delivery."
   },
   {
     q: "What payment methods do you accept?",

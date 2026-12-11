@@ -180,7 +180,7 @@ export default function HomeClient({
 
             {/* Quick answer (AEO) */}
             <p className="hero-answer text-[#2A2A2A] text-xs sm:text-sm lg:text-base max-w-xl mx-auto lg:mx-0 leading-relaxed">
-              <strong>Hand-tied fresh bouquets start at Rs. 1,239 and arrive in 2–5 hours.</strong> Lahore Bouquet is a flower shop in Lahore offering flower delivery in Lahore — order a flower bouquet in Lahore online for same-day bouquet delivery, hand-tied fresh (roses, sunflowers, lilies and money bouquets), with a photo and video on WhatsApp before dispatch, across DHA, Gulberg, Model Town, Bahria Town and Johar Town, plus a midnight surprise slot for birthdays.
+              <strong>Hand-tied fresh bouquets start at Rs. 1,239 and arrive within 90 minutes.</strong> Lahore Bouquet is a delivery-only flower shop for flower delivery in Lahore. Pick roses, sunflowers, lilies or a money bouquet online, see a photo and video on WhatsApp before it leaves, and we deliver across DHA, Gulberg, Model Town, Bahria Town, Johar Town and the rest of Lahore, with a midnight slot for birthday surprises.
             </p>
 
             {/* Button System (Section 18):
@@ -229,7 +229,7 @@ export default function HomeClient({
               <Clock className="w-5 h-5" />
             </div>
             <div>
-              <p className="font-bold text-[#101012] text-xs sm:text-sm">Delivery in 2 to 5 hours</p>
+              <p className="font-bold text-[#101012] text-xs sm:text-sm">Delivery within 90 minutes</p>
               <p className="text-xs text-[#2A2A2A]">Same-day across Lahore, 9 AM to 1 AM</p>
             </div>
           </div>
@@ -475,7 +475,7 @@ export default function HomeClient({
               </div>
               <h3 className="font-playfair text-lg font-bold text-[#0B0B0B]">We deliver.</h3>
               <p className="text-xs text-[#2A2A2A] leading-relaxed">
-                Bouquets travel in careful, climate-protected delivery so stems remain crisp in Lahore&apos;s weather. Arrives in 2 to 5 hours.
+                Bouquets travel in careful, climate-protected delivery so stems remain crisp in Lahore&apos;s weather. Arrives within 90 minutes.
               </p>
             </div>
           </div>
@@ -696,7 +696,7 @@ export default function HomeClient({
               Lahore Bouquet hand-ties every bouquet fresh on the day of delivery. We never sell pre-made or day-old arrangements — our florists start work only after you place your order, using fresh roses, sunflowers, lilies and seasonal blooms.
             </p>
             <p>
-              Three things set us apart. First, honest pricing with no hidden charges — hand-tied bouquets start at Rs. 1,239, and our full catalog starts at Rs. 349. Second, same-day delivery across every corner of the city, from DHA and Gulberg to Bahria Town and Model Town, arriving in 2 to 5 hours. Third, we send you a photo on WhatsApp before dispatch, so you always know exactly what your loved one will receive.
+              Three things set us apart. First, honest pricing with no hidden charges — hand-tied bouquets start at Rs. 1,239, and our full catalog starts at Rs. 349. Second, same-day delivery across every corner of the city, from DHA and Gulberg to Bahria Town and Model Town, arriving within 90 minutes. Third, we send you a photo on WhatsApp before dispatch, so you always know exactly what your loved one will receive.
             </p>
             <p>
               Whether you need a romantic rose bouquet, cheerful sunflowers, an elegant lily arrangement, or a fun chocolate bouquet, we have something for every occasion and every budget. Birthdays, anniversaries, weddings, get-well-soon wishes, or just because — Lahore Bouquet delivers happiness daily.

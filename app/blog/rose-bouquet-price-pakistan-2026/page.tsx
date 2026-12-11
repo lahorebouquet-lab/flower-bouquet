@@ -47,7 +47,7 @@ const FAQS = [
   },
   {
     q: "Where can I buy fresh rose bouquets online in Lahore?",
-    a: "Lahore Bouquet delivers fresh rose bouquets across Lahore with same-day delivery in 2–5 hours. Every bouquet is photographed for your WhatsApp approval before dispatch. Order on WhatsApp at 0310-4225974."
+    a: "Lahore Bouquet delivers fresh rose bouquets across Lahore with same-day delivery within 90 minutes. Every bouquet is photographed for your WhatsApp approval before dispatch. Order on WhatsApp at 0310-4225974."
   },
   {
     q: "How much do 12 flowers cost?",
@@ -55,7 +55,7 @@ const FAQS = [
   },
   {
     q: "How much will 12 roses cost?",
-    a: "At Lahore Bouquet, bouquets with exactly 12 roses include the Native Red bouquet (12 red roses with baby's breath) for Rs. 7,249, the Queen's Aura bouquet (12 imported roses with 10 Ferrero Rocher) for Rs. 10,599, and Blushing Midnight Roses (12 fresh pink and white-edged roses) for Rs. 17,499. All three include Rs. 800 delivery in Lahore, with same-day delivery in 2–5 hours on orders placed before 4 PM."
+    a: "At Lahore Bouquet, bouquets with exactly 12 roses include the Native Red bouquet (12 red roses with baby's breath) for Rs. 7,249, the Queen's Aura bouquet (12 imported roses with 10 Ferrero Rocher) for Rs. 10,599, and Blushing Midnight Roses (12 fresh pink and white-edged roses) for Rs. 17,499. All three include Rs. 800 delivery in Lahore, with same-day delivery within 90 minutes on orders placed by 10 PM."
   },
   {
     q: "How much does a 500 roses bouquet cost in Pakistan?",
@@ -189,7 +189,7 @@ export default function RoseBouquetPriceBlogPage() {
 
         <div className="p-6 rounded-2xl bg-[#0B0B0B] text-white space-y-3 mt-8">
           <h3 className="font-playfair text-xl font-bold">Order Fresh Rose Bouquets in Lahore</h3>
-          <p className="text-sm text-[#E5DED2]">Same-day delivery in 2–5 hours • Rs. 800 delivery • Photo approval on WhatsApp</p>
+          <p className="text-sm text-[#E5DED2]">Same-day delivery within 90 minutes • Rs. 800 delivery • Photo approval on WhatsApp</p>
           <Link href="/roses" className="inline-block px-6 py-3 rounded-full bg-[#8B1E2D] text-white text-sm font-bold hover:bg-[#C6A15B] hover:text-[#0B0B0B] transition-colors">
             Browse Rose Bouquets →
           </Link>

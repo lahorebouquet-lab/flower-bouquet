@@ -9,13 +9,13 @@ export const metadata: Metadata = withSeo("/send-flowers-to-lahore-from-australi
   title: {
     absolute: "Send Flowers to Lahore from Australia | Same-Day Delivery",
   },
-  description: "Send flowers to Lahore from Australia. Pay by international card, see a WhatsApp photo before dispatch. Same-day delivery in 2–5 hours, from Rs. 1,239.",
+  description: "Send flowers to Lahore from Australia. Pay by international card, see a WhatsApp photo before dispatch. Same-day delivery within 90 minutes, from Rs. 1,239.",
   alternates: {
     canonical: `${SITE_URL}/send-flowers-to-lahore-from-australia`,
   },
   openGraph: {
     title: "Send Flowers to Lahore from Australia | Same-Day Delivery",
-    description: "Send flowers to Lahore from Australia. Pay by international card, see a WhatsApp photo before dispatch. Same-day delivery in 2–5 hours, from Rs. 1,239.",
+    description: "Send flowers to Lahore from Australia. Pay by international card, see a WhatsApp photo before dispatch. Same-day delivery within 90 minutes, from Rs. 1,239.",
     url: `${SITE_URL}/send-flowers-to-lahore-from-australia`,
     siteName: "Lahore Bouquet",
     type: "website",
@@ -24,7 +24,7 @@ export const metadata: Metadata = withSeo("/send-flowers-to-lahore-from-australi
   twitter: {
     card: "summary_large_image",
     title: "Send Flowers to Lahore from Australia | Same-Day Delivery",
-    description: "Send flowers to Lahore from Australia. Pay by international card, see a WhatsApp photo before dispatch. Same-day delivery in 2–5 hours, from Rs. 1,239.",
+    description: "Send flowers to Lahore from Australia. Pay by international card, see a WhatsApp photo before dispatch. Same-day delivery within 90 minutes, from Rs. 1,239.",
   },
 });
 
@@ -35,7 +35,7 @@ const FAQS = [
   },
   {
     "q": "How long does flower delivery take in Lahore?",
-    "a": "Same-day delivery in 2 to 5 hours for orders placed before 4:00 PM Pakistan time. Order earlier in the day for the fastest delivery."
+    "a": "Same-day delivery within 90 minutes for orders placed by 10:00 PM Pakistan time. Order earlier in the day for the fastest delivery."
   },
   {
     "q": "Can I see the bouquet before it is delivered?",
@@ -123,7 +123,7 @@ export default function SendFlowersToLahoreFromAustraliaPage() {
     "@id": `${SITE_URL}/send-flowers-to-lahore-from-australia#service`,
     name: "Send Flowers to Lahore from Australia",
     serviceType: "Flower delivery",
-    description: "Send fresh flower bouquets to Lahore from Australia, with same-day delivery in 2-5 hours and a photo on WhatsApp before dispatch.",
+    description: "Send fresh flower bouquets to Lahore from Australia, with same-day delivery within 90 minutes and a photo on WhatsApp before dispatch.",
     provider: {
       "@type": "Organization",
       "@id": `${SITE_URL}/#organization`,
@@ -165,7 +165,7 @@ export default function SendFlowersToLahoreFromAustraliaPage() {
             Send Flowers to Lahore from Australia – Same-Day in 2-5 Hours
           </h1>
           <p className="text-sm sm:text-base text-[#2A2A2A] leading-relaxed">
-            <strong>Living in Australia and want to send flowers to family in Lahore?</strong> Wherever you are in Australia (Sydney, Melbourne, Brisbane, Perth or anywhere else in Australia), Lahore Bouquet delivers fresh, hand-tied bouquets across Lahore — DHA, Gulberg, Bahria Town, Model Town, Johar Town and more. Order on WhatsApp at <strong>0310-4225974</strong>, pay by international debit or credit card, and see a real photo of the actual bouquet on WhatsApp before it is dispatched. <strong>Same-day delivery in 2 to 5 hours</strong> for orders placed before 4 PM Pakistan time.
+            <strong>Living in Australia and want to send flowers to family in Lahore?</strong> Wherever you are in Australia (Sydney, Melbourne, Brisbane, Perth or anywhere else in Australia), Lahore Bouquet delivers fresh, hand-tied bouquets across Lahore — DHA, Gulberg, Bahria Town, Model Town, Johar Town and more. Order on WhatsApp at <strong>0310-4225974</strong>, pay by international debit or credit card, and see a real photo of the actual bouquet on WhatsApp before it is dispatched. <strong>Same-day delivery within 90 minutes</strong> for orders placed by 10 PM Pakistan time.
           </p>
           <div className="flex flex-wrap justify-center gap-3 pt-2">
             <Link
@@ -279,7 +279,7 @@ export default function SendFlowersToLahoreFromAustraliaPage() {
             Ordering Across the Time Difference
           </h2>
           <p className="text-sm text-[#2A2A2A] text-center max-w-2xl mx-auto leading-relaxed">
-            Sydney and Melbourne are 5 hours ahead of Lahore from April to October and 6 hours ahead from October to April, because Pakistan does not use daylight saving time. Perth is 3 hours ahead all year. Our 4 PM Pakistan-time cut-off for same-day delivery is 9:00 PM in Sydney (10:00 PM in summer) and 7:00 PM in Perth, so an order placed in your afternoon or early evening still arrives in Lahore the same day. For a morning delivery in Lahore, message us the evening before. We are open every day from 9:00 AM to 1:00 AM Pakistan time, which is 2:00 PM to 6:00 AM in Sydney in winter.
+            Sydney and Melbourne are 5 hours ahead of Lahore from April to October and 6 hours ahead from October to April, because Pakistan does not use daylight saving time. Perth is 3 hours ahead all year. You can order for same-day delivery until 10 PM Pakistan time, which is 3:00 AM the next morning in Sydney (4:00 AM in summer) and 1:00 AM in Perth, so an order placed any time in your day or evening still arrives in Lahore the same day. For a morning delivery in Lahore, message us the evening before. We are open every day from 9:00 AM to 1:00 AM Pakistan time, which is 2:00 PM to 6:00 AM in Sydney in winter.
           </p>
           <div className="grid sm:grid-cols-2 gap-4">
             <div className="p-5 rounded-2xl bg-[#F8F3EA] border border-[#E5DED2]">
@@ -288,7 +288,7 @@ export default function SendFlowersToLahoreFromAustraliaPage() {
             </div>
             <div className="p-5 rounded-2xl bg-[#F8F3EA] border border-[#E5DED2]">
               <h3 className="font-bold text-[#0B0B0B] text-sm">Same-day cut-off</h3>
-              <p className="text-xs text-[#2A2A2A] mt-2 leading-relaxed">Order before 4:00 PM Pakistan time, which is 9:00 PM in Sydney in winter (10:00 PM in summer) and 7:00 PM in Perth, for delivery the same day in 2 to 5 hours.</p>
+              <p className="text-xs text-[#2A2A2A] mt-2 leading-relaxed">Order by 10:00 PM Pakistan time, which is 3:00 AM the next morning in Sydney in winter (4:00 AM in summer) and 1:00 AM in Perth, for delivery the same day within 90 minutes.</p>
             </div>
           </div>
         </div>
@@ -332,7 +332,7 @@ export default function SendFlowersToLahoreFromAustraliaPage() {
             </div>
             <div className="p-5 rounded-2xl bg-[#F8F3EA] border border-[#E5DED2]">
               <h3 className="font-bold text-[#0B0B0B] text-sm flex items-center gap-2"><Clock size={16} className="text-[#8B1E2D]" /> Delivery Time</h3>
-              <p className="text-xs text-[#2A2A2A] mt-2 leading-relaxed"><strong>Same-day in 2–5 hours</strong> for orders placed before 4:00 PM Pakistan time. Midnight slot: 11:30 PM–12:15 AM (book before 8:00 PM).</p>
+              <p className="text-xs text-[#2A2A2A] mt-2 leading-relaxed"><strong>Same-day within 90 minutes</strong> for orders placed by 10:00 PM Pakistan time. Midnight slot: 11:30 PM–12:15 AM (book before 8:00 PM).</p>
             </div>
             <div className="p-5 rounded-2xl bg-[#F8F3EA] border border-[#E5DED2]">
               <h3 className="font-bold text-[#0B0B0B] text-sm flex items-center gap-2"><MessageCircle size={16} className="text-[#8B1E2D]" /> Payment</h3>
@@ -351,7 +351,7 @@ export default function SendFlowersToLahoreFromAustraliaPage() {
           <div className="grid sm:grid-cols-2 gap-4">
             <div className="flex items-start gap-3 bg-white rounded-xl p-4 border border-[#E5DED2]">
               <span className="text-[#8B1E2D] mt-0.5"><Clock size={20} /></span>
-              <p className="text-sm">Same-day delivery in 2–5 hours across Lahore for orders placed before 4:00 PM Pakistan time</p>
+              <p className="text-sm">Same-day delivery within 90 minutes across Lahore for orders placed by 10:00 PM Pakistan time</p>
             </div>
             <div className="flex items-start gap-3 bg-white rounded-xl p-4 border border-[#E5DED2]">
               <span className="text-[#8B1E2D] mt-0.5"><Camera size={20} /></span>

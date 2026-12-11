@@ -9,22 +9,22 @@ import { withSeo } from "@/lib/seo";
 
 export const metadata: Metadata = withSeo("/delivery-areas/johar-town", {
   title: {
-    absolute: "Flower Delivery in Johar Town Lahore | Same-Day, 2–3 hrs",
+    absolute: "Flower Delivery in Johar Town Lahore | Same-Day, 90 minutes",
   },
-  description: "Same-day flower delivery across Johar Town Phases 1 & 2, Emporium Mall, G1 Market & Shaukat Khanum Hospital in 2–3 hours. WhatsApp photo",
+  description: "Same-day flower delivery across Johar Town Phases 1 & 2, Emporium Mall, G1 Market & Shaukat Khanum Hospital within 90 minutes. WhatsApp photo",
   alternates: {
     canonical: `${SITE_URL}/delivery-areas/johar-town`,
   },
   openGraph: {
-    title: "Flower Delivery in Johar Town Lahore | Same-Day, 2–3 hrs",
-    description: "Same-day flower delivery across Johar Town Phases 1 & 2, Emporium Mall, G1 Market & Shaukat Khanum Hospital in 2–3 hours. WhatsApp photo",
+    title: "Flower Delivery in Johar Town Lahore | Same-Day, 90 minutes",
+    description: "Same-day flower delivery across Johar Town Phases 1 & 2, Emporium Mall, G1 Market & Shaukat Khanum Hospital within 90 minutes. WhatsApp photo",
     url: `${SITE_URL}/delivery-areas/johar-town`,
     images: [
       {
         url: `${SITE_URL}/og-image.jpg`,
         width: 1200,
         height: 630,
-        alt: "Flower Delivery in Johar Town Lahore | Same-Day, 2–3 hrs",
+        alt: "Flower Delivery in Johar Town Lahore | Same-Day, 90 minutes",
       },
     ],
   }
@@ -76,7 +76,7 @@ export default async function JoharTownDeliveryPage() {
         name: "How fast is delivery to Johar Town Phase 1 and Emporium Mall area?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Standard delivery takes between 2 to 3 hours via Canal Road and Khayaban-e-Firdousi, with Rs. 800 delivery. Urgent express delivery can be arranged on WhatsApp at 0310-4225974.",
+          text: "Standard delivery takes between 90 minutes via Canal Road and Khayaban-e-Firdousi, with Rs. 800 delivery. Urgent express delivery can be arranged on WhatsApp at 0310-4225974.",
         },
       },
       {
@@ -154,11 +154,11 @@ export default async function JoharTownDeliveryPage() {
         </h1>
 
         <p className="text-[#2A2A2A] text-xs sm:text-sm leading-relaxed max-w-3xl">
-          We provide fresh flower bouquet delivery across Johar Town Phases 1 and 2, Faisal Town, and adjacent commercial hubs — all with Rs. 800 delivery, from Rs. 1,239, in 2–3 hours. Whether you need a celebration bouquet delivered near Emporium Mall, an anniversary surprise in Block J or R, or get-well flowers delivered to Shaukat Khanum Hospital or Doctors Hospital, our florists arrange fast dispatch with live WhatsApp photo proof before the rider leaves. To order, message 0310-4225974 on WhatsApp any time between 9 AM and 1 AM with your block and street — approve the bouquet photo, then pay by JazzCash, EasyPaisa, bank transfer or international card. See our <Link href="/prices" className="text-[#8B1E2D] font-semibold hover:underline">flower bouquet prices in Lahore</Link> or read our guide on <Link href="/blog/how-to-order-flowers-online-lahore-2026" className="text-[#8B1E2D] font-semibold hover:underline">how to send flowers to Lahore</Link>.
+          We provide fresh flower bouquet delivery across Johar Town Phases 1 and 2, Faisal Town, and adjacent commercial hubs — all with Rs. 800 delivery, from Rs. 1,239, within 90 minutes. Whether you need a celebration bouquet delivered near Emporium Mall, an anniversary surprise in Block J or R, or get-well flowers delivered to Shaukat Khanum Hospital or Doctors Hospital, our florists arrange fast dispatch with live WhatsApp photo proof before the rider leaves. To order, message 0310-4225974 on WhatsApp any time between 9 AM and 1 AM with your block and street — approve the bouquet photo, then pay by JazzCash, EasyPaisa, bank transfer or international card. See our <Link href="/prices" className="text-[#8B1E2D] font-semibold hover:underline">flower bouquet prices in Lahore</Link> or read our guide on <Link href="/blog/how-to-order-flowers-online-lahore-2026" className="text-[#8B1E2D] font-semibold hover:underline">how to send flowers to Lahore</Link>.
         </p>
 
         <div className="flex flex-wrap gap-4 pt-2 text-xs text-[#2A2A2A]">
-          <span className="flex items-center gap-1.5"><Clock className="w-4 h-4 text-[#8B1E2D]" /> 2 to 3 hours • Rs. 800 delivery</span>
+          <span className="flex items-center gap-1.5"><Clock className="w-4 h-4 text-[#8B1E2D]" /> 90 minutes • Rs. 800 delivery</span>
           <span className="flex items-center gap-1.5"><Camera className="w-4 h-4 text-[#C6A15B]" /> Photo on WhatsApp before dispatch</span>
           <a 
             href="https://wa.me/923104225974?text=Hello%20Lahore%20Bouquet!%20I%20would%20like%20to%20order%20flowers%20to%20Johar%20Town%20Lahore."
@@ -190,7 +190,7 @@ export default async function JoharTownDeliveryPage() {
         </div>
         <ul className="space-y-2 text-xs text-[#2A2A2A] list-disc list-inside leading-relaxed">
           <li><strong>Delivery fee: Rs. 800</strong> — across Johar Town Phases 1 & 2, Faisal Town, the Emporium corridor and Khayaban-e-Firdousi. No hidden charges.</li>
-          <li><strong>Delivery time: 2 to 3 hours</strong>, 7 days a week, from 9 AM to 1 AM, via Canal Road and Khayaban-e-Firdousi.</li>
+          <li><strong>Delivery time: within 90 minutes</strong>, 7 days a week, from 9 AM to 1 AM, via Canal Road and Khayaban-e-Firdousi.</li>
           <li><strong>Midnight slot:</strong> 11:30 PM–12:15 AM, 7 days a week — book before 8 PM on WhatsApp.</li>
           <li><strong>Payments:</strong> JazzCash, EasyPaisa, bank transfer and international cards.</li>
           <li><strong>Prices start at Rs. 1,239.</strong> Call or WhatsApp <strong>0310-4225974</strong> and our Lahore florists will confirm your slot instantly.</li>
@@ -237,7 +237,7 @@ export default async function JoharTownDeliveryPage() {
           </div>
           <div className="py-3 space-y-1">
             <h3 className="text-xs sm:text-sm font-bold text-[#0B0B0B]">How fast is delivery to Johar Town Phase 1 and Emporium Mall area?</h3>
-            <p className="text-xs text-[#2A2A2A] leading-relaxed">Standard delivery takes between 2 to 3 hours via Canal Road and Khayaban-e-Firdousi, with Rs. 800 delivery. Urgent express delivery can be arranged on WhatsApp at 0310-4225974.</p>
+            <p className="text-xs text-[#2A2A2A] leading-relaxed">Standard delivery takes between 90 minutes via Canal Road and Khayaban-e-Firdousi, with Rs. 800 delivery. Urgent express delivery can be arranged on WhatsApp at 0310-4225974.</p>
           </div>
           <div className="py-3 space-y-1">
             <h3 className="text-xs sm:text-sm font-bold text-[#0B0B0B]">What is the delivery fee for Johar Town?</h3>
@@ -274,7 +274,7 @@ export default async function JoharTownDeliveryPage() {
         <ol className="space-y-3 text-xs text-[#2A2A2A] leading-relaxed list-decimal list-inside">
           <li><strong>Tell us what you need.</strong> Browse the bouquets below or message <strong>0310-4225974</strong> on WhatsApp (open 9 AM–1 AM daily) with your Johar Town block and street, the occasion and your budget. Our florists will suggest fresh options starting at Rs. 1,239 — including which roses and seasonal flowers arrived today.</li>
           <li><strong>Approve the photo.</strong> We tie your bouquet fresh and send you a photo on WhatsApp before the rider leaves. Nothing ships until you reply that it looks perfect — ask for tweaks and we redo it.</li>
-          <li><strong>Pay your way and receive.</strong> Pay by JazzCash, EasyPaisa, bank transfer or an international card. The rider reaches your Johar Town block within 2–3 hours with Rs. 800 delivery — or in the midnight slot.</li>
+          <li><strong>Pay your way and receive.</strong> Pay by JazzCash, EasyPaisa, bank transfer or an international card. The rider reaches your Johar Town block within 90 minutes with Rs. 800 delivery — or in the midnight slot.</li>
         </ol>
       </section>
 
@@ -303,17 +303,20 @@ export default async function JoharTownDeliveryPage() {
         <div className="grid sm:grid-cols-3 gap-3">
           <Link href="/delivery-areas/model-town" className="p-4 rounded-xl border border-[rgba(198,161,91,0.25)] hover:border-[#8B1E2D] transition-colors space-y-1">
             <p className="text-xs sm:text-sm font-bold text-[#8B1E2D]">Model Town →</p>
-            <p className="text-xs text-[#2A2A2A]">Rs. 800 delivery • 1.5–2.5 hours. Blocks A–M, Link Road and Garden Town.</p>
+            <p className="text-xs text-[#2A2A2A]">Rs. 800 delivery • 90 minutes. Blocks A–M, Link Road and Garden Town.</p>
           </Link>
           <Link href="/delivery-areas/wapda-town" className="p-4 rounded-xl border border-[rgba(198,161,91,0.25)] hover:border-[#8B1E2D] transition-colors space-y-1">
             <p className="text-xs sm:text-sm font-bold text-[#8B1E2D]">Wapda Town →</p>
-            <p className="text-xs text-[#2A2A2A]">Rs. 800 • 2.5–3.5 hours. Wapda Town, PIA Society, Valencia and Township.</p>
+            <p className="text-xs text-[#2A2A2A]">Rs. 800 • 90 minutes. Wapda Town, PIA Society, Valencia and Township.</p>
           </Link>
           <Link href="/delivery-areas/dha" className="p-4 rounded-xl border border-[rgba(198,161,91,0.25)] hover:border-[#8B1E2D] transition-colors space-y-1">
             <p className="text-xs sm:text-sm font-bold text-[#8B1E2D]">DHA Lahore →</p>
-            <p className="text-xs text-[#2A2A2A]">Rs. 800 • 2–3 hours. Phases 1–9, Defence Raya and Sector Y.</p>
+            <p className="text-xs text-[#2A2A2A]">Rs. 800 • 90 minutes. Phases 1–9, Defence Raya and Sector Y.</p>
           </Link>
         </div>
+        <p className="text-xs text-[#2A2A2A] leading-relaxed">
+          Planning an event at home in Johar Town? See <Link href="/birthday-decoration-johar-town-lahore" className="text-[#8B1E2D] underline font-semibold">birthday decoration in Johar Town</Link> for balloons and flower centerpieces, or <Link href="/wedding-decoration-johar-town-lahore" className="text-[#8B1E2D] underline font-semibold">wedding decoration in Johar Town</Link> for a mehndi, nikkah or walima.
+        </p>
       </section>
     </main>
   );

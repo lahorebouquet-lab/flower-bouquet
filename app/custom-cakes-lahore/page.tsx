@@ -124,6 +124,7 @@ export default async function CustomCakesLahorePage() {
           Custom Cakes in Lahore — Your Design, Our Ovens
         </h1>
         <p className="text-sm max-w-2xl mx-auto leading-relaxed">
+          <strong>Yes, we take custom cake orders in Lahore for photo, theme and anniversary cakes. Simple designs ordered before 2 PM can go out the same day; tiered cakes need a day&apos;s notice.</strong> 
           Photo cakes, themed birthday cakes, anniversary designs — send us your idea or a reference
           photo on WhatsApp. We bake it fresh, share a photo for your approval, and deliver it with
           fresh flowers across Lahore the same day.
@@ -139,7 +140,7 @@ export default async function CustomCakesLahorePage() {
         {[
           { icon: MessageCircle, t: "1. Send your design", d: "WhatsApp us a photo, theme, flavour, size and the message for the cake." },
           { icon: Camera, t: "2. Approve the photo", d: "We bake it fresh and send you a photo. It only dispatches when you approve." },
-          { icon: Truck, t: "3. Delivered together", d: "Your cake arrives with fresh flowers in 2–5 hours, anywhere in Lahore." },
+          { icon: Truck, t: "3. Delivered together", d: "Your cake arrives with fresh flowers within 90 minutes, anywhere in Lahore." },
         ].map((s) => (
           <div key={s.t} className="bg-white p-6 rounded-2xl border border-[#E5DED2] text-center space-y-2">
             <s.icon className="w-8 h-8 text-[#8B1E2D] mx-auto" />

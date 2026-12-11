@@ -126,6 +126,7 @@ export default function WeddingCarDecorationLahorePage() {
         </h1>
 
         <p className="text-[#2A2A2A] text-xs sm:text-sm leading-relaxed max-w-3xl">
+          <strong>Yes, we decorate wedding cars in Lahore with fresh flowers, starting at Rs. 1,500. Our team comes to you 2 to 3 hours before the barat.</strong> 
           Make your barat arrival unforgettable with <strong>wedding car decoration in Lahore</strong>. Lahore Bouquet styles cars with <strong>fresh roses, satin ribbons and floral cascades</strong> — from simple Rs. 1,500 ribbon styling to full fresh-flower bonnets for luxury vehicles. Our team comes to your home or venue in <strong>DHA, Gulberg, Model Town, Johar Town, Bahria Town, Cantt or Wapda Town</strong> and finishes everything on-site, hours before the barat. Send your car model on WhatsApp for an instant quote.
         </p>
 

@@ -99,7 +99,7 @@ export default async function MoneyBouquetsPage() {
         name: "How far in advance should I order a money bouquet?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Same-day delivery in 2 to 5 hours is possible for standard designs. For large cash amounts or fully custom designs, ordering a day ahead gives us time to arrange fresh notes in your chosen denominations."
+          text: "Same-day delivery within 90 minutes is possible for standard designs. For large cash amounts or fully custom designs, ordering a day ahead gives us time to arrange fresh notes in your chosen denominations."
         }
       },
       {
@@ -131,7 +131,7 @@ export default async function MoneyBouquetsPage() {
         name: "Can I get a money bouquet in Lahore delivered today?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes, standard designs can go out the same day and arrive within 2 to 5 hours. For big cash amounts or fully custom designs, ordering a day ahead is better — it gives us time to arrange fresh, crisp notes in your chosen denominations."
+          text: "Yes, standard designs can go out the same day and arrive within 90 minutes. For big cash amounts or fully custom designs, ordering a day ahead is better — it gives us time to arrange fresh, crisp notes in your chosen denominations."
         }
       }
     ]
@@ -174,11 +174,11 @@ export default async function MoneyBouquetsPage() {
           </h1>
 
           <p className="text-[#F8F3EA]/85 text-xs sm:text-sm leading-relaxed font-light">
-            <strong className="text-white">Money bouquets in Lahore start from Rs. 2,500 with same-day delivery in 2–5 hours.</strong> A money bouquet lets you give cash without handing over an envelope. We fold real notes by hand into a fan or flower shape and add fresh red roses. You choose the amount and the note denominations, whether Rs. 100, 500, 1,000 or 5,000.
+            <strong className="text-white">Money bouquets in Lahore start from Rs. 2,500 with same-day delivery within 90 minutes.</strong> A money bouquet lets you give cash without handing over an envelope. We fold real notes by hand into a fan or flower shape and add fresh red roses. You choose the amount and the note denominations, whether Rs. 100, 500, 1,000 or 5,000.
           </p>
 
           <div className="flex flex-wrap gap-4 pt-2 text-xs text-white/80">
-            <span className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-[#C6A15B]" /> Delivery in 2 to 5 hours</span>
+            <span className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-[#C6A15B]" /> Delivery within 90 minutes</span>
             <span className="flex items-center gap-1.5"><Camera className="w-4 h-4 text-[#C6A15B]" /> Photo on WhatsApp before it leaves</span>
             <a 
               href="https://wa.me/923104225974?text=Hello%20Lahore%20Bouquet!%20I%20would%20like%20to%20customize%20a%20money%20bouquet."
@@ -223,7 +223,7 @@ export default async function MoneyBouquetsPage() {
             Every bouquet is made to your budget. Choose the total cash amount and the denominations — Rs. 100, 500, 1,000 or 5,000 — and we arrange fresh, uncreased notes in a design that matches the occasion. The craftsmanship charge for the design, roses and wrap starts from Rs. 4,500, and the cash amount you choose is added on top at face value.
           </p>
           <p>
-            Money bouquets are our most requested premium gift for weddings and salami in Lahore, and they are equally popular for Eid, birthdays and graduations. We deliver across Lahore the same day, usually within 2 to 5 hours, with Rs. 800 delivery — and you approve a photo on WhatsApp before the bouquet leaves our studio.
+            Money bouquets are our most requested premium gift for weddings and salami in Lahore, and they are equally popular for Eid, birthdays and graduations. We deliver across Lahore the same day, within 90 minutes of order confirmations, with Rs. 800 delivery — and you approve a photo on WhatsApp before the bouquet leaves our studio.
           </p>
         </div>
       </section>
@@ -264,7 +264,7 @@ export default async function MoneyBouquetsPage() {
           </div>
           <div className="space-y-1.5 p-4 rounded-xl bg-[#F8F3EA] border border-[#E5DED2]">
             <h3 className="font-semibold text-[#0B0B0B] text-sm">How far in advance should I order a money bouquet?</h3>
-            <p>Same-day delivery in 2 to 5 hours is possible for standard designs. For large cash amounts or fully custom designs, ordering a day ahead gives us time to arrange fresh notes in your chosen denominations.</p>
+            <p>Same-day delivery within 90 minutes is possible for standard designs. For large cash amounts or fully custom designs, ordering a day ahead gives us time to arrange fresh notes in your chosen denominations.</p>
           </div>
           <div className="space-y-1.5 p-4 rounded-xl bg-[#F8F3EA] border border-[#E5DED2]">
             <h3 className="font-semibold text-[#0B0B0B] text-sm">Which occasions are money bouquets best for?</h3>
@@ -280,7 +280,7 @@ export default async function MoneyBouquetsPage() {
           </div>
           <div className="space-y-1.5 p-4 rounded-xl bg-[#F8F3EA] border border-[#E5DED2]">
             <h3 className="font-semibold text-[#0B0B0B] text-sm">Can I get a money bouquet in Lahore delivered today?</h3>
-            <p>Yes, standard designs can go out the same day and arrive within 2 to 5 hours. For big cash amounts or fully custom designs, ordering a day ahead is better — it gives us time to arrange fresh, crisp notes in your chosen denominations.</p>
+            <p>Yes, standard designs can go out the same day and arrive within 90 minutes. For big cash amounts or fully custom designs, ordering a day ahead is better — it gives us time to arrange fresh, crisp notes in your chosen denominations.</p>
           </div>
         </div>
       </section>

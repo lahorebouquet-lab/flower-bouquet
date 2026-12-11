@@ -53,7 +53,7 @@ const FAQS = [
   },
   {
     q: "How long does a custom bouquet take?",
-    a: "Most custom bouquets are ready in 2–5 hours for same-day delivery. Very elaborate designs may need a day's notice — message us early for weddings and events."
+    a: "Most custom bouquets are ready within 90 minutes for same-day delivery. Very elaborate designs may need a day's notice — message us early for weddings and events."
   },
   {
     q: "Can I add a personal message card?",
@@ -125,6 +125,7 @@ export default async function CustomBouquetsLahorePage() {
           Custom Bouquets in Lahore — Designed Your Way
         </h1>
         <p className="text-sm max-w-2xl mx-auto leading-relaxed">
+          <strong>Yes, we make custom bouquets in Lahore to your flowers, colours and budget, starting at Rs. 1,900. Send your idea on WhatsApp and approve a photo before it leaves.</strong> 
           Don&apos;t settle for ready-made. Tell us your flowers, colours, wrapping and budget —
           our florist hand-ties a one-of-a-kind bouquet, shares a live photo for your approval,
           and delivers it across Lahore the same day.
@@ -140,7 +141,7 @@ export default async function CustomBouquetsLahorePage() {
         {[
           { icon: MessageCircle, t: "1. Share your idea", d: "WhatsApp us flower types, colours, budget & occasion — or a reference photo." },
           { icon: Camera, t: "2. Approve the photo", d: "We hand-tie your bouquet fresh and send a live photo. Nothing dispatches until you love it." },
-          { icon: Truck, t: "3. Same-day delivery", d: "Delivered across Lahore in 2–5 hours with your handwritten card message." },
+          { icon: Truck, t: "3. Same-day delivery", d: "Delivered across Lahore within 90 minutes with your handwritten card message." },
         ].map((s) => (
           <div key={s.t} className="bg-white p-6 rounded-2xl border border-[#E5DED2] text-center space-y-2">
             <s.icon className="w-8 h-8 text-[#8B1E2D] mx-auto" />

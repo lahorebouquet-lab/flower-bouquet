@@ -38,7 +38,7 @@ const GUIDE: [string, string][] = [
   ],
   [
     "Plan the day",
-    "Orders placed before 4 PM Pakistan time are delivered the same day, usually in 2 to 5 hours. A midnight slot from 11:30 PM to 12:15 AM can be reserved on WhatsApp before 8 PM."
+    "Orders placed by 10 PM Pakistan time are delivered the same day, within 90 minutes. A midnight slot from 11:30 PM to 12:15 AM can be reserved on WhatsApp before 8 PM."
   ],
   [
     "Payment",
@@ -106,7 +106,8 @@ export default async function Page() {
       <section className="bg-[#0B0B0B] p-8 sm:p-12 rounded-2xl border border-[rgba(198,161,91,0.25)] shadow-xl relative overflow-hidden">
         <div className="max-w-3xl relative z-10 space-y-4">
           <h1 className="font-playfair text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight">{H1}</h1>
-          <p className="text-[#F8F3EA]/85 text-xs sm:text-sm leading-relaxed font-light">{INTRO}</p>
+          <p className="text-[#F8F3EA]/85 text-xs sm:text-sm leading-relaxed font-light">
+          <strong>Yes, there is a good choice of fresh bouquets in Lahore under Rs. 3,000, starting at Rs. 1,239, delivered within 90 minutes for a flat Rs. 800.</strong> {INTRO}</p>
           <div className="flex flex-wrap gap-4 pt-2 text-xs text-white/80">
             <span className="flex items-center gap-1.5"><Camera className="w-4 h-4 text-[#C6A15B]" /> Photo on WhatsApp before dispatch</span>
             <a

@@ -18,7 +18,7 @@ export const metadata: Metadata = withSeo("/gifts-and-cakes", {
   },
   openGraph: {
     title: "Cakes & Chocolates Delivery in Lahore | Same-Day & Midnight",
-    description: "Send authentic Layers Bakeshop cakes & luxury chocolates in Lahore. Fast 2–5 hours express delivery across Gulberg, DHA, Bahria Town & Cantt.",
+    description: "Send authentic Layers Bakeshop cakes & luxury chocolates in Lahore. Fast 90-minute express delivery across Gulberg, DHA, Bahria Town & Cantt.",
     url: `${SITE_URL}/gifts-and-cakes`,
     siteName: "Lahore Bouquet",
     locale: "en_PK",
@@ -91,7 +91,7 @@ export default async function GiftsAndCakesPage({
         name: "How fast is the delivery in Lahore?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Express daytime delivery takes 2–5 hours. You can also schedule ahead for specific time slots or choose our Midnight Surprise slot."
+          text: "Express daytime delivery takes up to 90 minutes. You can also schedule ahead for specific time slots or choose our Midnight Surprise slot."
         }
       },
       {
@@ -172,7 +172,8 @@ export default async function GiftsAndCakesPage({
           </h1>
 
           <p className="text-[#F8F3EA]/85 text-xs sm:text-sm leading-relaxed font-light">
-            Celebrate birthdays, anniversaries, and milestones with authentic bakery cakes from Layers Bakeshop and imported chocolates — from Rs. 349, delivered in 2–5 hours across DHA, Gulberg, Bahria Town, Johar Town, Model Town and every listed Lahore area. Pair your favourite Lotus Three Milk, Raffaello, Ferrero Classic, or Belgian Malt with hand-tied Dutch roses. We pick up fresh, package securely, and send you a live WhatsApp photograph before dispatch.
+          <strong>Yes, you can send a cake, chocolates or a gift with flowers in Lahore, from Rs. 349, and everything arrives together within 90 minutes.</strong> 
+            Celebrate birthdays, anniversaries, and milestones with authentic bakery cakes from Layers Bakeshop and imported chocolates — from Rs. 349, delivered within 90 minutes across DHA, Gulberg, Bahria Town, Johar Town, Model Town and every listed Lahore area. Pair your favourite Lotus Three Milk, Raffaello, Ferrero Classic, or Belgian Malt with hand-tied Dutch roses. We pick up fresh, package securely, and send you a live WhatsApp photograph before dispatch.
           </p>
 
           <div className="flex flex-wrap gap-4 pt-2 text-xs text-white/80">
@@ -291,7 +292,7 @@ export default async function GiftsAndCakesPage({
           </div>
           <div className="space-y-1.5 p-4 rounded-xl bg-[#F8F3EA] border border-[#E5DED2]">
             <h3 className="font-semibold text-[#0B0B0B] text-sm">How fast is the delivery in Lahore?</h3>
-            <p>Express daytime delivery takes 2–5 hours. You can also schedule ahead for specific time slots or choose our Midnight Surprise slot.</p>
+            <p>Express daytime delivery takes up to 90 minutes. You can also schedule ahead for specific time slots or choose our Midnight Surprise slot.</p>
           </div>
           <div className="space-y-1.5 p-4 rounded-xl bg-[#F8F3EA] border border-[#E5DED2]">
             <h3 className="font-semibold text-[#0B0B0B] text-sm">Do you offer midnight surprise cake delivery?</h3>

@@ -122,7 +122,7 @@ export default async function RosesPage() {
         name: "Can I get a rose bouquet in Lahore delivered today?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Of course! A rose bouquet in Lahore ordered before 4:00 PM reaches you within 2 to 5 hours, anywhere in the city. And we always share a photo on WhatsApp before dispatch, so you approve the exact bouquet first."
+          text: "Of course! A rose bouquet in Lahore ordered by 10:00 PM reaches you within 90 minutes, anywhere in the city. And we always share a photo on WhatsApp before dispatch, so you approve the exact bouquet first."
         }
       },
       {
@@ -189,11 +189,11 @@ export default async function RosesPage() {
           </h1>
 
           <p className="text-[#F8F3EA]/85 text-xs sm:text-sm leading-relaxed font-light">
-            <strong className="text-white">Rose bouquets in Lahore start from Rs. 1,239 with same-day delivery in 2–5 hours across DHA, Gulberg, Bahria Town, Johar Town, Model Town and every listed Lahore area.</strong> Roses say what you cannot say out loud. We use imported Dutch roses for our main bouquets because the heads are bigger, the stems are longer, and they last longer in a vase once you trim them. A single rose in black wrapping is enough for some people. Others want 50.
+            <strong className="text-white">Rose bouquets in Lahore start from Rs. 1,239 with same-day delivery within 90 minutes across DHA, Gulberg, Bahria Town, Johar Town, Model Town and every listed Lahore area.</strong> Roses say what you cannot say out loud. We use imported Dutch roses for our main bouquets because the heads are bigger, the stems are longer, and they last longer in a vase once you trim them. A single rose in black wrapping is enough for some people. Others want 50.
           </p>
 
           <div className="flex flex-wrap gap-4 pt-2 text-xs text-white/80">
-            <span className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-[#C6A15B]" /> Delivery in 2 to 5 hours</span>
+            <span className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-[#C6A15B]" /> Delivery within 90 minutes</span>
             <span className="flex items-center gap-1.5"><Camera className="w-4 h-4 text-[#C6A15B]" /> Photo on WhatsApp before it leaves</span>
             <a 
               href="https://wa.me/923104225974?text=Hello%20Lahore%20Bouquet!%20I%20would%20like%20to%20order%20rose%20bouquets."
@@ -350,7 +350,7 @@ export default async function RosesPage() {
           </div>
           <div className="space-y-1.5 p-4 rounded-xl bg-[#F8F3EA] border border-[#E5DED2]">
             <h3 className="font-semibold text-[#0B0B0B] text-sm">Can I get a rose bouquet in Lahore delivered today?</h3>
-            <p>Of course! A rose bouquet in Lahore ordered before 4:00 PM reaches you within 2 to 5 hours, anywhere in the city. And we always share a photo on WhatsApp before dispatch, so you approve the exact bouquet first.</p>
+            <p>Of course! A rose bouquet in Lahore ordered by 10:00 PM reaches you within 90 minutes, anywhere in the city. And we always share a photo on WhatsApp before dispatch, so you approve the exact bouquet first.</p>
           </div>
           <div className="space-y-1.5 p-4 rounded-xl bg-[#F8F3EA] border border-[#E5DED2]">
             <h3 className="font-semibold text-[#0B0B0B] text-sm">Can I get midnight rose delivery in Lahore?</h3>

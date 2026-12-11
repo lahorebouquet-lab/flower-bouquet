@@ -131,6 +131,7 @@ export default function WeddingRoomDecorationPage() {
         </h1>
 
         <p className="text-[#2A2A2A] text-xs sm:text-sm leading-relaxed max-w-3xl">
+          <strong>Yes, we decorate wedding rooms in Lahore, from Rs. 14,999. Our team sets up the room while the couple is at the rukhsati.</strong> 
           The wedding night deserves a room as special as the day. Lahore Bouquet's <strong>wedding room decoration in Lahore</strong> transforms bedrooms into romantic bridal suites — fresh rose petals trailing across the bed, glowing scented candles, fairy-light canopies and elegant styling by our decoration team. We decorate homes, farmhouses and hotel suites across DHA, Gulberg, Model Town, Johar Town, Bahria Town, Cantt and beyond, usually while the baraat is underway so the couple returns to a perfect surprise.
         </p>
 

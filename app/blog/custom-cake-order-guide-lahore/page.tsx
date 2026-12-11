@@ -87,6 +87,7 @@ export default function CustomCakeGuidePage() {
 
       <div className="space-y-6 text-[15px] leading-relaxed">
         <p>
+          <strong>Quick answer: send your cake design or a reference photo on WhatsApp. Simple designs ordered before 2 PM can be delivered the same day in Lahore; tiered cakes need a day&apos;s notice.</strong> 
           A birthday without a cake that <em>screams</em> the person&apos;s personality is a missed
           opportunity. Whether it&apos;s a photo cake, a cartoon theme for kids, or an elegant floral
           anniversary design — here&apos;s exactly how to order a <Link href="/custom-cakes-lahore" className="text-[#8B1E2D] font-semibold underline">customized cake in Lahore</Link> and
@@ -118,7 +119,7 @@ export default function CustomCakeGuidePage() {
         <h2 className="font-playfair text-2xl font-bold text-[#0B0B0B]">Step 4: Approve & Receive Same-Day</h2>
         <p>
           We bake fresh, send you a <strong>photo for approval</strong>, then dispatch. Your cake arrives
-          with fresh flowers in 2–5 hours anywhere in Lahore. Pair it with a{" "}
+          with fresh flowers within 90 minutes anywhere in Lahore. Pair it with a{" "}
           <Link href="/custom-bouquets-lahore" className="text-[#8B1E2D] font-semibold underline">custom bouquet</Link>{" "}
           for the ultimate surprise package.
         </p>

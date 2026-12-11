@@ -47,7 +47,7 @@ const FAQS = [
   },
   {
     q: "Can I get balloons delivered the same day in Lahore?",
-    a: "Yes. Balloon bunches and loose helium balloons are delivered same-day (2–5 hours) across DHA, Gulberg, Model Town, Johar Town, Bahria Town, Cantt, Wapda Town and Askari for orders placed before 4:00 PM."
+    a: "Yes. Balloon bunches and loose helium balloons are delivered same-day (90 minutes) across DHA, Gulberg, Model Town, Johar Town, Bahria Town, Cantt, Wapda Town and Askari for orders placed by 10:00 PM."
   },
   {
     q: "What payment methods do you accept?",
@@ -63,7 +63,7 @@ const FAQS = [
   },
   {
     q: "Do you deliver helium balloons in Lahore on the same day?",
-    a: "Yes. Balloons ordered before 4:00 PM are delivered the same day within 2–5 hours — inflated fresh 2–3 hours before your event so they look perfect when guests arrive. We cover DHA, Gulberg, Model Town, Johar Town, Bahria Town, Cantt and beyond."
+    a: "Yes. Balloons are delivered within 90 minutes of order confirmation, or at the time you choose, inflated fresh 2–3 hours before your event so they look perfect when guests arrive. We cover DHA, Gulberg, Model Town, Johar Town, Bahria Town, Cantt and beyond."
   },
   {
     q: "Can I get helium balloons near me in Lahore?",
@@ -75,7 +75,7 @@ const FAQS = [
   },
   {
     q: "What does balloon delivery cost?",
-    a: "Yes — delivery is Rs. 800 across Lahore on helium balloons and balloon bunches. Order before 4:00 PM for same-day delivery within 2–5 hours, and pay by bank transfer, JazzCash, EasyPaisa or card."
+    a: "Yes — delivery is Rs. 800 across Lahore on helium balloons and balloon bunches. Order by 10:00 PM for same-day delivery within 90 minutes, and pay by bank transfer, JazzCash, EasyPaisa or card."
   }
 ];
 
@@ -155,11 +155,12 @@ export default async function HeliumBalloonsLahorePage() {
         </h1>
 
         <p className="text-[#2A2A2A] text-xs sm:text-sm leading-relaxed max-w-3xl">
+          <strong>Yes, we deliver helium balloons in Lahore, from Rs. 199 a balloon, inflated fresh and delivered within 90 minutes or at the time you choose.</strong> 
           Searching for a <strong>balloon shop near you in Lahore</strong>? Lahore Bouquet delivers fresh-inflated <strong>helium balloons</strong> — latex, metallic numbers & letters, confetti and chrome balloons — to your doorstep across DHA, Gulberg, Model Town, Johar Town, Bahria Town, Cantt, Wapda Town and Askari. We inflate just before dispatch so your balloons arrive floating high, and our decoration team also creates full birthday setups: garlands, arches, backdrops and themed décor at homes and venues.
         </p>
 
         <div className="flex flex-wrap gap-4 pt-2 text-xs text-[#2A2A2A]">
-          <span className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-[#8B1E2D]" /> Same-day 2–5 hour delivery</span>
+          <span className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-[#8B1E2D]" /> Same-day 90-minute delivery</span>
           <span className="flex items-center gap-1.5"><Camera className="w-4 h-4 text-[#C6A15B]" /> Photo approval on WhatsApp first</span>
           <span className="flex items-center gap-1.5"><BadgeCheck className="w-4 h-4 text-[#8B1E2D]" /> Inflated fresh before dispatch</span>
         </div>
@@ -261,7 +262,7 @@ export default async function HeliumBalloonsLahorePage() {
         <ol className="space-y-3 text-xs sm:text-sm text-[#E5DED2] leading-relaxed list-decimal list-inside">
           <li><strong className="text-white">WhatsApp your theme:</strong> message <strong className="text-[#C6A15B]">0310-4225974</strong> with colours, numbers/letters and quantity — or just say "birthday balloons for a 5-year-old".</li>
           <li><strong className="text-white">Approve & pay:</strong> we confirm the design and price; pay by JazzCash, EasyPaisa, bank transfer or international card.</li>
-          <li><strong className="text-white">Fresh inflation & delivery:</strong> balloons are inflated just before the rider leaves and arrive floating — same-day in 2–5 hours.</li>
+          <li><strong className="text-white">Fresh inflation & delivery:</strong> balloons are inflated just before the rider leaves and arrive floating — within 90 minutes.</li>
         </ol>
         <p className="text-xs sm:text-sm text-[#E5DED2] leading-relaxed">
           Ordering a birthday surprise from the <strong className="text-white">UK, USA or UAE</strong>? We deliver balloon setups for overseas Pakistanis every week — pay by international card, approve the design photo on WhatsApp, and we'll have everything floating and ready at the Lahore address on the big day.

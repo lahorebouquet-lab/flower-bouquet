@@ -82,7 +82,7 @@ export default async function HomePage() {
       {
         "@type": "HowToStep",
         position: 3,
-        name: "We deliver in 2 to 5 hours",
+        name: "We deliver within 90 minutes",
         text: "Bouquets travel in careful, climate-protected delivery so stems remain crisp in Lahore's weather. Same-day delivery (Rs. 800) across DHA, Gulberg, Model Town, Bahria Town, Johar Town and all major Lahore areas.",
       },
     ],

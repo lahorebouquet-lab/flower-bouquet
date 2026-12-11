@@ -34,7 +34,7 @@ export const metadata: Metadata = withSeo("/occasions/congratulations", {
 const GUIDE_TITLE = "Sending Congratulations Flowers in Lahore";
 const GUIDE: [string, string][] = [
   ["Bright flowers for good news", "Sunflowers, mixed bouquets and cheerful colours suit a new job, a graduation, a promotion or a business opening. Hand-tied bouquets start from Rs. 1,239, and larger arrangements are available when the occasion is bigger."],
-  ["Sending to an office", "We deliver to offices as well as homes. Add the recipient's name, the company, the floor or reception details and a phone number so the rider can reach the right person. Orders placed before 4 PM Pakistan time are delivered the same day, usually in 2 to 5 hours."],
+  ["Sending to an office", "We deliver to offices as well as homes. Add the recipient's name, the company, the floor or reception details and a phone number so the rider can reach the right person. Orders placed by 10 PM Pakistan time are delivered the same day, within 90 minutes."],
   ["Make it personal", "Send a short message with your order and we include it on a card. A photo of the bouquet is shared on WhatsApp before dispatch, and you can add a cake or chocolates from our gifts range."],
   ["Payment", "We accept bank transfer, JazzCash, EasyPaisa and international cards. Cash on Delivery is not available."],
 ];
@@ -92,11 +92,12 @@ export default async function CongratulationsPage() {
           </h1>
 
           <p className="text-[#F8F3EA]/85 text-xs sm:text-sm leading-relaxed font-light">
+          <strong>To congratulate someone in Lahore, sunflowers or mixed roses from Rs. 1,239 are a happy choice, delivered within 90 minutes.</strong> 
             New job? Exam results? First salary? Say well done with flowers. Sunflowers are the happy choice, mixed roses look festive, and a money bouquet is a favourite for graduates.
           </p>
 
           <div className="flex flex-wrap gap-4 pt-2 text-xs text-white/80">
-            <span className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-[#C6A15B]" /> Delivery in 2 to 5 hours</span>
+            <span className="flex items-center gap-1.5"><Truck className="w-4 h-4 text-[#C6A15B]" /> Delivery within 90 minutes</span>
             <span className="flex items-center gap-1.5"><Camera className="w-4 h-4 text-[#C6A15B]" /> Photo on WhatsApp before it leaves</span>
             <a 
               href="https://wa.me/923104225974?text=Hello%20Lahore%20Bouquet!%20I%20would%20like%20to%20order%20congratulations%20flowers."
@@ -139,7 +140,7 @@ export default async function CongratulationsPage() {
         faqs={[
           { q: "What flowers are best for congratulations?", a: "Sunflowers and bright mixed bouquets are the usual choice for good news because they look cheerful. For a graduate, a money bouquet or a bouquet with chocolates is popular. Hand-tied bouquets start from Rs. 1,239." },
           { q: "Can you deliver congratulations flowers to an office in Lahore?", a: "Yes. Give the recipient's name, the company, the floor or reception and a phone number, and the rider will hand it to the right person. Office deliveries go out between 9 AM and 1 AM." },
-          { q: "How fast can congratulations flowers arrive?", a: "Orders placed before 4 PM are delivered the same day, usually within 2 to 5 hours, in our listed Lahore areas. Delivery is a flat Rs. 800." },
+          { q: "How fast can congratulations flowers arrive?", a: "Orders placed by 10 PM are delivered the same day, within 90 minutes, in our listed Lahore areas. Delivery is a flat Rs. 800." },
           { q: "Can I add a message card?", a: "Yes. Send your message with the order and we write it on a card. You also get a photo of the bouquet on WhatsApp before it leaves." },
           { q: "How can I pay?", a: "Bank transfer, JazzCash, EasyPaisa or an international debit or credit card. Cash on Delivery is not available, and the order is confirmed once payment is received." },
         ]}

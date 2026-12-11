@@ -42,7 +42,7 @@ const GUIDE: [string, string][] = [
   ],
   [
     "Timing and payment",
-    "Orders placed before 4 PM Pakistan time are delivered the same day, usually in 2 to 5 hours, between 9 AM and 1 AM. We accept bank transfer, JazzCash, EasyPaisa and international debit or credit cards. Cash on Delivery is not available."
+    "Orders placed by 10 PM Pakistan time are delivered the same day, within 90 minutes, between 9 AM and 1 AM. We accept bank transfer, JazzCash, EasyPaisa and international debit or credit cards. Cash on Delivery is not available."
   ]
 ];
 const FAQS: { q: string; a: string }[] = [
@@ -109,7 +109,8 @@ export default async function Page() {
       <section className="bg-[#0B0B0B] p-8 sm:p-12 rounded-2xl border border-[rgba(198,161,91,0.25)] shadow-xl relative overflow-hidden">
         <div className="max-w-3xl relative z-10 space-y-4">
           <h1 className="font-playfair text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight">{H1}</h1>
-          <p className="text-[#F8F3EA]/85 text-xs sm:text-sm leading-relaxed font-light">{INTRO}</p>
+          <p className="text-[#F8F3EA]/85 text-xs sm:text-sm leading-relaxed font-light">
+          <strong>To welcome a new baby in Lahore, a soft pink, blue or white bouquet from Rs. 1,239 is a lovely choice, delivered to the home or hospital within 90 minutes.</strong> {INTRO}</p>
           <div className="flex flex-wrap gap-4 pt-2 text-xs text-white/80">
             <span className="flex items-center gap-1.5"><Camera className="w-4 h-4 text-[#C6A15B]" /> Photo on WhatsApp before dispatch</span>
             <a
